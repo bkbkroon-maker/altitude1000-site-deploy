@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Surveillance de lac et de prise d&#39;eau pour centrales hydroélectriques — ALTITUDE1000</title>
 <meta name="description" content="Niveau du lac en direct à la centrale, alarmes et commande de vanne à distance pour les petites installations hydroélectriques, par liaison radio longue portée.">
-<meta name="generator" content="altitude1000-site v0.6.0">
+<meta name="generator" content="altitude1000-site v0.7.0">
 <meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/fr/hydroelectricite/">
 <link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/hydroelectricite/">
 <link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/hydroelectricity/">
@@ -17,11 +17,11 @@
 <meta property="og:description" content="Niveau du lac en direct à la centrale, alarmes et commande de vanne à distance pour les petites installations hydroélectriques, par liaison radio longue portée.">
 <meta property="og:url" content="https://altitude1000.nl/fr/hydroelectricite/">
 <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/css/site.css?v=0.6.0">
+<link rel="stylesheet" href="../../assets/css/site.css?v=0.7.0">
 </head>
 <body class="page-hydro">
 <a class="skip" href="#content">Aller au contenu</a>
-<div class="draft" role="note">Brouillon v0.6.0 : pas encore publié. Les textes sur fond jaune restent à compléter.</div><header class="site-header">
+<div class="draft" role="note">Brouillon v0.7.0 : pas encore publié. Les textes sur fond jaune restent à compléter.</div><header class="site-header">
 <div class="wrap">
 <a class="brand" href="/fr/" aria-label="ALTITUDE1000 — Accueil">
 <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 30 L15 10 L22 21 L27 14 L37 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 35 q4.25 -3 8.5 0 t8.5 0 t8.5 0 t8.5 0" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linecap="round"/></svg>
@@ -53,6 +53,9 @@
 <h2>Le niveau du lac, à la centrale</h2>
 <p>Un capteur au lac mesure le niveau d&#39;eau en continu. L&#39;unité de terrain le transmet par radio LoRa privée à l&#39;unité de la centrale, chaque minute — éprouvé actuellement sur 4,5 km de relief montagneux à 433 MHz, et jusqu&#39;à 10 km selon la fréquence et le relief. Ni carte SIM ni couverture mobile ne sont nécessaires.</p>
 </section>
+<figure class="schema"><a href="../../assets/img/schema-hydro-fr-1700.png"><img src="../../assets/img/schema-hydro-fr-1000.png" srcset="../../assets/img/schema-hydro-fr-1000.png 1000w, ../../assets/img/schema-hydro-fr-1700.png 1700w" sizes="(max-width: 900px) 100vw, 900px" width="1000" height="576" alt="Schéma : au lac, un capteur de niveau sur un ponton et une vanne de prise d&#39;eau commandée à distance sont reliés à l&#39;unité lac alimentée par panneau solaire, qui transmet les données par radio LoRa chaque minute à l&#39;unité de la centrale. Celle-ci alimente l&#39;automate de la centrale en RS485 Modbus ou double 4–20 mA, sert le tableau de bord sur site sans internet et à distance uniquement par connexion VPN sécurisée, et envoie les alertes Telegram par une connexion sortante." loading="lazy"></a>
+<figcaption>Du lac à la salle de commande de la centrale. Les valeurs du schéma sont données à titre d&#39;illustration.</figcaption>
+</figure>
 <section>
 <h2>Ce que vous obtenez</h2>
 <ul class="ticks">
@@ -101,8 +104,8 @@
 </ul>
 </div>
 </div>
-<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.6.0</span></div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.7.0</span></div>
 </footer>
-<script src="../../assets/js/site.js?v=0.6.0" defer></script>
+<script src="../../assets/js/site.js?v=0.7.0" defer></script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-/* ALTITUDE1000 — site.js — v0.6.0 — mobile menu and contact form */
+/* ALTITUDE1000 — site.js — v0.7.0 — mobile menu and contact form */
 (function () {
   var btn = document.querySelector(".menu-toggle"), nav = document.getElementById("site-nav");
   if (btn && nav) btn.addEventListener("click", function () {

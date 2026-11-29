@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lake and intake monitoring for hydroelectric plants — ALTITUDE1000</title>
 <meta name="description" content="Live lake level at the plant, alarms and remote valve control for small hydroelectric installations, over a long-range radio link.">
-<meta name="generator" content="altitude1000-site v0.6.0">
+<meta name="generator" content="altitude1000-site v0.7.0">
 <meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/en/hydroelectricity/">
 <link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/hydroelectricite/">
 <link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/hydroelectricity/">
@@ -17,11 +17,11 @@
 <meta property="og:description" content="Live lake level at the plant, alarms and remote valve control for small hydroelectric installations, over a long-range radio link.">
 <meta property="og:url" content="https://altitude1000.nl/en/hydroelectricity/">
 <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/css/site.css?v=0.6.0">
+<link rel="stylesheet" href="../../assets/css/site.css?v=0.7.0">
 </head>
 <body class="page-hydro">
 <a class="skip" href="#content">Skip to content</a>
-<div class="draft" role="note">Draft v0.6.0: not published yet. Texts on a yellow background still need to be completed.</div><header class="site-header">
+<div class="draft" role="note">Draft v0.7.0: not published yet. Texts on a yellow background still need to be completed.</div><header class="site-header">
 <div class="wrap">
 <a class="brand" href="/en/" aria-label="ALTITUDE1000 — Home">
 <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 30 L15 10 L22 21 L27 14 L37 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 35 q4.25 -3 8.5 0 t8.5 0 t8.5 0 t8.5 0" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linecap="round"/></svg>
@@ -53,6 +53,9 @@
 <h2>The level of the lake, at the plant</h2>
 <p>A sensor at the lake continuously measures the water level. The field unit sends it by private LoRa radio to the unit at the plant, every minute — currently proven over 4.5 km of mountain terrain at 433 MHz, and up to 10 km depending on frequency and terrain. No SIM card and no mobile coverage are needed.</p>
 </section>
+<figure class="schema"><a href="../../assets/img/schema-hydro-en-1700.png"><img src="../../assets/img/schema-hydro-en-1000.png" srcset="../../assets/img/schema-hydro-en-1000.png 1000w, ../../assets/img/schema-hydro-en-1700.png 1700w" sizes="(max-width: 900px) 100vw, 900px" width="1000" height="576" alt="Schematic: at the lake, a level sensor on a jetty and a remotely controlled intake valve are connected to the solar-powered lake unit, which sends the data by LoRa radio every minute to the plant unit. The plant unit feeds the plant automation by RS485 Modbus or dual 4–20 mA, serves the dashboard on site without internet and remotely only through a secure VPN connection, and sends Telegram alerts over an outgoing connection." loading="lazy"></a>
+<figcaption>From the lake to the plant&#39;s control room. Values shown in the schematic are illustrative.</figcaption>
+</figure>
 <section>
 <h2>What you get</h2>
 <ul class="ticks">
@@ -101,8 +104,8 @@
 </ul>
 </div>
 </div>
-<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.6.0</span></div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.7.0</span></div>
 </footer>
-<script src="../../assets/js/site.js?v=0.6.0" defer></script>
+<script src="../../assets/js/site.js?v=0.7.0" defer></script>
 </body>
 </html>

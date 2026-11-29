@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Surveillance des châteaux d&#39;eau et réservoirs pour les communes — ALTITUDE1000</title>
 <meta name="description" content="Châteaux d&#39;eau et réservoirs mesurés chaque minute : débit entrant, débit sortant, niveau et température, détection de fuites, alarmes, historique pour l&#39;ARS et page publique pour les habitants.">
-<meta name="generator" content="altitude1000-site v0.6.0">
+<meta name="generator" content="altitude1000-site v0.7.0">
 <meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/fr/eau-potable/">
 <link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/eau-potable/">
 <link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/drinking-water/">
@@ -17,11 +17,11 @@
 <meta property="og:description" content="Châteaux d&#39;eau et réservoirs mesurés chaque minute : débit entrant, débit sortant, niveau et température, détection de fuites, alarmes, historique pour l&#39;ARS et page publique pour les habitants.">
 <meta property="og:url" content="https://altitude1000.nl/fr/eau-potable/">
 <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/css/site.css?v=0.6.0">
+<link rel="stylesheet" href="../../assets/css/site.css?v=0.7.0">
 </head>
 <body class="page-water">
 <a class="skip" href="#content">Aller au contenu</a>
-<div class="draft" role="note">Brouillon v0.6.0 : pas encore publié. Les textes sur fond jaune restent à compléter.</div><header class="site-header">
+<div class="draft" role="note">Brouillon v0.7.0 : pas encore publié. Les textes sur fond jaune restent à compléter.</div><header class="site-header">
 <div class="wrap">
 <a class="brand" href="/fr/" aria-label="ALTITUDE1000 — Accueil">
 <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 30 L15 10 L22 21 L27 14 L37 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 35 q4.25 -3 8.5 0 t8.5 0 t8.5 0 t8.5 0" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linecap="round"/></svg>
@@ -53,9 +53,8 @@
 <h2>Ce qui manque aujourd&#39;hui, c&#39;est la mesure continue</h2>
 <p>Beaucoup de communes décident encore à partir d&#39;un relevé fait une ou deux fois par semaine lors d&#39;une ronde. Entre deux rondes, personne ne sait si le réservoir se vide lentement, si la source faiblit, si une fuite vide la réserve nuit après nuit, ni combien d&#39;heures d&#39;eau il reste vraiment.</p>
 </section>
-<figure class="schema">
-<a href="../../assets/img/schema-fr-1700.png"><img src="../../assets/img/schema-fr-1000.png" srcset="../../assets/img/schema-fr-1000.png 1000w, ../../assets/img/schema-fr-1700.png 1700w" sizes="(max-width: 900px) 100vw, 900px" width="1000" height="576" alt="Schéma : l&#39;unité de contrôle au château d&#39;eau mesure niveau, débit entrant, débit sortant et température, transmet les données par radio LoRa chaque minute à une unité distante reliée à internet, qui alimente le tableau de bord, les alertes Telegram et la page publique en option." loading="lazy"></a>
-<figcaption>Du château d&#39;eau au téléphone de l&#39;agent. Les valeurs du schéma sont données à titre d&#39;illustration.</figcaption>
+<figure class="schema"><a href="../../assets/img/schema-reservoir-fr-1700.png"><img src="../../assets/img/schema-reservoir-fr-1000.png" srcset="../../assets/img/schema-reservoir-fr-1000.png 1000w, ../../assets/img/schema-reservoir-fr-1700.png 1700w" sizes="(max-width: 900px) 100vw, 900px" width="1000" height="576" alt="Schéma : sur un réservoir semi-enterré, l&#39;unité de commande mesure le niveau, les débits entrant et sortant et la température de l&#39;eau, et transmet les données par radio LoRa chaque minute à une unité déportée. Sur site, le tableau de bord fonctionne en Ethernet ou Wi-Fi sans internet. À distance, il n&#39;est accessible que par une connexion VPN sécurisée ; les alertes et commandes Telegram passent par une connexion sortante ; la page publique en option reçoit les données en sens unique." loading="lazy"></a>
+<figcaption>Du réservoir au téléphone de l&#39;agent. Les valeurs du schéma sont données à titre d&#39;illustration.</figcaption>
 </figure>
 <section>
 <h2>Production, stockage, consommation — mesurés chaque minute</h2>
@@ -129,8 +128,8 @@
 </ul>
 </div>
 </div>
-<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.6.0</span></div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.7.0</span></div>
 </footer>
-<script src="../../assets/js/site.js?v=0.6.0" defer></script>
+<script src="../../assets/js/site.js?v=0.7.0" defer></script>
 </body>
 </html>
