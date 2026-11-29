@@ -1,8 +1,9 @@
-<?php // ALTITUDE1000 — api/common.php — v0.5.0
+<?php // ALTITUDE1000 — api/common.php — v0.5.1
 // Shared helpers for api/contact.php: settings, data folder, rate limit, mail. Does nothing when opened on its own.
 //
 // Data lives OUTSIDE the website folder, in ../altitude1000-data/ next to altitude1000/, so a deploy never touches it.
-// Settings can be overridden in ../altitude1000-data/config.php (never in GitHub), e.g.
+// The recipient and sender come from api/site.php, written by build.py from src/data/shared.json → site.
+// They can still be overridden in ../altitude1000-data/config.php (never in GitHub), e.g.
 //   <?php return ['contact_to' => 'aqua@altitude1000.com'];
 
 declare(strict_types=1);
