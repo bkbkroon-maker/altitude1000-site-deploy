@@ -1,4 +1,4 @@
-/* ALTITUDE1000 — site.js — v0.10.0 — mobile menu and contact form */
+/* ALTITUDE1000 — site.js — v0.10.1 — mobile menu and contact form */
 (function () {
   var btn = document.querySelector(".menu-toggle"), nav = document.getElementById("site-nav");
   if (btn && nav) btn.addEventListener("click", function () {
@@ -28,7 +28,7 @@
 
   // PDFs: "View" opens the document in a window over the page on large screens. Phones and tablets cannot show a PDF
   // inside a page reliably, so there (and without JavaScript) the link simply opens the PDF in the device's own viewer.
-  var bigScreen = window.matchMedia("(min-width: 900px) and (pointer: fine)");
+  var bigScreen = window.matchMedia("(min-width: 700px) and (pointer: fine)");
   document.querySelectorAll("a.pdf-view").forEach(function (a) {
     a.addEventListener("click", function (e) {
       if (!bigScreen.matches || typeof HTMLDialogElement !== "function") return;
