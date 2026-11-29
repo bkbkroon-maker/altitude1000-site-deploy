@@ -1,4 +1,4 @@
-# ALTITUDE1000 — .htaccess — v0.8.0
+# ALTITUDE1000 — .htaccess — v0.9.0
 # For OVH web hosting (multisite folder altitude1000/, deployed from the GitHub branch ovh-deploy).
 # The domain lines are filled in by build.py; do not write a domain here by hand.
 

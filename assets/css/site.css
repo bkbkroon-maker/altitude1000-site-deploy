@@ -1,4 +1,4 @@
-/* ALTITUDE1000 — site.css — v0.8.0 — palette « bleu pétrole et orange », institutional ("model B") */
+/* ALTITUDE1000 — site.css — v0.9.0 — palette « bleu pétrole et orange », institutional ("model B") */
 :root {
   --petrol: #0f4c5c; --petrol-dark: #0a3640; --petrol-soft: #e7f0f2; --petrol-line: #c9dde2;
   --orange: #e2762a; --orange-dark: #b9581a;
@@ -26,7 +26,7 @@ p { margin: 0 0 1em; }
 mark.ph { background: #fff07a; color: #4a3d00; padding: 0 .15em; }
 
 /* buttons */
-.btn { display: inline-block; padding: .7em 1.3em; border-radius: 6px; font-weight: 600; text-decoration: none; border: 2px solid transparent; cursor: pointer; font: inherit; font-weight: 600; }
+.btn { white-space: nowrap; display: inline-block; padding: .7em 1.3em; border-radius: 6px; font-weight: 600; text-decoration: none; border: 2px solid transparent; cursor: pointer; font: inherit; font-weight: 600; }
 .btn-sm { padding: .45em .9em; font-size: .92rem; }
 .btn-orange { background: var(--orange); color: #fff; } .btn-orange:hover { background: var(--orange-dark); color: #fff; }
 .btn-petrol { background: var(--petrol); color: #fff; } .btn-petrol:hover { background: var(--petrol-dark); color: #fff; }
@@ -39,7 +39,7 @@ mark.ph { background: #fff07a; color: #4a3d00; padding: 0 .15em; }
 .brand .mark { width: 36px; height: 36px; color: var(--petrol); }
 .brand b, .foot-brand b { color: var(--orange); font-weight: 700; }
 .nav { display: flex; gap: 20px; margin-left: auto; }
-.nav a { text-decoration: none; color: var(--ink); font-weight: 500; padding: 4px 0; border-bottom: 2px solid transparent; }
+.nav a { white-space: nowrap; text-decoration: none; color: var(--ink); font-weight: 500; padding: 4px 0; border-bottom: 2px solid transparent; }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--petrol); border-bottom-color: var(--orange); }
 .header-tools { display: flex; align-items: center; gap: 14px; }
 .langs { display: flex; gap: 4px; }
@@ -157,11 +157,16 @@ mark.ph { background: #fff07a; color: #4a3d00; padding: 0 .15em; }
   .timeline, .points { grid-template-columns: repeat(2, 1fr); }
   .site-footer .cols { grid-template-columns: 1fr 1fr; }
 }
-@media (max-width: 860px) {
+.brand, .brand svg, .brand img { flex-shrink: 0; }
+/* the menu folds into the ☰ button before its items would wrap (6 items in French need ~1180 px) */
+@media (max-width: 1180px) {
   .menu-toggle { display: block; }
   .nav { display: none; position: absolute; top: 68px; left: 0; right: 0; background: #fff; flex-direction: column; gap: 0; padding: 8px 22px 16px; border-bottom: 1px solid var(--petrol-line); }
   .nav.open { display: flex; }
   .nav a { padding: 10px 0; }
+  .header-tools { margin-left: auto; }
+}
+@media (max-width: 860px) {
   .header-tools .btn { display: none; }
   .cards-3, .split, .contact-layout, .row2 { grid-template-columns: 1fr; }
   .points, .timeline { grid-template-columns: 1fr; }
@@ -250,3 +255,13 @@ mark.ph { background: #fff07a; color: #4a3d00; padding: 0 .15em; }
 .scr-foot { text-align: center; font-size: .66rem; color: #7a878f; margin-top: 8px; }
 .scr-note { font-size: .88rem; color: #5b6770; }
 @media (max-width: 900px) { .scr-grid, .scr-cols { grid-template-columns: 1fr; } }
+
+/* FAQ (v0.9.0) */
+.faq h2 { margin-top: 34px; }
+.faq details { border-bottom: 1px solid #dfe7ea; padding: 4px 0; }
+.faq summary { cursor: pointer; font-weight: 600; color: var(--petrol); padding: 12px 28px 12px 0; list-style: none; position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 8px; font-size: 1.4rem; color: var(--orange); }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { margin: 0 0 12px; }
+.faq-more { margin-top: 32px; display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-weight: 600; }

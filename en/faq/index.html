@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frequently asked questions — ALTITUDE1000</title>
+<meta name="description" content="Answers about ALTITUDE1000: radio link without mobile network, existing sensors, power, installation, alerts, security, data and cost.">
+<meta name="generator" content="altitude1000-site v0.9.0">
+<meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/en/faq/">
+<link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/faq/">
+<link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/faq/">
+<link rel="alternate" hreflang="x-default" href="https://altitude1000.nl/fr/faq/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="ALTITUDE1000">
+<meta property="og:title" content="Frequently asked questions — ALTITUDE1000">
+<meta property="og:description" content="Answers about ALTITUDE1000: radio link without mobile network, existing sensors, power, installation, alerts, security, data and cost.">
+<meta property="og:url" content="https://altitude1000.nl/en/faq/">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/site.css?v=0.9.0">
+</head>
+<body class="page-faq">
+<a class="skip" href="#content">Skip to content</a>
+<div class="draft" role="note">Draft v0.9.0: not published yet. Texts on a yellow background still need to be completed.</div><header class="site-header">
+<div class="wrap">
+<a class="brand" href="/en/" aria-label="ALTITUDE1000 — Home">
+<svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 30 L15 10 L22 21 L27 14 L37 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 35 q4.25 -3 8.5 0 t8.5 0 t8.5 0 t8.5 0" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linecap="round"/></svg>
+<span>ALTITUDE<b>1000</b></span>
+</a>
+<nav class="nav" id="site-nav" aria-label="Main menu">
+<a href="/en/drinking-water/">Drinking water</a>
+<a href="/en/hydroelectricity/">Hydroelectricity</a>
+<a href="/en/how-it-works/">How it works</a>
+<a href="/en/reference/">Reference</a>
+<a href="/en/about/">About</a>
+<a href="/en/faq/" aria-current="page">FAQ</a>
+</nav>
+<div class="header-tools">
+<div class="langs" role="group" aria-label="Language">
+<a href="/fr/faq/" lang="fr" hreflang="fr" title="Français">FR</a><a href="/en/faq/" lang="en" hreflang="en" title="English" aria-current="true">EN</a></div>
+<a class="btn btn-orange btn-sm" href="/en/contact/">Contact us</a>
+<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg></button>
+</div>
+</div>
+</header>
+<main id="content">
+<section class="page-head">
+<div class="wrap">
+<h1>Frequently asked questions</h1>
+<p class="lead">The questions we are asked most often. Yours is not here? Contact us.</p>
+</div>
+</section>
+<article class="wrap text-page faq">
+<section>
+<h2>The system</h2>
+<details>
+<summary>What does ALTITUDE1000 do?</summary>
+<p>It measures water — the level of a lake or reservoir and, for drinking water, the inflow and outflow — every minute, sends the readings over a private radio link to a receiving unit, and passes them on to the people responsible: a dashboard, Telegram alerts and, if you wish, a public page for residents.</p>
+</details>
+<details>
+<summary>Who is it for?</summary>
+<p>Communes and water syndicates responsible for a village reservoir, small hydroelectric plants whose lake or intake is far from the plant, and inter-municipal and departmental authorities that want a view of several sites.</p>
+</details>
+<details>
+<summary>Does it need a mobile network or an internet connection at the site?</summary>
+<p>No. The field unit talks to the receiving unit over a private LoRa radio link, without a SIM card. It is proven over 4.5 km of mountain terrain at 433 MHz and works up to 10 km depending on frequency and terrain. Where it suits the site better, Ethernet, Wi-Fi or the mobile network (GSM) can be used instead.</p>
+</details>
+<details>
+<summary>What happens if the radio link drops?</summary>
+<p>The field unit keeps the readings and sends them once the link is back: no gaps and no invented data in the history. The system also reports its own silence, so a lost link raises an alert.</p>
+</details>
+<details>
+<summary>Can I keep my existing sensors and automation?</summary>
+<p>Usually, yes. The units accept <span class="nw">4–20 mA</span> and RS485 Modbus sensors (level, flow, radar, pressure). At a hydroelectric plant, the receiving unit can feed your existing PLC with a dual <span class="nw">4–20 mA</span> output or an RS485 Modbus link — wired on site, so it works without internet.</p>
+</details>
+</section>
+<section>
+<h2>Power and installation</h2>
+<details>
+<summary>How much power does it use?</summary>
+<p>About 1.5 W for a complete field unit (controller, LoRa radio and sensors), measured on three units in November 2026. A small solar panel and a battery are enough for a remote site; mains power (24 V or 230 V) also works.</p>
+</details>
+<details>
+<summary>What does installation involve?</summary>
+<p>For drinking water: the control unit at the reservoir in an IP65/IP67 enclosure, and ultrasonic flow meters clamped onto the existing pipes — no pipe cutting, no civil works, no contact with the water. At the town hall there is no server or software to install: a browser and a phone are enough.</p>
+<p>You can install the units yourself with our guidelines and support, or have them installed by a trained partner.</p>
+</details>
+<details>
+<summary>Does it work through the winter in the mountains?</summary>
+<p>The reference system runs at about 1,700 m altitude, on solar panels and batteries, through the mountain winter, and has been in service since April 2026. The enclosures are IP65/IP67.</p>
+</details>
+</section>
+<section>
+<h2>Alerts and access</h2>
+<details>
+<summary>How are we alerted?</summary>
+<p>By Telegram, to the people you choose — technical staff, the elected official on call, a contractor — when a level threshold is crossed, the inflow drops, consumption is abnormal, a sensor fails or the link is lost. SMS and e-mail alerts are in development. A daily report gives yesterday&#39;s volumes, the level and the estimated autonomy.</p>
+</details>
+<details>
+<summary>Who can change settings or send commands?</summary>
+<p>Only authorised people: on site over the local network, remotely only through a secure VPN connection, and by Telegram, where commands are limited to registered users with a role — for example, only full-access users can operate a valve. The unit itself connects out to Telegram: no connection comes in from the internet.</p>
+</details>
+<details>
+<summary>Is the public page safe?</summary>
+<p>The public page is read-only: data is pushed out to it, and nothing comes back into the system. It shows reservoir data only — no household data is collected or shown.</p>
+</details>
+</section>
+<section>
+<h2>Data and cost</h2>
+<details>
+<summary>Who owns the data, and where is it kept?</summary>
+<p>The data belongs to you, the customer. Measurements are kept for five years at full detail, or as long as you wish, and can be exported at any time. The data is hosted in France.</p>
+</details>
+<details>
+<summary>What does it cost?</summary>
+<p>Each system is adapted to the site. You pay once for the equipment and its set-up, plus an annual subscription for support, feature updates and the web portal. Contact us for a proposal for your site.</p>
+</details>
+<details>
+<summary>What if a unit fails?</summary>
+<p>Spare sensors are kept in stock, and the units send their configuration backups automatically, so a replacement can be set up quickly.</p>
+</details>
+</section>
+<p class="faq-more">Another question? <a class="btn btn-orange" href="/en/contact/">Contact us</a></p>
+</article><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "It measures water \u2014 the level of a lake or reservoir and, for drinking water, the inflow and outflow \u2014 every minute, sends the readings over a private radio link to a receiving unit, and passes them on to the people responsible: a dashboard, Telegram alerts and, if you wish, a public page for residents."}, "name": "What does ALTITUDE1000 do?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "Communes and water syndicates responsible for a village reservoir, small hydroelectric plants whose lake or intake is far from the plant, and inter-municipal and departmental authorities that want a view of several sites."}, "name": "Who is it for?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "No. The field unit talks to the receiving unit over a private LoRa radio link, without a SIM card. It is proven over 4.5 km of mountain terrain at 433 MHz and works up to 10 km depending on frequency and terrain. Where it suits the site better, Ethernet, Wi-Fi or the mobile network (GSM) can be used instead."}, "name": "Does it need a mobile network or an internet connection at the site?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "The field unit keeps the readings and sends them once the link is back: no gaps and no invented data in the history. The system also reports its own silence, so a lost link raises an alert."}, "name": "What happens if the radio link drops?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "Usually, yes. The units accept 4\u201320 mA and RS485 Modbus sensors (level, flow, radar, pressure). At a hydroelectric plant, the receiving unit can feed your existing PLC with a dual 4\u201320 mA output or an RS485 Modbus link \u2014 wired on site, so it works without internet."}, "name": "Can I keep my existing sensors and automation?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "About 1.5 W for a complete field unit (controller, LoRa radio and sensors), measured on three units in November 2026. A small solar panel and a battery are enough for a remote site; mains power (24 V or 230 V) also works."}, "name": "How much power does it use?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "For drinking water: the control unit at the reservoir in an IP65/IP67 enclosure, and ultrasonic flow meters clamped onto the existing pipes \u2014 no pipe cutting, no civil works, no contact with the water. At the town hall there is no server or software to install: a browser and a phone are enough. You can install the units yourself with our guidelines and support, or have them installed by a trained partner."}, "name": "What does installation involve?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "The reference system runs at about 1,700 m altitude, on solar panels and batteries, through the mountain winter, and has been in service since April 2026. The enclosures are IP65/IP67."}, "name": "Does it work through the winter in the mountains?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "By Telegram, to the people you choose \u2014 technical staff, the elected official on call, a contractor \u2014 when a level threshold is crossed, the inflow drops, consumption is abnormal, a sensor fails or the link is lost. SMS and e-mail alerts are in development. A daily report gives yesterday\u0027s volumes, the level and the estimated autonomy."}, "name": "How are we alerted?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "Only authorised people: on site over the local network, remotely only through a secure VPN connection, and by Telegram, where commands are limited to registered users with a role \u2014 for example, only full-access users can operate a valve. The unit itself connects out to Telegram: no connection comes in from the internet."}, "name": "Who can change settings or send commands?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "The public page is read-only: data is pushed out to it, and nothing comes back into the system. It shows reservoir data only \u2014 no household data is collected or shown."}, "name": "Is the public page safe?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "The data belongs to you, the customer. Measurements are kept for five years at full detail, or as long as you wish, and can be exported at any time. The data is hosted in France."}, "name": "Who owns the data, and where is it kept?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "Each system is adapted to the site. You pay once for the equipment and its set-up, plus an annual subscription for support, feature updates and the web portal. Contact us for a proposal for your site."}, "name": "What does it cost?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "Spare sensors are kept in stock, and the units send their configuration backups automatically, so a replacement can be set up quickly."}, "name": "What if a unit fails?"}]}</script>
+</main>
+<footer class="site-footer">
+<div class="wrap cols">
+<div>
+<p class="foot-brand">ALTITUDE<b>1000</b></p>
+<p>Website and software in French and English; other languages in development and on request.</p>
+<p class="badge-fr">Data hosted in France</p>
+</div>
+<div>
+<h2>Contact</h2>
+<ul>
+<li><a href="mailto:aqua@altitude1000.com">aqua@altitude1000.com</a></li>
+<li><a href="tel:+33766741474">+33 7 66 74 14 74</a></li><li>Altitude1000</li><li>3 Carrer Estret</li><li>66500 Nohèdes</li><li>France</li></ul>
+</div>
+<div>
+<h2>Company</h2>
+<ul>
+<li>Altitude1000.com, Bin Kroon, entrepreneur individuel (EI)</li>
+<li>SIRET <mark class="ph">[SIRET]</mark></li>
+<li>BKB-Kroondomeinen BV · KvK <mark class="ph">[KvK number]</mark></li>
+</ul>
+</div>
+<div>
+<h2>Information</h2>
+<ul>
+<li><a href="/en/downloads/">Downloads</a></li><li><a href="/en/legal-notice/">Legal notice</a></li><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/contact/">Contact</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.9.0</span></div>
+</footer>
+<script src="../../assets/js/site.js?v=0.9.0" defer></script>
+</body>
+</html>
