@@ -1,7 +1,7 @@
-/* ALTITUDE1000 — demo.js — v0.12.0 — animated reservoir demo on the home page.
+/* ALTITUDE1000 — demo.js — v0.12.1 — animated reservoir demo on the home page.
    Everything is simulated here, in the visitor's browser: the public site never connects to a unit.
-   A day of 24 h runs in 60 s. The reservoir (30 000 L, 600 cm, like the RX-CONTROL demo) stays between 72 % and 95 %
-   (BKB: never show a low reservoir). Pauses off-screen; a still picture for visitors who turned off animations. */
+   A day of 24 h runs in 60 s. The reservoir (30 000 L, 600 cm, like the RX-CONTROL demo) stays between 66 % (evening
+   low) and 95 % (end of the night), always above the 60 % alarm line (BKB: never show a low reservoir). Pauses off-screen; a still picture for visitors who turned off animations. */
 (function () {
   "use strict";
   var el = document.getElementById("demo");
@@ -23,10 +23,11 @@
   function src(m) { return SRC + 0.35 * Math.sin(m / 41) + 0.2 * Math.sin(m / 7); }
   var L = [], acc = 0, lo = 1e9, hi = -1e9;
   for (m = 0; m < N; m++) { acc += src(m) - U[m]; L[m] = acc; lo = Math.min(lo, acc); hi = Math.max(hi, acc); }
-  for (m = 0; m < N; m++) L[m] = 0.72 + 0.23 * (L[m] - lo) / (hi - lo);   // fraction full, 72–95 %
+  for (m = 0; m < N; m++) L[m] = 0.66 + 0.29 * (L[m] - lo) / (hi - lo);   // fraction full, 66–95 %
 
-  // 24 h chart (scale 60–100 %)
-  var y = function (f) { return 62 - (f - 0.6) / 0.4 * 58; };
+  // 24 h chart (scale 50–100 %), with the 60 % alarm line
+  var y = function (f) { return 62 - (f - 0.5) / 0.5 * 58; };
+  $("dm-alarm").setAttribute("y1", y(0.6).toFixed(1)); $("dm-alarm").setAttribute("y2", y(0.6).toFixed(1));
   var d = "";
   for (m = 0; m < N; m += 10) d += (m ? " L" : "M") + (m / N * 300).toFixed(1) + " " + y(L[m]).toFixed(1);
   $("dm-line").setAttribute("d", d);
