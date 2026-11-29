@@ -1,9 +1,29 @@
-/* ALTITUDE1000 — site.js — v0.7.0 — mobile menu and contact form */
+/* ALTITUDE1000 — site.js — v0.8.0 — mobile menu and contact form */
 (function () {
   var btn = document.querySelector(".menu-toggle"), nav = document.getElementById("site-nav");
   if (btn && nav) btn.addEventListener("click", function () {
     var open = nav.classList.toggle("open");
     btn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+
+  // Enlarge a schematic on the page itself (a dialog over the page) instead of leaving the site.
+  // Without JavaScript the link still opens the large image.
+  document.querySelectorAll("a.zoom").forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      if (typeof HTMLDialogElement !== "function") return;          // very old browser: follow the link
+      e.preventDefault();
+      var dlg = document.createElement("dialog"), img = new Image(), close = document.createElement("button");
+      dlg.className = "zoom-dialog";
+      img.src = a.getAttribute("href"); img.alt = (a.querySelector("img") || {}).alt || "";
+      close.type = "button"; close.className = "zoom-close"; close.textContent = "×";
+      close.setAttribute("aria-label", a.dataset.close || "Close");
+      dlg.appendChild(close); dlg.appendChild(img); document.body.appendChild(dlg);
+      function shut() { dlg.close(); }
+      close.addEventListener("click", shut);
+      dlg.addEventListener("click", function (ev) { if (ev.target === dlg) shut(); });   // click on the backdrop
+      dlg.addEventListener("close", function () { dlg.remove(); a.focus(); });
+      dlg.showModal();
+    });
   });
 
   var form = document.getElementById("contact-form");

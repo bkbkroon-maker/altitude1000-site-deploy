@@ -1,1 +1,1 @@
-ALTITUDE1000 altitude1000.nl — v0.7.0 (server)
+ALTITUDE1000 altitude1000.nl — v0.8.0 (server)

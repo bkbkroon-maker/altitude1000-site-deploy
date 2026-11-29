@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How ALTITUDE1000 works — sensors, radio, alarms and portal</title>
 <meta name="description" content="From the sensor to the portal: measurements, communication options, alarms, data retention and security.">
-<meta name="generator" content="altitude1000-site v0.7.0">
+<meta name="generator" content="altitude1000-site v0.8.0">
 <meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/en/how-it-works/">
 <link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/comment-ca-marche/">
 <link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/how-it-works/">
@@ -17,11 +17,11 @@
 <meta property="og:description" content="From the sensor to the portal: measurements, communication options, alarms, data retention and security.">
 <meta property="og:url" content="https://altitude1000.nl/en/how-it-works/">
 <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/css/site.css?v=0.7.0">
+<link rel="stylesheet" href="../../assets/css/site.css?v=0.8.0">
 </head>
 <body class="page-technology">
 <a class="skip" href="#content">Skip to content</a>
-<div class="draft" role="note">Draft v0.7.0: not published yet. Texts on a yellow background still need to be completed.</div><header class="site-header">
+<div class="draft" role="note">Draft v0.8.0: not published yet. Texts on a yellow background still need to be completed.</div><header class="site-header">
 <div class="wrap">
 <a class="brand" href="/en/" aria-label="ALTITUDE1000 — Home">
 <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 30 L15 10 L22 21 L27 14 L37 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 35 q4.25 -3 8.5 0 t8.5 0 t8.5 0 t8.5 0" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linecap="round"/></svg>
@@ -48,7 +48,7 @@
 <h1>How it works</h1>
 <p class="lead">A field unit, a receiver and a secure portal. Simple to install, designed to run unattended for years.</p></div>
 </section>
-<article class="wrap text-page">
+<figure class="photo-band"><img src="../../assets/img/photos/lake-frozen-platform-1600.jpg" srcset="../../assets/img/photos/lake-frozen-platform-800.jpg 800w, ../../assets/img/photos/lake-frozen-platform-1600.jpg 1600w" sizes="100vw" width="1600" height="667" alt="The frozen lake in March, with the measuring platform standing in the ice."></figure><article class="wrap text-page">
 <section>
 <h2>In the field: the measuring unit</h2>
 <p>At the reservoir or lake, the unit reads the sensors continuously and transmits every minute. It accepts <span class="nw">4–20 mA</span> and RS485 Modbus sensors — level, flow, radar, pressure — and runs on mains power or on solar panels with batteries, in an IP65/IP67 enclosure.</p>
@@ -93,7 +93,57 @@
 <h2>Installation and support</h2>
 <p>You can install the units yourself, with our guidelines and support, or have them installed by a trained partner. Spare sensors are kept in stock. The units send their configuration backups automatically, so a replacement can be set up quickly. CE marking is in progress.</p>
 </section>
-<section class="compare">
+<section class="screens">
+<h2>What you see on screen</h2>
+<p>Two views of the same measurements: the dashboard for the people who run the installation, and the optional public page for residents.</p>
+<div class="scr-grid">
+<figure class="scr" aria-label="Operator dashboard">
+<div class="scr-op">
+<div class="scr-bar"><span class="scr-dot"></span>RX-Plant · dashboard<span class="scr-lan">local network</span></div>
+<div class="scr-tabs"><span class="on">Water</span><span>Signal</span><span>System</span><span>Network</span><span>Messages</span><span>Power</span></div>
+<div class="scr-panel">
+<div class="scr-k">Lake level — 21 days</div>
+<div class="scr-big">+1.4 <small>cm</small></div>
+<div class="scr-sub">overflow above the sill</div>
+<div class="scr-meta">level 120.6 cm · sill 119.2 cm · 2 min ago</div>
+<svg viewBox="0 0 400 150" class="scr-chart" role="img" aria-hidden="true">
+<g class="grid"><line x1="30" y1="20" x2="392" y2="20"/><line x1="30" y1="55" x2="392" y2="55"/><line x1="30" y1="90" x2="392" y2="90"/><line x1="30" y1="125" x2="392" y2="125"/></g>
+<path class="area" d="M30 104 L70 103 L90 101 L104 34 L118 62 L138 82 L152 70 L168 92 L190 112 L210 106 L232 76 L250 84 L270 88 L290 92 L302 30 L320 58 L346 80 L370 92 L392 96 L392 140 L30 140 Z"/>
+<path class="line" d="M30 104 L70 103 L90 101 L104 34 L118 62 L138 82 L152 70 L168 92 L190 112 L210 106 L232 76 L250 84 L270 88 L290 92 L302 30 L320 58 L346 80 L370 92 L392 96"/>
+<line class="sill" x1="30" y1="108" x2="392" y2="108"/>
+<text x="388" y="121" text-anchor="end" class="sill-t">concrete sill 119.2 cm</text>
+<text x="2" y="24" class="ax">131</text><text x="2" y="59" class="ax">127</text><text x="2" y="94" class="ax">123</text><text x="2" y="129" class="ax">119</text>
+</svg>
+<div class="scr-chips"><span>LoRa link OK</span><span>Battery 13.1 V</span><span>Valve open · confirmed</span></div>
+</div>
+</div>
+<figcaption>The operator dashboard: live value, history and system health. On site over the local network, remotely only through a secure VPN.</figcaption>
+</figure>
+<figure class="scr" aria-label="Public page">
+<div class="scr-pub">
+<div class="scr-pub-head"><strong>Your village&#39;s water</strong><span>Live information on our drinking water · updated automatically</span></div>
+<div class="scr-pub-body">
+<div class="scr-ok"><span class="tick">✓</span><div><strong>Our water reserve is healthy</strong><span>The reservoir is filling normally. Thank you for continuing to save water.</span></div></div>
+<div class="scr-cols">
+<div class="scr-card"><div class="scr-k2">Level of our reservoir</div>
+<div class="scr-tank"><div class="tank"><div class="fill" style="height:64%"></div></div><div><div class="pct">64%</div><div class="scr-sub2">reserve filled</div><div class="scr-sub2">19,200 L / 30,000 L</div></div></div>
+<div class="scr-flows"><span>● Source <b>7.3 L/min</b></span><span>● Consumption <b>16.6 L/min</b></span></div>
+<div class="scr-norestr">No restriction</div></div>
+<div class="scr-card"><div class="scr-k2">Ways to save water</div><ul><li>Take short showers rather than a bath (saves about 100 L).</li><li>Fix a dripping tap quickly (about 100 L a day lost).</li><li>Water the garden in the evening to limit evaporation.</li></ul></div>
+</div>
+<div class="scr-card"><div class="scr-k2">Village consumption — last 7 days (litres)</div>
+<div class="scr-bars"><div><span style="height:100%" class="hi"></span><i>−6d</i></div><div><span style="height:90%" class="hi"></span><i>−5d</i></div><div><span style="height:75%" class="lo"></span><i>−4d</i></div><div><span style="height:71%" class="lo"></span><i>−3d</i></div><div><span style="height:93%" class="hi"></span><i>−2d</i></div><div><span style="height:67%" class="lo"></span><i>yesterday</i></div><div><span style="height:65%" class="lo"></span><i>today</i></div></div>
+<div class="scr-avg">Average consumption: 5,686 L/day — thank you all for your efforts!</div></div>
+<div class="scr-foot">Reservoir data only · no household data is collected or shown · read-only page</div>
+</div>
+</div>
+<figcaption>The public page: the state of the resource for residents, in the community&#39;s own colours. Read-only — data is pushed to it, nothing comes back.</figcaption>
+</figure>
+</div>
+<p class="scr-note">Values shown are illustrative. The screens are simplified from the real dashboard and public page.</p>
+</section><div class="photo-row">
+<figure><img src="../../assets/img/photos/yagi-antenna-1000.jpg" srcset="../../assets/img/photos/yagi-antenna-500.jpg 500w, ../../assets/img/photos/yagi-antenna-1000.jpg 1000w" sizes="(max-width: 700px) 100vw, 33vw" width="1000" height="750" alt="Directional LoRa antenna on its mast against a blue sky." loading="lazy"><figcaption>Directional antenna for the long-range LoRa link.</figcaption></figure>
+</div><section class="compare">
 <h2>How it compares</h2>
 <p>An indicative comparison by product category. Capabilities depend on the chosen configuration.</p>
 <div class="table-scroll"><table>
@@ -141,12 +191,12 @@
 <div>
 <h2>Information</h2>
 <ul>
-<li><a href="/en/legal-notice/">Legal notice</a></li><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/contact/">Contact</a></li>
+<li><a href="/en/downloads/">Downloads</a></li><li><a href="/en/legal-notice/">Legal notice</a></li><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/contact/">Contact</a></li>
 </ul>
 </div>
 </div>
-<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.7.0</span></div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.8.0</span></div>
 </footer>
-<script src="../../assets/js/site.js?v=0.7.0" defer></script>
+<script src="../../assets/js/site.js?v=0.8.0" defer></script>
 </body>
 </html>

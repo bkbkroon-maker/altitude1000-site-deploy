@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Comment fonctionne ALTITUDE1000 — capteurs, radio, alarmes et portail</title>
 <meta name="description" content="Du capteur au portail : mesures, modes de communication, alarmes, conservation des données et sécurité.">
-<meta name="generator" content="altitude1000-site v0.7.0">
+<meta name="generator" content="altitude1000-site v0.8.0">
 <meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/fr/comment-ca-marche/">
 <link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/comment-ca-marche/">
 <link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/how-it-works/">
@@ -17,11 +17,11 @@
 <meta property="og:description" content="Du capteur au portail : mesures, modes de communication, alarmes, conservation des données et sécurité.">
 <meta property="og:url" content="https://altitude1000.nl/fr/comment-ca-marche/">
 <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/css/site.css?v=0.7.0">
+<link rel="stylesheet" href="../../assets/css/site.css?v=0.8.0">
 </head>
 <body class="page-technology">
 <a class="skip" href="#content">Aller au contenu</a>
-<div class="draft" role="note">Brouillon v0.7.0 : pas encore publié. Les textes sur fond jaune restent à compléter.</div><header class="site-header">
+<div class="draft" role="note">Brouillon v0.8.0 : pas encore publié. Les textes sur fond jaune restent à compléter.</div><header class="site-header">
 <div class="wrap">
 <a class="brand" href="/fr/" aria-label="ALTITUDE1000 — Accueil">
 <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 30 L15 10 L22 21 L27 14 L37 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 35 q4.25 -3 8.5 0 t8.5 0 t8.5 0 t8.5 0" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linecap="round"/></svg>
@@ -48,7 +48,7 @@
 <h1>Comment ça marche</h1>
 <p class="lead">Une unité de terrain, un récepteur et un portail sécurisé. Simple à installer, conçu pour fonctionner sans surveillance pendant des années.</p></div>
 </section>
-<article class="wrap text-page">
+<figure class="photo-band"><img src="../../assets/img/photos/lake-frozen-platform-1600.jpg" srcset="../../assets/img/photos/lake-frozen-platform-800.jpg 800w, ../../assets/img/photos/lake-frozen-platform-1600.jpg 1600w" sizes="100vw" width="1600" height="667" alt="Le lac gelé en mars, la plateforme de mesure prise dans la glace."></figure><article class="wrap text-page">
 <section>
 <h2>Sur le terrain : l&#39;unité de mesure</h2>
 <p>Au réservoir ou au lac, l&#39;unité lit les capteurs en continu et transmet chaque minute. Elle accepte les capteurs <span class="nw">4–20 mA</span> et RS485 Modbus — niveau, débit, radar, pression — et fonctionne sur secteur ou sur panneaux solaires avec batteries, dans un boîtier IP65/IP67.</p>
@@ -93,7 +93,57 @@
 <h2>Installation et assistance</h2>
 <p>Vous pouvez installer les unités vous-même, avec nos guides et notre assistance, ou les faire installer par un partenaire formé. Des capteurs de rechange sont en stock. Les unités envoient automatiquement leurs sauvegardes de configuration, pour qu&#39;un remplacement soit mis en service rapidement. Le marquage CE est en cours.</p>
 </section>
-<section class="compare">
+<section class="screens">
+<h2>Ce que vous voyez à l&#39;écran</h2>
+<p>Deux vues des mêmes mesures : le tableau de bord pour ceux qui exploitent l&#39;installation, et la page publique en option pour les habitants.</p>
+<div class="scr-grid">
+<figure class="scr" aria-label="Tableau de bord de l&#39;exploitant">
+<div class="scr-op">
+<div class="scr-bar"><span class="scr-dot"></span>RX-Plant · tableau de bord<span class="scr-lan">réseau local</span></div>
+<div class="scr-tabs"><span class="on">Eau</span><span>Signal</span><span>Système</span><span>Réseau</span><span>Messages</span><span>Énergie</span></div>
+<div class="scr-panel">
+<div class="scr-k">Niveau du lac — 21 jours</div>
+<div class="scr-big">+1,4 <small>cm</small></div>
+<div class="scr-sub">déversement au-dessus du seuil</div>
+<div class="scr-meta">niveau 120,6 cm · seuil 119,2 cm · il y a 2 min</div>
+<svg viewBox="0 0 400 150" class="scr-chart" role="img" aria-hidden="true">
+<g class="grid"><line x1="30" y1="20" x2="392" y2="20"/><line x1="30" y1="55" x2="392" y2="55"/><line x1="30" y1="90" x2="392" y2="90"/><line x1="30" y1="125" x2="392" y2="125"/></g>
+<path class="area" d="M30 104 L70 103 L90 101 L104 34 L118 62 L138 82 L152 70 L168 92 L190 112 L210 106 L232 76 L250 84 L270 88 L290 92 L302 30 L320 58 L346 80 L370 92 L392 96 L392 140 L30 140 Z"/>
+<path class="line" d="M30 104 L70 103 L90 101 L104 34 L118 62 L138 82 L152 70 L168 92 L190 112 L210 106 L232 76 L250 84 L270 88 L290 92 L302 30 L320 58 L346 80 L370 92 L392 96"/>
+<line class="sill" x1="30" y1="108" x2="392" y2="108"/>
+<text x="388" y="121" text-anchor="end" class="sill-t">seuil béton 119,2 cm</text>
+<text x="2" y="24" class="ax">131</text><text x="2" y="59" class="ax">127</text><text x="2" y="94" class="ax">123</text><text x="2" y="129" class="ax">119</text>
+</svg>
+<div class="scr-chips"><span>Liaison LoRa OK</span><span>Batterie 13,1 V</span><span>Vanne ouverte · confirmée</span></div>
+</div>
+</div>
+<figcaption>Le tableau de bord de l&#39;exploitant : valeur en direct, historique et état du système. Sur site par le réseau local, à distance uniquement par VPN sécurisé.</figcaption>
+</figure>
+<figure class="scr" aria-label="Page publique">
+<div class="scr-pub">
+<div class="scr-pub-head"><strong>L&#39;eau de votre village</strong><span>Le point d&#39;information sur notre eau potable · mis à jour automatiquement</span></div>
+<div class="scr-pub-body">
+<div class="scr-ok"><span class="tick">✓</span><div><strong>Notre réserve d&#39;eau est en bonne santé</strong><span>Le réservoir se remplit normalement. Merci de continuer à économiser l&#39;eau.</span></div></div>
+<div class="scr-cols">
+<div class="scr-card"><div class="scr-k2">Niveau de notre réservoir</div>
+<div class="scr-tank"><div class="tank"><div class="fill" style="height:64%"></div></div><div><div class="pct">64%</div><div class="scr-sub2">réserve remplie</div><div class="scr-sub2">19 200 L / 30 000 L</div></div></div>
+<div class="scr-flows"><span>● Source <b>7,3 L/min</b></span><span>● Consommation <b>16,6 L/min</b></span></div>
+<div class="scr-norestr">Aucune restriction</div></div>
+<div class="scr-card"><div class="scr-k2">Gestes pour économiser l&#39;eau</div><ul><li>Préférez des douches courtes plutôt qu&#39;un bain (environ 100 L économisés).</li><li>Réparez sans tarder un robinet qui goutte (environ 100 L perdus par jour).</li><li>Arrosez le jardin le soir pour limiter l&#39;évaporation.</li></ul></div>
+</div>
+<div class="scr-card"><div class="scr-k2">Consommation du village — 7 derniers jours (litres)</div>
+<div class="scr-bars"><div><span style="height:100%" class="hi"></span><i>−6 j</i></div><div><span style="height:90%" class="hi"></span><i>−5 j</i></div><div><span style="height:75%" class="lo"></span><i>−4 j</i></div><div><span style="height:71%" class="lo"></span><i>−3 j</i></div><div><span style="height:93%" class="hi"></span><i>−2 j</i></div><div><span style="height:67%" class="lo"></span><i>hier</i></div><div><span style="height:65%" class="lo"></span><i>auj.</i></div></div>
+<div class="scr-avg">Consommation moyenne : 5 686 L/jour — merci à tous pour vos efforts !</div></div>
+<div class="scr-foot">Données du réservoir uniquement · aucune donnée par foyer n&#39;est collectée ni affichée · page en lecture seule</div>
+</div>
+</div>
+<figcaption>La page publique : l&#39;état de la ressource pour les habitants, aux couleurs de la commune. En lecture seule — les données y sont envoyées, rien ne revient.</figcaption>
+</figure>
+</div>
+<p class="scr-note">Valeurs affichées à titre d&#39;exemple. Les écrans sont simplifiés à partir du vrai tableau de bord et de la vraie page publique.</p>
+</section><div class="photo-row">
+<figure><img src="../../assets/img/photos/yagi-antenna-1000.jpg" srcset="../../assets/img/photos/yagi-antenna-500.jpg 500w, ../../assets/img/photos/yagi-antenna-1000.jpg 1000w" sizes="(max-width: 700px) 100vw, 33vw" width="1000" height="750" alt="Antenne LoRa directionnelle sur son mât, sur fond de ciel bleu." loading="lazy"><figcaption>Antenne directionnelle pour la liaison LoRa longue portée.</figcaption></figure>
+</div><section class="compare">
 <h2>Comparaison</h2>
 <p>Comparaison indicative par catégorie de produit. Les fonctions dépendent de la configuration retenue.</p>
 <div class="table-scroll"><table>
@@ -141,12 +191,12 @@
 <div>
 <h2>Informations</h2>
 <ul>
-<li><a href="/fr/mentions-legales/">Mentions légales</a></li><li><a href="/fr/confidentialite/">Confidentialité</a></li><li><a href="/fr/contact/">Contact</a></li>
+<li><a href="/fr/telechargements/">Documents</a></li><li><a href="/fr/mentions-legales/">Mentions légales</a></li><li><a href="/fr/confidentialite/">Confidentialité</a></li><li><a href="/fr/contact/">Contact</a></li>
 </ul>
 </div>
 </div>
-<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.7.0</span></div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.8.0</span></div>
 </footer>
-<script src="../../assets/js/site.js?v=0.7.0" defer></script>
+<script src="../../assets/js/site.js?v=0.8.0" defer></script>
 </body>
 </html>
