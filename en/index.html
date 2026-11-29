@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ALTITUDE1000 — live water level monitoring for communes and hydro operators</title>
 <meta name="description" content="Remote monitoring of reservoirs, water towers and hydro intakes: measurements every minute, leak detection, alarms, five years of history and projections. Designed and built in the Pyrénées-Orientales.">
-<meta name="generator" content="altitude1000-site v0.13.0">
+<meta name="generator" content="altitude1000-site v0.13.1">
 <meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/en/">
 <link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/">
 <link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/">
@@ -17,11 +17,11 @@
 <meta property="og:description" content="Remote monitoring of reservoirs, water towers and hydro intakes: measurements every minute, leak detection, alarms, five years of history and projections. Designed and built in the Pyrénées-Orientales.">
 <meta property="og:url" content="https://altitude1000.nl/en/">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/css/site.css?v=0.13.0">
+<link rel="stylesheet" href="../assets/css/site.css?v=0.13.1">
 </head>
 <body class="page-home">
 <a class="skip" href="#content">Skip to content</a>
-<div class="draft" role="note">Draft v0.13.0: not published yet. Texts on a yellow background still need to be completed.</div><header class="site-header">
+<div class="draft" role="note">Draft v0.13.1: not published yet. Texts on a yellow background still need to be completed.</div><header class="site-header">
 <div class="wrap">
 <a class="brand" href="/en/" aria-label="ALTITUDE1000 — Home">
 <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 30 L15 10 L22 21 L27 14 L37 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 35 q4.25 -3 8.5 0 t8.5 0 t8.5 0 t8.5 0" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linecap="round"/></svg>
@@ -144,6 +144,7 @@
 <p>This is what the dashboard shows: the level of the reservoir, the water coming in from the source and going out to the village, and the net flow. Here a whole day runs in two minutes — the reservoir fills at night and follows the morning and evening peaks.</p>
 <p class="demo-note">Simulation for illustration: values are generated in your browser, not measured.</p>
 </div>
+<div class="demo-side">
 <figure class="demo-panel" id="demo" data-lang="en" data-close="Close" aria-label="Animated reservoir simulation: level, inflow and consumption over one day" tabindex="0" role="button" title="Click to enlarge">
 <div class="dp-top"><span class="dp-dot" aria-hidden="true"></span>Time: <b id="dm-clock">07:00</b> · simulated day</div>
 <div class="dp-card">
@@ -202,8 +203,9 @@
 </div>
 </div>
 <script type="application/json" id="dm-i18n">{"days": "days", "msg1": "\u26a0 Reservoir \u2014 low level: {pct} ({litres}). Falling {net}. Estimated autonomy {aut}.", "msg2": "\ud83d\udeb1 Below 50 %: the public page now shows \u00ab Restriction \u2014 please save water \u00bb.", "msg3": "\u2705 Back to normal: {pct}. Restriction lifted on the public page.", "ok": "No restriction", "restr": "Restriction in force", "warn": "Alert sent: low level"}</script>
-<figcaption class="dp-hint" aria-hidden="true">⤢ Click to enlarge</figcaption>
 </figure>
+<button type="button" class="demo-enlarge" id="dm-enlarge"><span aria-hidden="true">⤢</span> Click to enlarge</button>
+</div>
 </div>
 </section><section class="block">
 <div class="wrap">
@@ -273,8 +275,8 @@
 </ul>
 </div>
 </div>
-<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.13.0</span></div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.13.1</span></div>
 </footer>
-<script src="../assets/js/site.js?v=0.13.0" defer></script>
-<script src="../assets/js/demo.js?v=0.13.0" defer></script></body>
+<script src="../assets/js/site.js?v=0.13.1" defer></script>
+<script src="../assets/js/demo.js?v=0.13.1" defer></script></body>
 </html>
