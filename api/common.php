@@ -1,4 +1,4 @@
-<?php // ALTITUDE1000 — api/common.php — v0.12.3
+<?php // ALTITUDE1000 — api/common.php — v0.13.0
 // Shared helpers for api/contact.php: settings, data folder, rate limit, mail. Does nothing when opened on its own.
 //
 // Data lives OUTSIDE the website folder, in ../altitude1000-data/ next to altitude1000/, so a deploy never touches it.

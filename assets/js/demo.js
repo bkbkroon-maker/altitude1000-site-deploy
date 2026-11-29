@@ -1,4 +1,4 @@
-/* ALTITUDE1000 — demo.js — v0.12.3 — animated reservoir demo on the home page.
+/* ALTITUDE1000 — demo.js — v0.13.0 — animated reservoir demo on the home page.
    Everything is simulated here, in the visitor's browser: the public site never connects to a unit.
    A day of 24 h runs in 120 s. The reservoir (30 000 L, 600 cm, like the RX-CONTROL demo) stays between 66 % (evening
    low) and 95 % (end of the night), always above the 60 % alarm line (BKB: never show a low reservoir). Pauses off-screen; a still picture for visitors who turned off animations. */
@@ -25,18 +25,56 @@
   for (m = 0; m < N; m++) { acc += src(m) - U[m]; L[m] = acc; lo = Math.min(lo, acc); hi = Math.max(hi, acc); }
   for (m = 0; m < N; m++) L[m] = 0.66 + 0.29 * (L[m] - lo) / (hi - lo);   // fraction full, 66–95 %
 
-  // 24 h chart (scale 50–100 %), with the 60 % alarm line
-  var y = function (f) { return 62 - (f - 0.5) / 0.5 * 58; };
+  var VIN = [], VOUT = [], ai = 0, ao = 0, DAYUSE = sum;            // litres since midnight
+  for (m = 0; m < N; m++) { ai += src(m); ao += U[m]; VIN[m] = ai; VOUT[m] = ao; }
+  var T = {}; try { T = JSON.parse($("dm-i18n").textContent); } catch (e) {}
+
+  // 24 h chart (scale 40–100 %), with the 60 % alarm line and the 50 % restriction line
+  var y = function (f) { return 62 - (f - 0.4) / 0.6 * 58; };
   $("dm-alarm").setAttribute("y1", y(0.6).toFixed(1)); $("dm-alarm").setAttribute("y2", y(0.6).toFixed(1));
+  $("dm-restr").setAttribute("y1", y(0.5).toFixed(1)); $("dm-restr").setAttribute("y2", y(0.5).toFixed(1));
   var d = "";
   for (m = 0; m < N; m += 10) d += (m ? " L" : "M") + (m / N * 300).toFixed(1) + " " + y(L[m]).toFixed(1);
   $("dm-line").setAttribute("d", d);
   $("dm-area").setAttribute("d", d + " L300 62 L0 62 Z");
 
   var water = $("dm-water"), wave = $("dm-wave"), TOP = 23.5, BOT = 172.5;
+  var state = "ok", demo = null, DEMO_S = 16, btn = $("dm-alarm-btn");
+  function fill(tpl, f, litres, net) {
+    return (tpl || "").replace("{pct}", nf0.format(f * 100) + " %").replace("{litres}", nf0.format(Math.round(litres / 50) * 50) + " L")
+      .replace("{net}", nf1.format(Math.abs(net)) + " L/min").replace("{aut}", nf1.format(litres / DAYUSE) + " " + (T.days || "days"));
+  }
+  function setState(st, f, litres, net) {
+    var prev = state; state = st;
+    el.classList.toggle("st-warn", st === "warn"); el.classList.toggle("st-restr", st === "restr");
+    $("dm-status").textContent = "● " + (T[st] || "");
+    if (!demo) return;
+    if (prev === "ok" && st !== "ok") { $("dm-msg1-t").textContent = fill(T.msg1, f, litres, net); $("dm-msg1").hidden = false; }
+    if (st === "restr") $("dm-msg2").hidden = false;
+  }
+  function endDemo(f) {
+    demo = null; btn.disabled = false;
+    $("dm-msg2-t").textContent = fill(T.msg3, f, f * CAP, 0); $("dm-msg2").hidden = false;
+  }
+  if (btn) btn.addEventListener("click", function (e) {
+    e.stopPropagation();
+    if (demo) return;
+    $("dm-msg1").hidden = true; $("dm-msg2").hidden = true;
+    $("dm-msg2-t").textContent = T.msg2 || "";
+    demo = { t0: performance.now() }; btn.disabled = true;
+  });
   function draw(t) {
     var mf = (t % DAY_MS) / DAY_MS * N, mi = Math.floor(mf) % N, f = L[mi];
-    var cm = f * H, litres = f * CAP, net = src(mi) - U[mi];
+    var net = src(mi) - U[mi];
+    if (demo) {                                                   // alarm demo: a temporary drop below 60 % and 50 %
+      var s = (performance.now() - demo.t0) / 1000;
+      if (s > DEMO_S) { endDemo(f); } else {
+        var k = s < 8 ? 0.5 - 0.5 * Math.cos(Math.PI * s / 8) : s < 11 ? 1 : 0.5 + 0.5 * Math.cos(Math.PI * (s - 11) / (DEMO_S - 11));
+        f = f + (0.46 - f) * k;                                    // down to 46 %, then back
+        net = s < 11 ? -(18 + 4 * Math.sin(s)) : 9;
+      }
+    }
+    var cm = f * H, litres = f * CAP;
     var wy = BOT - f * (BOT - TOP);
     water.setAttribute("y", wy.toFixed(1)); water.setAttribute("height", (BOT - wy + 2).toFixed(1));
     var ph = t / 400, w = "M80 " + wy.toFixed(1);
@@ -48,9 +86,18 @@
     $("dm-cm").textContent = nf0.format(cm) + " cm";
     $("dm-vol").textContent = nf0.format(Math.round(litres / 50) * 50) + " L · " + nf0.format(cm) + " cm / 600 cm";
     $("dm-src").textContent = nf1.format(src(mi)) + " L/min";
-    $("dm-use").textContent = nf1.format(U[mi]) + " L/min";
+    $("dm-use").textContent = nf1.format(src(mi) - net) + " L/min";       // = consumption (higher during the alarm demo)
     $("dm-net").textContent = (net >= 0 ? "+" : "−") + nf1.format(Math.abs(net)) + " L/min " + (net >= 0 ? "↗" : "↘");
     $("dm-net").className = net >= 0 ? "up" : "down";
+    // states: normal / alert below 60 % / restriction below 50 %
+    var st = f < 0.5 ? "restr" : f < 0.6 ? "warn" : "ok";
+    if (st !== state) setState(st, f, litres, net);
+    // figures (enlarged view)
+    $("dm-in").textContent = nf0.format(Math.round(VIN[mi] / 10) * 10) + " L";
+    $("dm-out").textContent = nf0.format(Math.round(VOUT[mi] / 10) * 10) + " L";
+    $("dm-aut").textContent = nf1.format(litres / DAYUSE) + " " + (T.days || "days");
+    var lo2 = 1, hi2 = 0; for (var q = 0; q <= mi; q += 5) { lo2 = Math.min(lo2, L[q]); hi2 = Math.max(hi2, L[q]); }
+    $("dm-mm").textContent = nf0.format(lo2 * 100) + " % / " + nf0.format(hi2 * 100) + " %";
     var nx = (mi / N * 300).toFixed(1);
     $("dm-now").setAttribute("x1", nx); $("dm-now").setAttribute("x2", nx);
   }
@@ -69,6 +116,7 @@
     close.addEventListener("click", function (e) { e.stopPropagation(); dlg.close(); });
     dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
     dlg.addEventListener("close", function () {
+      if (demo) { demo = null; btn.disabled = false; } $("dm-msg1").hidden = true; $("dm-msg2").hidden = true;
       el.classList.remove("big"); el.setAttribute("role", "button"); el.tabIndex = 0;
       home.insertBefore(el, next); dlg.remove(); dlg = null; el.focus();
     });

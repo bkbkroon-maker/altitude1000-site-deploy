@@ -1,4 +1,4 @@
-/* ALTITUDE1000 — site.js — v0.12.3 — mobile menu and contact form */
+/* ALTITUDE1000 — site.js — v0.13.0 — mobile menu and contact form */
 (function () {
   // the menu is always visible (no fold-away menu button since v0.11.0)
 

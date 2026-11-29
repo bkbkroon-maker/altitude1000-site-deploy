@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ALTITUDE1000 — suivi en direct des niveaux d&#39;eau pour les communes et l&#39;hydroélectricité</title>
 <meta name="description" content="Télésurveillance des réservoirs, châteaux d&#39;eau et prises d&#39;eau hydroélectriques : mesures chaque minute, détection de fuites, alarmes, cinq ans d&#39;historique et projections. Conçu et fabriqué dans les Pyrénées-Orientales.">
-<meta name="generator" content="altitude1000-site v0.12.3">
+<meta name="generator" content="altitude1000-site v0.13.0">
 <meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/fr/">
 <link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/">
 <link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/">
@@ -17,11 +17,11 @@
 <meta property="og:description" content="Télésurveillance des réservoirs, châteaux d&#39;eau et prises d&#39;eau hydroélectriques : mesures chaque minute, détection de fuites, alarmes, cinq ans d&#39;historique et projections. Conçu et fabriqué dans les Pyrénées-Orientales.">
 <meta property="og:url" content="https://altitude1000.nl/fr/">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/css/site.css?v=0.12.3">
+<link rel="stylesheet" href="../assets/css/site.css?v=0.13.0">
 </head>
 <body class="page-home">
 <a class="skip" href="#content">Aller au contenu</a>
-<div class="draft" role="note">Brouillon v0.12.3 : pas encore publié. Les textes sur fond jaune restent à compléter.</div><header class="site-header">
+<div class="draft" role="note">Brouillon v0.13.0 : pas encore publié. Les textes sur fond jaune restent à compléter.</div><header class="site-header">
 <div class="wrap">
 <a class="brand" href="/fr/" aria-label="ALTITUDE1000 — Accueil">
 <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 30 L15 10 L22 21 L27 14 L37 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 35 q4.25 -3 8.5 0 t8.5 0 t8.5 0 t8.5 0" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linecap="round"/></svg>
@@ -155,8 +155,10 @@
 <rect x="80" y="22" width="76" height="152" rx="7" class="shell"/>
 <clipPath id="dm-clip"><rect x="81.5" y="23.5" width="73" height="149" rx="6"/></clipPath>
 <g clip-path="url(#dm-clip)"><rect id="dm-water" x="80" y="40" width="76" height="134" class="water"/><path id="dm-wave" class="wave" d=""/></g>
-<line x1="80" y1="83.1" x2="156" y2="83.1" class="reserve"/>
+<line id="dm-l60" x1="80" y1="83.1" x2="156" y2="83.1" class="reserve"/>
 <text x="76" y="94" class="reserve-t" text-anchor="end">alarme 60 %</text>
+<line id="dm-l50" x1="80" y1="98" x2="156" y2="98" class="restr"/>
+<text x="76" y="109" class="restr-t" text-anchor="end">restriction 50 %</text>
 <text id="dm-cm" x="118" y="166" class="cm" text-anchor="middle">516 cm</text>
 <text x="40" y="48" class="lbl src" text-anchor="middle">SOURCE</text>
 <line x1="4" y1="58" x2="74" y2="58" class="flow src"/><path d="M70 52 L80 58 L70 64 Z" class="head src"/>
@@ -169,17 +171,37 @@
 <div class="dp-pct"><span id="dm-pct">86%</span> <small>plein</small></div>
 <div class="dp-sub" id="dm-vol">25 800 L · 516 cm / 600 cm</div>
 <div class="dp-net">Débit net <b id="dm-net">+1.2 L/min ↗</b></div>
-<div class="dp-ok">● Aucune restriction</div>
+<div class="dp-ok" id="dm-status">● Aucune restriction</div>
 </div>
 </div>
 <div class="dp-chart-h">Niveau sur la journée</div>
 <svg class="dp-chart" viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true">
 <line x1="0" y1="62" x2="300" y2="62" class="base"/>
-<path id="dm-area" class="area" d=""/><line id="dm-alarm" x1="0" x2="300" y1="0" y2="0" class="alarm"/><path id="dm-line" class="line" d=""/>
+<path id="dm-area" class="area" d=""/><line id="dm-alarm" x1="0" x2="300" y1="0" y2="0" class="alarm"/><line id="dm-restr" x1="0" x2="300" y1="0" y2="0" class="restr"/><path id="dm-line" class="line" d=""/>
 <line id="dm-now" x1="0" y1="4" x2="0" y2="66" class="now"/>
 </svg>
 <div class="dp-hours" aria-hidden="true"><span>0 h</span><span>6 h</span><span>12 h</span><span>18 h</span><span>24 h</span></div>
 </div>
+<div class="dp-more">
+<div class="dp-what">
+<h3>Ce qui se passe quand…</h3>
+<ul><li><b>Le niveau passe sous 60 % —</b> une alerte Telegram part vers les personnes choisies (agent technique, élu d&#39;astreinte, prestataire), avec le niveau, la tendance et l&#39;autonomie estimée.</li><li><b>Il passe sous 50 % —</b> la page publique affiche un message de restriction, pour que les habitants économisent l&#39;eau.</li><li><b>Un capteur ou la liaison se tait —</b> une alerte aussi : le système signale son propre silence.</li></ul>
+</div>
+<div class="dp-side">
+<button type="button" class="btn btn-orange btn-sm" id="dm-alarm-btn">▶ Simuler une alarme</button>
+<div class="dp-phone" aria-live="polite">
+<div class="dp-msg" id="dm-msg1" hidden><span class="dp-msg-from">ALTITUDE1000 · Telegram</span><span id="dm-msg1-t"></span></div>
+<div class="dp-msg" id="dm-msg2" hidden><span class="dp-msg-from">ALTITUDE1000 · Telegram</span><span id="dm-msg2-t"></span></div>
+</div>
+<dl class="dp-figs">
+<div><dt>Entrée depuis minuit</dt><dd id="dm-in">–</dd></div>
+<div><dt>Sortie depuis minuit</dt><dd id="dm-out">–</dd></div>
+<div><dt>Autonomie estimée</dt><dd id="dm-aut">–</dd></div>
+<div><dt>Min / max du jour</dt><dd id="dm-mm">–</dd></div>
+</dl>
+</div>
+</div>
+<script type="application/json" id="dm-i18n">{"days": "jours", "msg1": "\u26a0 R\u00e9servoir \u2014 niveau bas : {pct} ({litres}). Baisse de {net}. Autonomie estim\u00e9e {aut}.", "msg2": "\ud83d\udeb1 Sous 50 % : la page publique affiche \u00ab Restriction \u2014 merci d\u0027\u00e9conomiser l\u0027eau \u00bb.", "msg3": "\u2705 Retour \u00e0 la normale : {pct}. Restriction lev\u00e9e sur la page publique.", "ok": "Aucune restriction", "restr": "Restriction en vigueur", "warn": "Alerte envoy\u00e9e : niveau bas"}</script>
 <figcaption class="dp-hint" aria-hidden="true">⤢ Cliquer pour agrandir</figcaption>
 </figure>
 </div>
@@ -251,8 +273,8 @@
 </ul>
 </div>
 </div>
-<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.12.3</span></div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.13.0</span></div>
 </footer>
-<script src="../assets/js/site.js?v=0.12.3" defer></script>
-<script src="../assets/js/demo.js?v=0.12.3" defer></script></body>
+<script src="../assets/js/site.js?v=0.13.0" defer></script>
+<script src="../assets/js/demo.js?v=0.13.0" defer></script></body>
 </html>
