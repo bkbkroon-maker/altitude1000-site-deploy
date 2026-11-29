@@ -1,4 +1,4 @@
-/* ALTITUDE1000 — site.css — v0.13.2 — palette « bleu pétrole et orange », institutional ("model B") */
+/* ALTITUDE1000 — site.css — v0.14.0 — palette « bleu pétrole et orange », institutional ("model B") */
 :root {
   --petrol: #0f4c5c; --petrol-dark: #0a3640; --petrol-soft: #e7f0f2; --petrol-line: #c9dde2;
   --orange: #e2762a; --orange-dark: #b9581a;
@@ -34,14 +34,17 @@ mark.ph { background: #fff07a; color: #4a3d00; padding: 0 .15em; }
 
 /* header */
 .site-header { background: #fff; border-bottom: 1px solid var(--petrol-line); position: sticky; top: 0; z-index: 20; }
-.site-header .wrap { display: flex; align-items: center; gap: 22px; min-height: 68px; }
+/* header in two rows on every screen (BKB): logo, languages and contact on top; the full menu on its own row below */
+.site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; column-gap: 22px; row-gap: 0; padding-top: 8px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--petrol-dark); font-weight: 700; font-size: 1.2rem; letter-spacing: .04em; }
 .brand .mark { width: 36px; height: 36px; color: var(--petrol); }
 .brand b, .foot-brand b { color: var(--orange); font-weight: 700; }
-.nav { display: flex; gap: 20px; margin-left: auto; }
+.nav { order: 3; flex: 1 0 100%; display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 2px 28px;
+       margin: 8px 0 0; padding: 4px 0 6px; border-top: 1px solid var(--petrol-line); }
 .nav a { white-space: nowrap; text-decoration: none; color: var(--ink); font-weight: 500; padding: 4px 0; border-bottom: 2px solid transparent; }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--petrol); border-bottom-color: var(--orange); }
-.header-tools { display: flex; align-items: center; gap: 14px; }
+.brand { order: 1; }
+.header-tools { order: 2; margin-left: auto; display: flex; align-items: center; gap: 14px; }
 .langs { display: flex; gap: 4px; }
 .langs a { text-decoration: none; font-size: .85rem; font-weight: 600; color: var(--muted); padding: 3px 6px; border-radius: 4px; }
 .langs a[aria-current="true"] { background: var(--petrol); color: #fff; }
@@ -158,18 +161,9 @@ mark.ph { background: #fff07a; color: #4a3d00; padding: 0 .15em; }
   .site-footer .cols { grid-template-columns: 1fr 1fr; }
 }
 .brand, .brand svg, .brand img { flex-shrink: 0; }
-/* The full menu always stays visible (BKB): one row on a computer; on tablets and phones a second row under the logo,
-   where the items wrap onto a second line rather than being hidden. */
-@media (max-width: 1180px) {
-  .site-header .wrap { flex-wrap: wrap; row-gap: 0; min-height: 0; padding-top: 10px; }
-  .brand { order: 1; }
-  .header-tools { order: 2; margin-left: auto; }
-  .nav { order: 3; flex: 1 0 100%; margin: 6px 0 0; padding: 4px 0 8px; border-top: 1px solid var(--petrol-line);
-         flex-wrap: wrap; justify-content: center; gap: 4px 22px; }
-}
 @media (max-width: 560px) {
   .brand { font-size: 1.05rem; gap: 8px; } .brand .mark { width: 30px; height: 30px; }
-  .nav { gap: 0 10px; font-size: .84rem; letter-spacing: -.005em; }
+  .nav { justify-content: center; gap: 0 10px; font-size: .84rem; letter-spacing: -.005em; }
   .nav a { padding: 3px 0; }
   .nav-contact { display: inline; }          /* the contact button does not fit beside the logo: it joins the menu */
 }
