@@ -1,4 +1,4 @@
-/* ALTITUDE1000 — demo.js — v0.13.1 — animated reservoir demo on the home page.
+/* ALTITUDE1000 — demo.js — v0.13.2 — animated reservoir demo on the home page.
    Everything is simulated here, in the visitor's browser: the public site never connects to a unit.
    A day of 24 h runs in 120 s. The reservoir (30 000 L, 600 cm, like the RX-CONTROL demo) stays between 66 % (evening
    low) and 95 % (end of the night), always above the 60 % alarm line (BKB: never show a low reservoir). Pauses off-screen; a still picture for visitors who turned off animations. */
@@ -33,10 +33,19 @@
   var y = function (f) { return 62 - (f - 0.4) / 0.6 * 58; };
   $("dm-alarm").setAttribute("y1", y(0.6).toFixed(1)); $("dm-alarm").setAttribute("y2", y(0.6).toFixed(1));
   $("dm-restr").setAttribute("y1", y(0.5).toFixed(1)); $("dm-restr").setAttribute("y2", y(0.5).toFixed(1));
-  var d = "";
-  for (m = 0; m < N; m += 10) d += (m ? " L" : "M") + (m / N * 300).toFixed(1) + " " + y(L[m]).toFixed(1);
-  $("dm-line").setAttribute("d", d);
-  $("dm-area").setAttribute("d", d + " L300 62 L0 62 Z");
+  // the chart shows HIST: the planned day, overwritten by what was actually shown during an alarm demo, so the dip
+  // below 60 % / 50 % appears in the chart too; it returns to the plain day when the simulated day comes round again
+  var HIST = L.slice(), histDirty = false, segT = -1, lastMi = -1;
+  function drawChart() {
+    var d = "";
+    for (var c = 0; c < N; c += 5) {
+      var v = HIST[c]; for (var e = c + 1; e < c + 5 && e < N; e++) v = Math.min(v, HIST[e]);   // keep the dip visible
+      d += (c ? " L" : "M") + (c / N * 300).toFixed(1) + " " + y(v).toFixed(1);
+    }
+    $("dm-line").setAttribute("d", d);
+    $("dm-area").setAttribute("d", d + " L300 62 L0 62 Z");
+  }
+  drawChart();
 
   var water = $("dm-water"), wave = $("dm-wave"), TOP = 23.5, BOT = 172.5;
   var state = "ok", demo = null, DEMO_S = 16, btn = $("dm-alarm-btn");
@@ -74,6 +83,16 @@
         net = s < 11 ? -(18 + 4 * Math.sin(s)) : 9;
       }
     }
+    if (demo) {                                                   // record the demo in the chart
+      if (segT < 0) segT = t;
+      var a0 = lastMi < 0 || lastMi > mi ? mi : lastMi;
+      for (var q0 = a0; q0 <= mi; q0++) HIST[q0] = f;
+      histDirty = true;
+    } else if (segT >= 0 && t - segT >= DAY_MS * 0.97) {         // a day later: back to the plain day
+      HIST = L.slice(); segT = -1; histDirty = true;
+    }
+    lastMi = demo ? mi : -1;
+    if (histDirty) { drawChart(); histDirty = false; }
     var cm = f * H, litres = f * CAP;
     var wy = BOT - f * (BOT - TOP);
     water.setAttribute("y", wy.toFixed(1)); water.setAttribute("height", (BOT - wy + 2).toFixed(1));
@@ -96,7 +115,7 @@
     $("dm-in").textContent = nf0.format(Math.round(VIN[mi] / 10) * 10) + " L";
     $("dm-out").textContent = nf0.format(Math.round(VOUT[mi] / 10) * 10) + " L";
     $("dm-aut").textContent = nf1.format(litres / DAYUSE) + " " + (T.days || "days");
-    var lo2 = 1, hi2 = 0; for (var q = 0; q <= mi; q += 5) { lo2 = Math.min(lo2, L[q]); hi2 = Math.max(hi2, L[q]); }
+    var lo2 = 1, hi2 = 0; for (var q = 0; q <= mi; q += 5) { lo2 = Math.min(lo2, HIST[q]); hi2 = Math.max(hi2, HIST[q]); }
     $("dm-mm").textContent = nf0.format(lo2 * 100) + " % / " + nf0.format(hi2 * 100) + " %";
     var nx = (mi / N * 300).toFixed(1);
     $("dm-now").setAttribute("x1", nx); $("dm-now").setAttribute("x2", nx);
