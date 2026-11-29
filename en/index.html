@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALTITUDE1000 — live water level monitoring for communes and hydro operators</title>
+<meta name="description" content="Remote monitoring of reservoirs, water towers and hydro intakes: measurements every minute, leak detection, alarms, five years of history and projections. Designed and built in the Pyrénées-Orientales.">
+<meta name="generator" content="altitude1000-site v0.5.0">
+<meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/en/">
+<link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/">
+<link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/">
+<link rel="alternate" hreflang="x-default" href="https://altitude1000.nl/fr/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="ALTITUDE1000">
+<meta property="og:title" content="ALTITUDE1000 — live water level monitoring for communes and hydro operators">
+<meta property="og:description" content="Remote monitoring of reservoirs, water towers and hydro intakes: measurements every minute, leak detection, alarms, five years of history and projections. Designed and built in the Pyrénées-Orientales.">
+<meta property="og:url" content="https://altitude1000.nl/en/">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css?v=0.5.0">
+</head>
+<body class="page-home">
+<a class="skip" href="#content">Skip to content</a>
+<div class="draft" role="note">Draft v0.5.0: not published yet. Texts on a yellow background still need to be completed.</div><header class="site-header">
+<div class="wrap">
+<a class="brand" href="/en/" aria-label="ALTITUDE1000 — Home">
+<svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 30 L15 10 L22 21 L27 14 L37 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 35 q4.25 -3 8.5 0 t8.5 0 t8.5 0 t8.5 0" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linecap="round"/></svg>
+<span>ALTITUDE<b>1000</b></span>
+</a>
+<nav class="nav" id="site-nav" aria-label="Main menu">
+<a href="/en/hydroelectricity/">Hydroelectricity</a>
+<a href="/en/drinking-water/">Drinking water</a>
+<a href="/en/how-it-works/">How it works</a>
+<a href="/en/reference/">Reference</a>
+<a href="/en/about/">About</a>
+</nav>
+<div class="header-tools">
+<div class="langs" role="group" aria-label="Language">
+<a href="/fr/" lang="fr" hreflang="fr" title="Français">FR</a><a href="/en/" lang="en" hreflang="en" title="English" aria-current="true">EN</a></div>
+<a class="btn btn-orange btn-sm" href="/en/contact/">Contact us</a>
+<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg></button>
+</div>
+</div>
+</header>
+<main id="content">
+<section class="hero">
+<div class="wrap hero-grid">
+<div class="hero-text">
+<p class="kicker">Water resource monitoring</p>
+<h1>Know the level of your water resource, live, wherever it is</h1>
+<p class="lead">ALTITUDE1000 measures water levels at lakes, reservoirs and water towers and brings the data to your town hall, plant or phone, even in the mountains, far from any network.</p>
+<p class="actions"><a class="btn btn-orange" href="/en/contact/">Discuss your site</a> <a class="btn btn-ghost" href="/en/how-it-works/">How it works</a></p>
+</div>
+<figure class="diagram" aria-label="Sensor → TX unit → LoRa radio · 4.5 km → RX unit → Alarms, Secure portal">
+<svg viewBox="0 0 520 300" role="img" aria-hidden="true">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9FC3CB"/></marker></defs>
+<!-- reservoir with level -->
+<g transform="translate(35,40)">
+<rect x="0" y="0" width="110" height="90" rx="10" class="d-box"/>
+<path d="M14 58 q11 -6 22 0 t22 0 t22 0 t20 0 v20 h-86z" class="d-water"/>
+<line x1="94" y1="16" x2="94" y2="78" class="d-gauge"/>
+<text x="55" y="112" class="d-t">Sensor</text>
+<text x="55" y="130" class="d-s">lake · reservoir · tower</text>
+</g>
+<!-- TX -->
+<g transform="translate(35,210)">
+<rect x="0" y="0" width="110" height="64" rx="10" class="d-unit"/>
+<text x="55" y="38" class="d-u">TX unit</text>
+</g>
+<line x1="90" y1="178" x2="90" y2="206" class="d-line" marker-end="url(#arr)"/>
+<!-- radio waves -->
+<g transform="translate(163,242)">
+<path d="M0 -14 q8 14 0 28" class="d-wave"/><path d="M12 -22 q14 22 0 44" class="d-wave"/><path d="M24 -30 q20 30 0 60" class="d-wave"/>
+<line x1="44" y1="0" x2="163" y2="0" class="d-dash" marker-end="url(#arr)"/>
+<text x="104" y="-14" class="d-s d-link">LoRa radio · 4.5 km</text>
+</g>
+<!-- RX -->
+<g transform="translate(330,210)">
+<rect x="0" y="0" width="170" height="64" rx="10" class="d-unit"/>
+<text x="85" y="32" class="d-u">RX unit</text>
+<text x="85" y="50" class="d-s d-on-dark">plant · town hall</text>
+</g>
+<!-- outputs -->
+<g transform="translate(300,40)">
+<rect x="0" y="0" width="100" height="74" rx="10" class="d-box"/>
+<path d="M50 16 a14 14 0 0 1 14 14 v10 l6 8 h-40 l6 -8 v-10 a14 14 0 0 1 14 -14z" class="d-bell"/>
+<text x="50" y="96" class="d-t">Alarms</text>
+<text x="50" y="114" class="d-s">Telegram · SMS</text>
+</g>
+<g transform="translate(410,40)">
+<rect x="0" y="0" width="100" height="74" rx="10" class="d-box"/>
+<path d="M22 54 l14 -14 l12 8 l20 -22 l10 8" class="d-chart"/>
+<rect x="18" y="14" width="64" height="46" rx="4" class="d-screen"/>
+<text x="50" y="96" class="d-t">Secure portal</text>
+<text x="50" y="114" class="d-s">live and history</text>
+</g>
+<line x1="390" y1="206" x2="356" y2="164" class="d-line" marker-end="url(#arr)"/>
+<line x1="440" y1="206" x2="460" y2="164" class="d-line" marker-end="url(#arr)"/>
+</svg>
+</figure>
+</div>
+<div class="wrap points">
+<div><strong>Every minute</strong><span>Level, flows and health, updated around the clock.</span></div>
+<div><strong>4.5 km proven</strong><span>Up to 10 km depending on frequency and terrain.</span></div>
+<div><strong>5 years</strong><span>Of history at full detail, exportable at any time.</span></div>
+<div><strong>FR · EN</strong><span>Website and software in French and English; other languages on request.</span></div>
+</div>
+</section>
+
+<section class="block">
+<div class="wrap">
+<h2>Who it is for</h2>
+<div class="cards cards-4">
+<div class="card"><h3>Communes and town halls</h3><p>Follow the level of your water tower and reservoirs, and be warned before a shortage or an overflow.</p></div>
+<div class="card"><h3>Drinking water syndicates</h3><p>One overview of all the resources you manage, each site with its own access.</p></div>
+<div class="card"><h3>Small hydroelectric plants</h3><p>Monitor the intake or lake level from the plant, and act on the valves remotely.</p></div>
+<div class="card"><h3>Communautés de communes and départements</h3><p>A territory view across several communes, with the sites each commune chooses to share.</p></div>
+</div>
+<p class="more"><a href="/en/drinking-water/">Drinking water →</a> <a href="/en/hydroelectricity/">Hydroelectricity →</a></p>
+</div>
+</section>
+
+<section class="block alt">
+<div class="wrap">
+<h2>What ALTITUDE1000 does</h2>
+<div class="cards cards-3">
+<div class="feature"><span class="num">01</span><h3>Live measurements</h3><p>Water level, inflow, outflow, water temperature, battery and radio signal, updated every minute.</p></div>
+<div class="feature"><span class="num">02</span><h3>Leak detection</h3><p>Inflow, outflow and the change in level are compared continuously, and the night-time flow is checked: a leak shows up within hours, before the tank empties.</p></div>
+<div class="feature"><span class="num">03</span><h3>Alarms where you are</h3><p>High or low level, source running dry, abnormal consumption, sensor fault or lost link: Telegram alerts to the people you choose, plus a daily report.</p></div>
+<div class="feature"><span class="num">04</span><h3>History, seasons and projections</h3><p>Five years of data (or longer on request). Each season is compared with the same season in earlier years, and remaining autonomy is projected from real trends.</p></div>
+<div class="feature"><span class="num">05</span><h3>Control and connections</h3><p>4–20 mA and RS485 Modbus, valve control, clamp-on flow meters, radar level and pressure sensors added on the same bus.</p></div>
+<div class="feature"><span class="num">06</span><h3>Inform the public</h3><p>A public page per commune shows the state of the resource and the restriction level in force, so residents can help save water.</p></div>
+</div>
+</div>
+</section>
+
+<section class="block">
+<div class="wrap">
+<h2>A connection for every site</h2>
+<p class="lead">Mountain sites rarely have a network. With four ways to connect, ALTITUDE1000 has a solution for almost any location.</p>
+<div class="cards cards-4">
+<div class="card"><span class="status now">Available now</span><h3>LoRa radio</h3><p>Private long-range link, no SIM card and no mobile subscription. Proven over 4.5 km at 433 MHz; up to 10 km depending on frequency and terrain.</p></div>
+<div class="card"><span class="status now">Available now</span><h3>Ethernet</h3><p>Wired connection from the receiver to the internet, the portal and the alarms.</p></div>
+<div class="card"><span class="status now">Available now</span><h3>Wi-Fi</h3><p>Where a wireless network is available at the plant or town hall.</p></div>
+<div class="card"><span class="status now">Available now</span><h3>Mobile network (GSM)</h3><p>Where there is coverage, as the main link or as a fallback.</p></div>
+</div>
+<p class="next-line"><span class="status next">In development</span> Coming next: LoRaWAN, to connect to public or private LoRaWAN networks.</p>
+</div>
+</section>
+
+<section class="block petrol">
+<div class="wrap">
+<h2>Water shortage is already here</h2>
+<p class="lead">With climate change, dry periods are getting longer and more frequent. In the Pyrénées-Orientales they are no longer an exception:</p>
+<ol class="timeline">
+<li><strong>Since 2022</strong><span>The Pyrénées-Orientales have lived under water restrictions without interruption since spring 2022 — for a long time the only French département in that situation.</span></li>
+<li><strong>2024</strong><span>The State launched a water resilience plan for the département. Of the 50 communes under strain, 58% were isolated communes or very small drinking water syndicates.</span></li>
+<li><strong>2025</strong><span>In March, the east of the département was still at crisis level, with restrictions on drinking water across the whole département.</span></li>
+<li><strong>2026</strong><span>In July, restrictions were extended to more than 70 communes of the département. In August, 66 French départements had sectors at crisis level.</span></li>
+</ol>
+<p class="close">Knowing exactly how much water is left, and how fast it is going down, lets you act in time — and explain your decisions to residents with a curve rather than an impression.</p>
+<p class="sources">Sources: <a href="https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QG1669" target="_blank" rel="noopener">Assemblée nationale, question n° 1669</a> · <a href="https://www.banquedesterritoires.fr/eau-un-plan-de-resilience-pour-des-pyrenees-orientales-en-proie-laridification" target="_blank" rel="noopener">Banque des Territoires, May 2024</a> · <a href="https://www.occitanie.developpement-durable.gouv.fr/IMG/pdf/nsho_mars2025.pdf" target="_blank" rel="noopener">DREAL Occitanie, March 2025</a> · <a href="https://info.fr/secheresse-prefecture-pyrenees-orientales-durcit-restrictions/" target="_blank" rel="noopener">info.fr, July 2026</a> · <a href="https://www.reussir.fr/bovins-viande/secheresse-2026-quels-departements-affichent-deja-des-restrictions-deau-pour-les-activites" target="_blank" rel="noopener">Réussir, August 2026</a> · <a href="https://vigieau.gouv.fr" target="_blank" rel="noopener">Vigi&#39;eau — current restrictions</a></p>
+</div>
+</section>
+
+<section class="block alt">
+<div class="wrap split">
+<div><h2>Proven in the mountains</h2><p>ALTITUDE1000 runs continuously at a hydroelectric site at about 1,700 m altitude in the Pyrénées-Orientales, over a 4.5 km LoRa radio link at 433 MHz from the lake to the plant — through winter snow and summer storms.</p></div>
+<div class="ref-cta"><a class="btn btn-petrol" href="/en/reference/">See the reference site</a></div>
+</div>
+</section>
+
+<section class="cta-band">
+<div class="wrap"><h2>Every site is different</h2><p>Tell us about your reservoir, water tower or intake. We will look at the terrain, the connection options and what you want to follow.</p><a class="btn btn-orange" href="/en/contact/">Discuss your site</a></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap cols">
+<div>
+<p class="foot-brand">ALTITUDE<b>1000</b></p>
+<p>Website and software in French and English; other languages on request.</p>
+<p class="badge-fr">Data hosted in France</p>
+</div>
+<div>
+<h2>Contact</h2>
+<ul>
+<li><a href="mailto:aqua@altitude1000.com">aqua@altitude1000.com</a></li>
+<li><a href="tel:+33766741474">+33 7 66 74 14 74</a></li><li>Altitude1000</li><li>3 Carrer Estret</li><li>66500 Nohèdes</li><li>France</li></ul>
+</div>
+<div>
+<h2>Company</h2>
+<ul>
+<li>Altitude1000.com, Bin Kroon, entrepreneur individuel (EI)</li>
+<li>SIRET <mark class="ph">[SIRET]</mark></li>
+<li>BKB-Kroondomeinen BV · KvK <mark class="ph">[KvK number]</mark></li>
+</ul>
+</div>
+<div>
+<h2>Information</h2>
+<ul>
+<li><a href="/en/legal-notice/">Legal notice</a></li><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/contact/">Contact</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.5.0</span></div>
+</footer>
+<script src="../assets/js/site.js?v=0.5.0" defer></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surveillance des châteaux d&#39;eau et réservoirs pour les communes — ALTITUDE1000</title>
+<meta name="description" content="Châteaux d&#39;eau et réservoirs mesurés chaque minute : débit entrant, débit sortant, niveau et température, détection de fuites, alarmes, historique pour l&#39;ARS et page publique pour les habitants.">
+<meta name="generator" content="altitude1000-site v0.5.0">
+<meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/fr/eau-potable/">
+<link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/eau-potable/">
+<link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/drinking-water/">
+<link rel="alternate" hreflang="x-default" href="https://altitude1000.nl/fr/eau-potable/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="ALTITUDE1000">
+<meta property="og:title" content="Surveillance des châteaux d&#39;eau et réservoirs pour les communes — ALTITUDE1000">
+<meta property="og:description" content="Châteaux d&#39;eau et réservoirs mesurés chaque minute : débit entrant, débit sortant, niveau et température, détection de fuites, alarmes, historique pour l&#39;ARS et page publique pour les habitants.">
+<meta property="og:url" content="https://altitude1000.nl/fr/eau-potable/">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/site.css?v=0.5.0">
+</head>
+<body class="page-water">
+<a class="skip" href="#content">Aller au contenu</a>
+<div class="draft" role="note">Brouillon v0.5.0 : pas encore publié. Les textes sur fond jaune restent à compléter.</div><header class="site-header">
+<div class="wrap">
+<a class="brand" href="/fr/" aria-label="ALTITUDE1000 — Accueil">
+<svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 30 L15 10 L22 21 L27 14 L37 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 35 q4.25 -3 8.5 0 t8.5 0 t8.5 0 t8.5 0" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linecap="round"/></svg>
+<span>ALTITUDE<b>1000</b></span>
+</a>
+<nav class="nav" id="site-nav" aria-label="Menu principal">
+<a href="/fr/hydroelectricite/">Hydroélectricité</a>
+<a href="/fr/eau-potable/" aria-current="page">Eau potable</a>
+<a href="/fr/comment-ca-marche/">Comment ça marche</a>
+<a href="/fr/reference/">Référence</a>
+<a href="/fr/a-propos/">À propos</a>
+</nav>
+<div class="header-tools">
+<div class="langs" role="group" aria-label="Langue">
+<a href="/fr/eau-potable/" lang="fr" hreflang="fr" title="Français" aria-current="true">FR</a><a href="/en/drinking-water/" lang="en" hreflang="en" title="English">EN</a></div>
+<a class="btn btn-orange btn-sm" href="/fr/contact/">Nous contacter</a>
+<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg></button>
+</div>
+</div>
+</header>
+<main id="content">
+<section class="page-head">
+<div class="wrap">
+<h1>Châteaux d&#39;eau et réservoirs</h1>
+<p class="lead">Pour les communes, syndicats d&#39;eau potable et communautés de communes qui gèrent leur propre ressource — souvent sans service technique dédié.</p></div>
+</section>
+<article class="wrap text-page">
+<section>
+<h2>Ce qui manque aujourd&#39;hui, c&#39;est la mesure</h2>
+<p>Beaucoup de communes décident encore à partir d&#39;un relevé fait une ou deux fois par semaine lors d&#39;une ronde. Entre deux rondes, personne ne sait si la source faiblit, si une fuite vide la réserve nuit après nuit, ni combien d&#39;heures d&#39;eau il reste vraiment.</p>
+</section>
+<figure class="schema">
+<a href="../../assets/img/schema-fr-1700.png"><img src="../../assets/img/schema-fr-1000.png" srcset="../../assets/img/schema-fr-1000.png 1000w, ../../assets/img/schema-fr-1700.png 1700w" sizes="(max-width: 900px) 100vw, 900px" width="1000" height="576" alt="Schéma : l&#39;unité de contrôle au château d&#39;eau mesure niveau, débit entrant, débit sortant et température, transmet les données par radio LoRa chaque minute à une unité distante reliée à internet, qui alimente le tableau de bord, les alertes Telegram et la page publique en option." loading="lazy"></a>
+<figcaption>Du château d&#39;eau au téléphone de l&#39;agent. Les valeurs du schéma sont données à titre d&#39;illustration.</figcaption>
+</figure>
+<section>
+<h2>Production, stockage, consommation — mesurés chaque minute</h2>
+<p>ALTITUDE1000 mesure le débit entrant du captage, le niveau du château d&#39;eau et le débit sortant vers le village, ainsi que la température de l&#39;eau. La comparaison des trois révèle une fuite : un écart persistant entre ce qui entre, ce qui sort et la variation du niveau, ou un débit constant la nuit pendant que le village dort.</p>
+</section>
+<section>
+<h2>Le système vous appelle</h2>
+<p>Les alertes Telegram partent au même moment vers les personnes que vous désignez — agent technique, élu d&#39;astreinte, prestataire — dès que :</p>
+<ul class="ticks">
+<li>un seuil de niveau haut ou bas est franchi</li>
+<li>le débit entrant chute brusquement : la source se tarit</li>
+<li>la consommation est anormale : fuite, casse de conduite, vidange non signalée</li>
+<li>un capteur tombe en panne ou la liaison est perdue — le système signale aussi son propre silence</li>
+<li>et chaque matin : les volumes entrés et sortis la veille, le niveau et l&#39;autonomie estimée</li>
+</ul></section>
+<section>
+<h2>Historique, saisons et preuves</h2>
+<p>Jusqu&#39;à cinq ans d&#39;historique horodaté, consultable et exportable à tout moment. La haute saison est comparée à la même saison des années précédentes : le mois d&#39;août d&#39;un village touristique reste lisible, et les vraies anomalies ressortent.</p>
+<ul class="ticks">
+<li>Projeter l&#39;autonomie restante à partir de la production et de la consommation réelles</li>
+<li>Justifier un arrêté de restriction — ou sa levée — par une courbe</li>
+<li>Documenter le service pour l&#39;ARS et le rapport annuel sur le prix et la qualité du service sans rien reconstituer à la main</li>
+</ul></section>
+<section>
+<h2>Associer les habitants</h2>
+<p>Une page web publique en option, aux couleurs de la commune, montre l&#39;état de la ressource en temps réel : niveau de la réserve, consommation de la veille, niveau de restriction en vigueur, et des conseils pratiques comme les heures où faire tourner lave-linge et lave-vaisselle pour soulager la pointe du soir. Chacun dispose de la même information que le maire. Chaque commune décide de ce qui est affiché.</p>
+</section>
+<section>
+<h2>Ce que demande l&#39;installation</h2>
+<ul class="ticks">
+<li>Au château d&#39;eau : l&#39;unité de contrôle en 24 V ou 230 V, dans un boîtier IP65/IP67</li>
+<li>Débitmètres à pince sur les canalisations existantes — sans découpe, sans génie civil</li>
+<li>Liaison : radio LoRa (sans carte SIM), Ethernet, Wi-Fi ou réseau mobile, selon le site</li>
+<li>À la mairie : ni serveur ni logiciel à installer — un navigateur et un téléphone suffisent</li>
+<li>Plus tard : pression, niveau radar ou second réservoir sur le même bus RS485, sans changer de plateforme</li>
+</ul></section>
+<section>
+<h2>Pour les groupements de communes</h2>
+<p>Les communautés de communes et départements peuvent disposer d&#39;une vue territoriale : les sites qu&#39;ils gèrent, plus ceux que les communes choisissent de partager. Chaque commune garde son propre espace.</p>
+</section>
+</article>
+<section class="cta-band">
+<div class="wrap"><h2>Chaque site est différent</h2><p>Parlez-nous de votre réservoir, château d&#39;eau ou prise d&#39;eau. Nous étudions le terrain, les possibilités de liaison et ce que vous souhaitez suivre.</p><a class="btn btn-orange" href="/fr/contact/">Parlons de votre site</a></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap cols">
+<div>
+<p class="foot-brand">ALTITUDE<b>1000</b></p>
+<p>Site et logiciel en français et en anglais ; autres langues sur demande.</p>
+<p class="badge-fr">Données hébergées en France</p>
+</div>
+<div>
+<h2>Contact</h2>
+<ul>
+<li><a href="mailto:aqua@altitude1000.com">aqua@altitude1000.com</a></li>
+<li><a href="tel:+33766741474">+33 7 66 74 14 74</a></li><li>Altitude1000</li><li>3 Carrer Estret</li><li>66500 Nohèdes</li><li>France</li></ul>
+</div>
+<div>
+<h2>Entreprise</h2>
+<ul>
+<li>Altitude1000.com, Bin Kroon, entrepreneur individuel (EI)</li>
+<li>SIRET <mark class="ph">[SIRET]</mark></li>
+<li>BKB-Kroondomeinen BV · KvK <mark class="ph">[KvK number]</mark></li>
+</ul>
+</div>
+<div>
+<h2>Informations</h2>
+<ul>
+<li><a href="/fr/mentions-legales/">Mentions légales</a></li><li><a href="/fr/confidentialite/">Confidentialité</a></li><li><a href="/fr/contact/">Contact</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.5.0</span></div>
+</footer>
+<script src="../../assets/js/site.js?v=0.5.0" defer></script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALTITUDE1000 — suivi en direct des niveaux d&#39;eau pour les communes et l&#39;hydroélectricité</title>
+<meta name="description" content="Télésurveillance des réservoirs, châteaux d&#39;eau et prises d&#39;eau hydroélectriques : mesures chaque minute, détection de fuites, alarmes, cinq ans d&#39;historique et projections. Conçu et fabriqué dans les Pyrénées-Orientales.">
+<meta name="generator" content="altitude1000-site v0.5.0">
+<meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/fr/">
+<link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/">
+<link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/">
+<link rel="alternate" hreflang="x-default" href="https://altitude1000.nl/fr/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="ALTITUDE1000">
+<meta property="og:title" content="ALTITUDE1000 — suivi en direct des niveaux d&#39;eau pour les communes et l&#39;hydroélectricité">
+<meta property="og:description" content="Télésurveillance des réservoirs, châteaux d&#39;eau et prises d&#39;eau hydroélectriques : mesures chaque minute, détection de fuites, alarmes, cinq ans d&#39;historique et projections. Conçu et fabriqué dans les Pyrénées-Orientales.">
+<meta property="og:url" content="https://altitude1000.nl/fr/">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css?v=0.5.0">
+</head>
+<body class="page-home">
+<a class="skip" href="#content">Aller au contenu</a>
+<div class="draft" role="note">Brouillon v0.5.0 : pas encore publié. Les textes sur fond jaune restent à compléter.</div><header class="site-header">
+<div class="wrap">
+<a class="brand" href="/fr/" aria-label="ALTITUDE1000 — Accueil">
+<svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 30 L15 10 L22 21 L27 14 L37 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 35 q4.25 -3 8.5 0 t8.5 0 t8.5 0 t8.5 0" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linecap="round"/></svg>
+<span>ALTITUDE<b>1000</b></span>
+</a>
+<nav class="nav" id="site-nav" aria-label="Menu principal">
+<a href="/fr/hydroelectricite/">Hydroélectricité</a>
+<a href="/fr/eau-potable/">Eau potable</a>
+<a href="/fr/comment-ca-marche/">Comment ça marche</a>
+<a href="/fr/reference/">Référence</a>
+<a href="/fr/a-propos/">À propos</a>
+</nav>
+<div class="header-tools">
+<div class="langs" role="group" aria-label="Langue">
+<a href="/fr/" lang="fr" hreflang="fr" title="Français" aria-current="true">FR</a><a href="/en/" lang="en" hreflang="en" title="English">EN</a></div>
+<a class="btn btn-orange btn-sm" href="/fr/contact/">Nous contacter</a>
+<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg></button>
+</div>
+</div>
+</header>
+<main id="content">
+<section class="hero">
+<div class="wrap hero-grid">
+<div class="hero-text">
+<p class="kicker">Surveillance de la ressource en eau</p>
+<h1>Connaître le niveau de votre ressource en eau, en direct, où qu&#39;elle soit</h1>
+<p class="lead">ALTITUDE1000 mesure le niveau des lacs, réservoirs et châteaux d&#39;eau et transmet les données à votre mairie, votre centrale ou votre téléphone, même en montagne, loin de tout réseau.</p>
+<p class="actions"><a class="btn btn-orange" href="/fr/contact/">Parlons de votre site</a> <a class="btn btn-ghost" href="/fr/comment-ca-marche/">Comment ça marche</a></p>
+</div>
+<figure class="diagram" aria-label="Capteur → Unité TX → Radio LoRa · 4,5 km → Unité RX → Alarmes, Portail sécurisé">
+<svg viewBox="0 0 520 300" role="img" aria-hidden="true">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9FC3CB"/></marker></defs>
+<!-- reservoir with level -->
+<g transform="translate(35,40)">
+<rect x="0" y="0" width="110" height="90" rx="10" class="d-box"/>
+<path d="M14 58 q11 -6 22 0 t22 0 t22 0 t20 0 v20 h-86z" class="d-water"/>
+<line x1="94" y1="16" x2="94" y2="78" class="d-gauge"/>
+<text x="55" y="112" class="d-t">Capteur</text>
+<text x="55" y="130" class="d-s">lac · réservoir · château d&#39;eau</text>
+</g>
+<!-- TX -->
+<g transform="translate(35,210)">
+<rect x="0" y="0" width="110" height="64" rx="10" class="d-unit"/>
+<text x="55" y="38" class="d-u">Unité TX</text>
+</g>
+<line x1="90" y1="178" x2="90" y2="206" class="d-line" marker-end="url(#arr)"/>
+<!-- radio waves -->
+<g transform="translate(163,242)">
+<path d="M0 -14 q8 14 0 28" class="d-wave"/><path d="M12 -22 q14 22 0 44" class="d-wave"/><path d="M24 -30 q20 30 0 60" class="d-wave"/>
+<line x1="44" y1="0" x2="163" y2="0" class="d-dash" marker-end="url(#arr)"/>
+<text x="104" y="-14" class="d-s d-link">Radio LoRa · 4,5 km</text>
+</g>
+<!-- RX -->
+<g transform="translate(330,210)">
+<rect x="0" y="0" width="170" height="64" rx="10" class="d-unit"/>
+<text x="85" y="32" class="d-u">Unité RX</text>
+<text x="85" y="50" class="d-s d-on-dark">centrale · mairie</text>
+</g>
+<!-- outputs -->
+<g transform="translate(300,40)">
+<rect x="0" y="0" width="100" height="74" rx="10" class="d-box"/>
+<path d="M50 16 a14 14 0 0 1 14 14 v10 l6 8 h-40 l6 -8 v-10 a14 14 0 0 1 14 -14z" class="d-bell"/>
+<text x="50" y="96" class="d-t">Alarmes</text>
+<text x="50" y="114" class="d-s">Telegram · SMS</text>
+</g>
+<g transform="translate(410,40)">
+<rect x="0" y="0" width="100" height="74" rx="10" class="d-box"/>
+<path d="M22 54 l14 -14 l12 8 l20 -22 l10 8" class="d-chart"/>
+<rect x="18" y="14" width="64" height="46" rx="4" class="d-screen"/>
+<text x="50" y="96" class="d-t">Portail sécurisé</text>
+<text x="50" y="114" class="d-s">direct et historique</text>
+</g>
+<line x1="390" y1="206" x2="356" y2="164" class="d-line" marker-end="url(#arr)"/>
+<line x1="440" y1="206" x2="460" y2="164" class="d-line" marker-end="url(#arr)"/>
+</svg>
+</figure>
+</div>
+<div class="wrap points">
+<div><strong>Chaque minute</strong><span>Niveau, débits et état du système, mis à jour jour et nuit.</span></div>
+<div><strong>4,5 km éprouvés</strong><span>Jusqu&#39;à 10 km selon la fréquence et le relief.</span></div>
+<div><strong>5 ans</strong><span>D&#39;historique en détail complet, exportable à tout moment.</span></div>
+<div><strong>FR · EN</strong><span>Site et logiciel en français et en anglais ; autres langues sur demande.</span></div>
+</div>
+</section>
+
+<section class="block">
+<div class="wrap">
+<h2>Pour qui</h2>
+<div class="cards cards-4">
+<div class="card"><h3>Communes et mairies</h3><p>Suivez le niveau de votre château d&#39;eau et de vos réservoirs, et soyez prévenu avant une pénurie ou un débordement.</p></div>
+<div class="card"><h3>Syndicats d&#39;eau potable</h3><p>Une vue d&#39;ensemble de toutes les ressources que vous gérez, chaque site avec son propre accès.</p></div>
+<div class="card"><h3>Petites centrales hydroélectriques</h3><p>Surveillez le niveau du lac ou de la prise d&#39;eau depuis la centrale et pilotez les vannes à distance.</p></div>
+<div class="card"><h3>Communautés de communes et départements</h3><p>Une vue territoriale sur plusieurs communes, avec les sites que chaque commune choisit de partager.</p></div>
+</div>
+<p class="more"><a href="/fr/eau-potable/">Eau potable →</a> <a href="/fr/hydroelectricite/">Hydroélectricité →</a></p>
+</div>
+</section>
+
+<section class="block alt">
+<div class="wrap">
+<h2>Ce que fait ALTITUDE1000</h2>
+<div class="cards cards-3">
+<div class="feature"><span class="num">01</span><h3>Mesures en direct</h3><p>Niveau d&#39;eau, débit entrant, débit sortant, température de l&#39;eau, batterie et signal radio, mis à jour chaque minute.</p></div>
+<div class="feature"><span class="num">02</span><h3>Détection de fuites</h3><p>Entrées, sorties et variation du niveau sont comparées en continu, et le débit de nuit est contrôlé : une fuite apparaît en quelques heures, avant que la réserve ne se vide.</p></div>
+<div class="feature"><span class="num">03</span><h3>Des alarmes là où vous êtes</h3><p>Niveau haut ou bas, source qui se tarit, consommation anormale, défaut de capteur ou perte de liaison : alertes Telegram aux personnes de votre choix, plus un rapport quotidien.</p></div>
+<div class="feature"><span class="num">04</span><h3>Historique, saisons et projections</h3><p>Cinq ans de données (ou plus sur demande). Chaque saison est comparée à la même saison des années précédentes, et l&#39;autonomie restante est projetée à partir des tendances réelles.</p></div>
+<div class="feature"><span class="num">05</span><h3>Pilotage et raccordements</h3><p>4–20 mA et RS485 Modbus, commande de vanne, débitmètres à pince, capteurs radar et de pression ajoutés sur le même bus.</p></div>
+<div class="feature"><span class="num">06</span><h3>Informer le public</h3><p>Une page publique par commune montre l&#39;état de la ressource et le niveau de restriction en vigueur, pour que les habitants participent aux économies d&#39;eau.</p></div>
+</div>
+</div>
+</section>
+
+<section class="block">
+<div class="wrap">
+<h2>Une liaison adaptée à chaque site</h2>
+<p class="lead">Les sites de montagne ont rarement du réseau. Avec quatre modes de liaison, ALTITUDE1000 a une solution pour presque chaque site.</p>
+<div class="cards cards-4">
+<div class="card"><span class="status now">Disponible</span><h3>Radio LoRa</h3><p>Liaison privée longue portée, sans carte SIM ni abonnement mobile. Éprouvée sur 4,5 km à 433 MHz ; jusqu&#39;à 10 km selon la fréquence et le relief.</p></div>
+<div class="card"><span class="status now">Disponible</span><h3>Ethernet</h3><p>Liaison filaire du récepteur vers internet, le portail et les alarmes.</p></div>
+<div class="card"><span class="status now">Disponible</span><h3>Wi-Fi</h3><p>Là où un réseau sans fil est disponible à la centrale ou à la mairie.</p></div>
+<div class="card"><span class="status now">Disponible</span><h3>Réseau mobile (GSM)</h3><p>Là où la couverture existe, en liaison principale ou de secours.</p></div>
+</div>
+<p class="next-line"><span class="status next">En développement</span> Prochainement : LoRaWAN, pour se raccorder aux réseaux LoRaWAN publics ou privés.</p>
+</div>
+</section>
+
+<section class="block petrol">
+<div class="wrap">
+<h2>Le manque d&#39;eau, c&#39;est déjà maintenant</h2>
+<p class="lead">Avec le changement climatique, les périodes sèches s&#39;allongent et se multiplient. Dans les Pyrénées-Orientales, elles ne sont plus une exception :</p>
+<ol class="timeline">
+<li><strong>Depuis 2022</strong><span>Les Pyrénées-Orientales vivent sous restrictions d&#39;eau sans interruption depuis le printemps 2022 — longtemps le seul département français dans ce cas.</span></li>
+<li><strong>2024</strong><span>L&#39;État lance un plan de résilience pour l&#39;eau dans le département. Sur les 50 communes en tension, 58 % sont des communes isolées ou de très petits syndicats d&#39;eau potable.</span></li>
+<li><strong>2025</strong><span>En mars, l&#39;est du département est toujours au niveau de crise, avec des restrictions sur l&#39;eau potable dans tout le département.</span></li>
+<li><strong>2026</strong><span>En juillet, les restrictions sont étendues à plus de 70 communes du département. En août, 66 départements français ont des secteurs en crise.</span></li>
+</ol>
+<p class="close">Savoir exactement combien d&#39;eau il reste, et à quelle vitesse le niveau baisse, permet d&#39;agir à temps — et d&#39;expliquer vos décisions aux habitants avec une courbe plutôt qu&#39;une impression.</p>
+<p class="sources">Sources : <a href="https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QG1669" target="_blank" rel="noopener">Assemblée nationale, question n° 1669</a> · <a href="https://www.banquedesterritoires.fr/eau-un-plan-de-resilience-pour-des-pyrenees-orientales-en-proie-laridification" target="_blank" rel="noopener">Banque des Territoires, mai 2024</a> · <a href="https://www.occitanie.developpement-durable.gouv.fr/IMG/pdf/nsho_mars2025.pdf" target="_blank" rel="noopener">DREAL Occitanie, mars 2025</a> · <a href="https://info.fr/secheresse-prefecture-pyrenees-orientales-durcit-restrictions/" target="_blank" rel="noopener">info.fr, juillet 2026</a> · <a href="https://www.reussir.fr/bovins-viande/secheresse-2026-quels-departements-affichent-deja-des-restrictions-deau-pour-les-activites" target="_blank" rel="noopener">Réussir, août 2026</a> · <a href="https://vigieau.gouv.fr" target="_blank" rel="noopener">Vigi&#39;eau — restrictions en cours</a></p>
+</div>
+</section>
+
+<section class="block alt">
+<div class="wrap split">
+<div><h2>Éprouvé en montagne</h2><p>ALTITUDE1000 fonctionne en continu sur un site hydroélectrique à environ 1 700 m d&#39;altitude dans les Pyrénées-Orientales, par une liaison radio LoRa de 4,5 km à 433 MHz entre le lac et la centrale — sous la neige en hiver comme sous les orages en été.</p></div>
+<div class="ref-cta"><a class="btn btn-petrol" href="/fr/reference/">Voir le site de référence</a></div>
+</div>
+</section>
+
+<section class="cta-band">
+<div class="wrap"><h2>Chaque site est différent</h2><p>Parlez-nous de votre réservoir, château d&#39;eau ou prise d&#39;eau. Nous étudions le terrain, les possibilités de liaison et ce que vous souhaitez suivre.</p><a class="btn btn-orange" href="/fr/contact/">Parlons de votre site</a></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap cols">
+<div>
+<p class="foot-brand">ALTITUDE<b>1000</b></p>
+<p>Site et logiciel en français et en anglais ; autres langues sur demande.</p>
+<p class="badge-fr">Données hébergées en France</p>
+</div>
+<div>
+<h2>Contact</h2>
+<ul>
+<li><a href="mailto:aqua@altitude1000.com">aqua@altitude1000.com</a></li>
+<li><a href="tel:+33766741474">+33 7 66 74 14 74</a></li><li>Altitude1000</li><li>3 Carrer Estret</li><li>66500 Nohèdes</li><li>France</li></ul>
+</div>
+<div>
+<h2>Entreprise</h2>
+<ul>
+<li>Altitude1000.com, Bin Kroon, entrepreneur individuel (EI)</li>
+<li>SIRET <mark class="ph">[SIRET]</mark></li>
+<li>BKB-Kroondomeinen BV · KvK <mark class="ph">[KvK number]</mark></li>
+</ul>
+</div>
+<div>
+<h2>Informations</h2>
+<ul>
+<li><a href="/fr/mentions-legales/">Mentions légales</a></li><li><a href="/fr/confidentialite/">Confidentialité</a></li><li><a href="/fr/contact/">Contact</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.5.0</span></div>
+</footer>
+<script src="../assets/js/site.js?v=0.5.0" defer></script>
+</body>
+</html>

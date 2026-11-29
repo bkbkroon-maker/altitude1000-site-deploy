@@ -1,0 +1,53 @@
+# ALTITUDE1000 — .htaccess — v0.5.0
+# For OVH web hosting (multisite folder altitude1000/, deployed from the GitHub branch ovh-deploy).
+# The domain lines are filled in by build.py; do not write a domain here by hand.
+
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+AddDefaultCharset UTF-8
+
+RewriteEngine On
+
+# 0. Never serve the Git metadata that OVH's Git deployment places in this folder
+RedirectMatch 404 /\.git
+
+# 1. Redirect other domains to this site, always https, without « www ». Written by build.py from
+#    src/data/shared.json → site (domain, redirect_hosts). Only deploy once the SSL certificate is active.
+# @host-start@
+RewriteCond %{SERVER_PORT} 80
+RewriteRule ^(.*)$ https://altitude1000.nl/$1 [R=301,L]
+RewriteCond %{HTTP_HOST} ^www\.altitude1000\.nl$ [NC]
+RewriteRule ^(.*)$ https://altitude1000.nl/$1 [R=301,L]
+# @host-end@
+
+# 2. The root address opens the site in the browser's first language if the site has it, else English if the browser
+#    lists English anywhere, else French. The lines between the markers are written by build.py from LANGS.
+# @root-lang-start@
+RewriteCond %{HTTP:Accept-Language} ^fr [NC]
+RewriteRule ^$ /fr/ [R=302,L]
+RewriteCond %{HTTP:Accept-Language} ^en [NC]
+RewriteRule ^$ /en/ [R=302,L]
+RewriteCond %{HTTP:Accept-Language} (^|,)\s*en [NC]
+RewriteRule ^$ /en/ [R=302,L]
+RewriteRule ^$ /fr/ [R=302,L]
+# @root-lang-end@
+<IfModule mod_headers.c>
+  Header always append Vary Accept-Language "expr=%{REQUEST_URI} == '/'"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+# Compression and caching
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/xml text/plain
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 6 months"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>

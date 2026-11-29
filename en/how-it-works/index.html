@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How ALTITUDE1000 works — sensors, radio, alarms and portal</title>
+<meta name="description" content="From the sensor to the portal: measurements, communication options, alarms, data retention and security.">
+<meta name="generator" content="altitude1000-site v0.5.0">
+<meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/en/how-it-works/">
+<link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/comment-ca-marche/">
+<link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/how-it-works/">
+<link rel="alternate" hreflang="x-default" href="https://altitude1000.nl/fr/comment-ca-marche/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="ALTITUDE1000">
+<meta property="og:title" content="How ALTITUDE1000 works — sensors, radio, alarms and portal">
+<meta property="og:description" content="From the sensor to the portal: measurements, communication options, alarms, data retention and security.">
+<meta property="og:url" content="https://altitude1000.nl/en/how-it-works/">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/site.css?v=0.5.0">
+</head>
+<body class="page-technology">
+<a class="skip" href="#content">Skip to content</a>
+<div class="draft" role="note">Draft v0.5.0: not published yet. Texts on a yellow background still need to be completed.</div><header class="site-header">
+<div class="wrap">
+<a class="brand" href="/en/" aria-label="ALTITUDE1000 — Home">
+<svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 30 L15 10 L22 21 L27 14 L37 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 35 q4.25 -3 8.5 0 t8.5 0 t8.5 0 t8.5 0" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linecap="round"/></svg>
+<span>ALTITUDE<b>1000</b></span>
+</a>
+<nav class="nav" id="site-nav" aria-label="Main menu">
+<a href="/en/hydroelectricity/">Hydroelectricity</a>
+<a href="/en/drinking-water/">Drinking water</a>
+<a href="/en/how-it-works/" aria-current="page">How it works</a>
+<a href="/en/reference/">Reference</a>
+<a href="/en/about/">About</a>
+</nav>
+<div class="header-tools">
+<div class="langs" role="group" aria-label="Language">
+<a href="/fr/comment-ca-marche/" lang="fr" hreflang="fr" title="Français">FR</a><a href="/en/how-it-works/" lang="en" hreflang="en" title="English" aria-current="true">EN</a></div>
+<a class="btn btn-orange btn-sm" href="/en/contact/">Contact us</a>
+<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg></button>
+</div>
+</div>
+</header>
+<main id="content">
+<section class="page-head">
+<div class="wrap">
+<h1>How it works</h1>
+<p class="lead">A field unit, a receiver and a secure portal. Simple to install, designed to run unattended for years.</p></div>
+</section>
+<article class="wrap text-page">
+<section>
+<h2>In the field: the measuring unit</h2>
+<p>At the lake, reservoir or water tower, the unit reads the sensors continuously and transmits every minute. It accepts 4–20 mA and RS485 Modbus sensors — level, flow, radar, pressure — and runs on mains power or on solar panels with batteries, in an IP65/IP67 enclosure.</p>
+</section>
+<section>
+<h2>At the plant or town hall: the receiving unit</h2>
+<p>The receiving unit shows the measurements on its screen and on a built-in bilingual dashboard, sends the alarms, answers Telegram commands and passes the data to the portal. It can also drive outputs: a 4–20 mA signal for existing automation, or a valve.</p>
+</section>
+<section>
+<h2>Communication</h2>
+<p>Four ways to connect, so there is a solution for almost every site:</p>
+<ul class="ticks">
+<li>LoRa radio — private link, no SIM card; proven over 4.5 km at 433 MHz, up to 10 km depending on frequency and terrain</li>
+<li>Ethernet</li>
+<li>Wi-Fi</li>
+<li>Mobile network (GSM)</li>
+<li>Coming next: LoRaWAN</li>
+</ul></section>
+<section>
+<h2>Reliable by design</h2>
+<ul class="ticks">
+<li>Store-and-forward: if the link drops, readings are kept on site and sent later — no gaps, no invented data</li>
+<li>A five-reading confirmation rejects noise before it raises an alarm</li>
+<li>Battery, current, power and enclosure temperature monitored; even a remote crash is reported</li>
+<li>Valve position only shown once confirmed by the field unit</li>
+</ul></section>
+<section>
+<h2>Data and security</h2>
+<p>Each customer has their own secure access, showing live and historical data. The portal is read-only: settings can only be changed directly on the units or through a secured messaging account. Measurements are kept for five years at full detail, or for any period you ask for. Data is hosted in France.</p>
+</section>
+<section>
+<h2>Installation and support</h2>
+<p>You can install the units yourself, with our guidelines and support, or have them installed by a trained partner. Spare sensors are kept in stock. The units send their configuration backups automatically, so a replacement can be set up quickly. CE marking is in progress.</p>
+</section>
+<section class="compare">
+<h2>How it compares</h2>
+<p>An indicative comparison by product category. Capabilities depend on the chosen configuration.</p>
+<div class="table-scroll"><table>
+<thead><tr><th></th><th class="us">ALTITUDE1000</th><th>Classic cellular RTU</th><th>Subscription data logger</th></tr></thead>
+<tbody>
+<tr><th scope="row">Long-range link without cellular coverage</th><td class="us">Yes</td><td>No</td><td>Partial</td></tr>
+<tr><th scope="row">Valve / actuator control</th><td class="us">Yes</td><td>Yes</td><td>No</td></tr>
+<tr><th scope="row">4–20 mA output to a PLC</th><td class="us">Yes</td><td>Yes</td><td>Partial</td></tr>
+<tr><th scope="row">Built-in web dashboard</th><td class="us">Yes</td><td>Paid</td><td>Paid</td></tr>
+<tr><th scope="row">Alerts and commands by messaging (Telegram)</th><td class="us">Yes</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">Leak detection by water balance and night flow</th><td class="us">Yes</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">Multi-year history of consumption and source</th><td class="us">Yes</td><td>Partial</td><td>Partial</td></tr>
+<tr><th scope="row">No gaps when the link drops (store-and-forward)</th><td class="us">Yes</td><td>Partial</td><td>No</td></tr>
+<tr><th scope="row">Bilingual FR / EN interface</th><td class="us">Yes</td><td>Partial</td><td>Partial</td></tr>
+<tr><th scope="row">More sensors on the existing bus</th><td class="us">Yes</td><td>Partial</td><td>No</td></tr>
+</tbody>
+</table></div>
+</section>
+</article>
+<section class="cta-band">
+<div class="wrap"><h2>Every site is different</h2><p>Tell us about your reservoir, water tower or intake. We will look at the terrain, the connection options and what you want to follow.</p><a class="btn btn-orange" href="/en/contact/">Discuss your site</a></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap cols">
+<div>
+<p class="foot-brand">ALTITUDE<b>1000</b></p>
+<p>Website and software in French and English; other languages on request.</p>
+<p class="badge-fr">Data hosted in France</p>
+</div>
+<div>
+<h2>Contact</h2>
+<ul>
+<li><a href="mailto:aqua@altitude1000.com">aqua@altitude1000.com</a></li>
+<li><a href="tel:+33766741474">+33 7 66 74 14 74</a></li><li>Altitude1000</li><li>3 Carrer Estret</li><li>66500 Nohèdes</li><li>France</li></ul>
+</div>
+<div>
+<h2>Company</h2>
+<ul>
+<li>Altitude1000.com, Bin Kroon, entrepreneur individuel (EI)</li>
+<li>SIRET <mark class="ph">[SIRET]</mark></li>
+<li>BKB-Kroondomeinen BV · KvK <mark class="ph">[KvK number]</mark></li>
+</ul>
+</div>
+<div>
+<h2>Information</h2>
+<ul>
+<li><a href="/en/legal-notice/">Legal notice</a></li><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/contact/">Contact</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.5.0</span></div>
+</footer>
+<script src="../../assets/js/site.js?v=0.5.0" defer></script>
+</body>
+</html>
