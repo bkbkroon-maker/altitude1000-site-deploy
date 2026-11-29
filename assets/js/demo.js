@@ -1,6 +1,6 @@
-/* ALTITUDE1000 — demo.js — v0.12.1 — animated reservoir demo on the home page.
+/* ALTITUDE1000 — demo.js — v0.12.2 — animated reservoir demo on the home page.
    Everything is simulated here, in the visitor's browser: the public site never connects to a unit.
-   A day of 24 h runs in 60 s. The reservoir (30 000 L, 600 cm, like the RX-CONTROL demo) stays between 66 % (evening
+   A day of 24 h runs in 120 s. The reservoir (30 000 L, 600 cm, like the RX-CONTROL demo) stays between 66 % (evening
    low) and 95 % (end of the night), always above the 60 % alarm line (BKB: never show a low reservoir). Pauses off-screen; a still picture for visitors who turned off animations. */
 (function () {
   "use strict";
@@ -10,7 +10,7 @@
   var nf0 = new Intl.NumberFormat(lang, { maximumFractionDigits: 0 });
   var nf1 = new Intl.NumberFormat(lang, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   var $ = function (id) { return document.getElementById(id); };
-  var CAP = 30000, H = 600, DAY_MS = 60000, N = 1440;          // minutes in a day
+  var CAP = 30000, H = 600, DAY_MS = 120000, N = 1440;          // minutes in a day
 
   // consumption profile in L/min: quiet night, morning and evening peaks
   function use(m) {

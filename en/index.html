@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ALTITUDE1000 — live water level monitoring for communes and hydro operators</title>
 <meta name="description" content="Remote monitoring of reservoirs, water towers and hydro intakes: measurements every minute, leak detection, alarms, five years of history and projections. Designed and built in the Pyrénées-Orientales.">
-<meta name="generator" content="altitude1000-site v0.12.1">
+<meta name="generator" content="altitude1000-site v0.12.2">
 <meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/en/">
 <link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/">
 <link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/">
@@ -17,11 +17,11 @@
 <meta property="og:description" content="Remote monitoring of reservoirs, water towers and hydro intakes: measurements every minute, leak detection, alarms, five years of history and projections. Designed and built in the Pyrénées-Orientales.">
 <meta property="og:url" content="https://altitude1000.nl/en/">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/css/site.css?v=0.12.1">
+<link rel="stylesheet" href="../assets/css/site.css?v=0.12.2">
 </head>
 <body class="page-home">
 <a class="skip" href="#content">Skip to content</a>
-<div class="draft" role="note">Draft v0.12.1: not published yet. Texts on a yellow background still need to be completed.</div><header class="site-header">
+<div class="draft" role="note">Draft v0.12.2: not published yet. Texts on a yellow background still need to be completed.</div><header class="site-header">
 <div class="wrap">
 <a class="brand" href="/en/" aria-label="ALTITUDE1000 — Home">
 <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 30 L15 10 L22 21 L27 14 L37 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 35 q4.25 -3 8.5 0 t8.5 0 t8.5 0 t8.5 0" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linecap="round"/></svg>
@@ -109,11 +109,39 @@
 <div><strong>FR · EN</strong><span>Website and software in French and English; other languages in development and on request.</span></div>
 </div>
 </section>
+<figure class="photo-band"><img src="../assets/img/photos/lake-reflection-snow-1600.jpg" srcset="../assets/img/photos/lake-reflection-snow-800.jpg 800w, ../assets/img/photos/lake-reflection-snow-1600.jpg 1600w" sizes="100vw" width="1600" height="667" alt="Mountain lake in the Pyrenees with snow-capped peaks reflected in the still water."></figure>
+<section class="block">
+<div class="wrap">
+<h2>Who it is for</h2>
+<div class="cards cards-4">
+<div class="card"><h3>Communes and town halls</h3><p>Monitor the level of your water tower and reservoirs live, and be warned before a shortage, an overflow or a possible leak.</p></div>
+<div class="card"><h3>Drinking water syndicates</h3><p>One overview of all the water resources you manage, each site with its own access.</p></div>
+<div class="card"><h3>Small hydroelectric power plants</h3><p>Monitor the intake or lake level from the plant, and act on the valves remotely.</p></div>
+<div class="card"><h3>Inter-municipal and departmental authorities</h3><p>Communautés de communes and départements: a territory view across several communes, with the sites each commune chooses to share.</p></div>
+</div>
+<p class="more"><a href="/en/drinking-water/">Drinking water →</a> <a href="/en/hydroelectricity/">Hydroelectricity →</a></p>
+</div>
+</section>
+
+<section class="block alt">
+<div class="wrap">
+<h2>What ALTITUDE1000 does</h2>
+<div class="cards cards-3">
+<div class="feature"><span class="num">01</span><h3>Live measurements</h3><p>Water level, inflow, outflow, water temperature, battery and radio signal, updated every minute.</p></div>
+<div class="feature"><span class="num">02</span><h3>Leak detection</h3><p>Inflow, outflow and the change in level are compared continuously, and the night-time flow is checked: a leak shows up within hours, before the tank empties.</p></div>
+<div class="feature"><span class="num">03</span><h3>Alarms where you are</h3><p>High or low level, source running dry, abnormal consumption, sensor fault or lost link: Telegram alerts, plus SMS and e-mail (in development), to the people you choose — and a daily report.</p></div>
+<div class="feature"><span class="num">04</span><h3>History, seasons and projections</h3><p>Five years of data (or longer on request). Each season is compared with the same season in earlier years, and remaining autonomy is projected from real trends.</p></div>
+<div class="feature"><span class="num">05</span><h3>Control and connections</h3><p>4–20 mA and RS485 Modbus. Valve control, submersible level sensors, clamp-on flow meters, radar level, pressure and temperature sensors, all on the same bus.</p></div>
+<div class="feature"><span class="num">06</span><h3>Inform and engage residents</h3><p>A public page shows the state of the commune&#39;s water resource and the restriction level in force, so residents can help save water.</p></div>
+</div>
+</div>
+</section>
+
 <section class="block demo-block" aria-labelledby="demo-h">
 <div class="wrap demo-grid">
 <div class="demo-text">
 <h2 id="demo-h">Your reservoir, minute by minute</h2>
-<p>This is what the dashboard shows: the level of the reservoir, the water coming in from the source and going out to the village, and the net flow. Here a whole day runs in one minute — the reservoir fills at night and follows the morning and evening peaks.</p>
+<p>This is what the dashboard shows: the level of the reservoir, the water coming in from the source and going out to the village, and the net flow. Here a whole day runs in two minutes — the reservoir fills at night and follows the morning and evening peaks.</p>
 <p class="demo-note">Simulation for illustration: values are generated in your browser, not measured.</p>
 </div>
 <figure class="demo-panel" id="demo" data-lang="en" aria-label="Animated reservoir simulation: level, inflow and consumption over one day">
@@ -154,35 +182,7 @@
 </div>
 </figure>
 </div>
-</section><figure class="photo-band"><img src="../assets/img/photos/lake-reflection-snow-1600.jpg" srcset="../assets/img/photos/lake-reflection-snow-800.jpg 800w, ../assets/img/photos/lake-reflection-snow-1600.jpg 1600w" sizes="100vw" width="1600" height="667" alt="Mountain lake in the Pyrenees with snow-capped peaks reflected in the still water."></figure>
-<section class="block">
-<div class="wrap">
-<h2>Who it is for</h2>
-<div class="cards cards-4">
-<div class="card"><h3>Communes and town halls</h3><p>Monitor the level of your water tower and reservoirs live, and be warned before a shortage, an overflow or a possible leak.</p></div>
-<div class="card"><h3>Drinking water syndicates</h3><p>One overview of all the water resources you manage, each site with its own access.</p></div>
-<div class="card"><h3>Small hydroelectric power plants</h3><p>Monitor the intake or lake level from the plant, and act on the valves remotely.</p></div>
-<div class="card"><h3>Inter-municipal and departmental authorities</h3><p>Communautés de communes and départements: a territory view across several communes, with the sites each commune chooses to share.</p></div>
-</div>
-<p class="more"><a href="/en/drinking-water/">Drinking water →</a> <a href="/en/hydroelectricity/">Hydroelectricity →</a></p>
-</div>
-</section>
-
-<section class="block alt">
-<div class="wrap">
-<h2>What ALTITUDE1000 does</h2>
-<div class="cards cards-3">
-<div class="feature"><span class="num">01</span><h3>Live measurements</h3><p>Water level, inflow, outflow, water temperature, battery and radio signal, updated every minute.</p></div>
-<div class="feature"><span class="num">02</span><h3>Leak detection</h3><p>Inflow, outflow and the change in level are compared continuously, and the night-time flow is checked: a leak shows up within hours, before the tank empties.</p></div>
-<div class="feature"><span class="num">03</span><h3>Alarms where you are</h3><p>High or low level, source running dry, abnormal consumption, sensor fault or lost link: Telegram alerts, plus SMS and e-mail (in development), to the people you choose — and a daily report.</p></div>
-<div class="feature"><span class="num">04</span><h3>History, seasons and projections</h3><p>Five years of data (or longer on request). Each season is compared with the same season in earlier years, and remaining autonomy is projected from real trends.</p></div>
-<div class="feature"><span class="num">05</span><h3>Control and connections</h3><p>4–20 mA and RS485 Modbus. Valve control, submersible level sensors, clamp-on flow meters, radar level, pressure and temperature sensors, all on the same bus.</p></div>
-<div class="feature"><span class="num">06</span><h3>Inform and engage residents</h3><p>A public page shows the state of the commune&#39;s water resource and the restriction level in force, so residents can help save water.</p></div>
-</div>
-</div>
-</section>
-
-<section class="block">
+</section><section class="block">
 <div class="wrap">
 <h2>A connection for every site</h2>
 <p class="lead">Remote sites rarely have a network. With four ways to connect, ALTITUDE1000 has a communication solution for almost any location.</p>
@@ -250,8 +250,8 @@
 </ul>
 </div>
 </div>
-<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.12.1</span></div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.12.2</span></div>
 </footer>
-<script src="../assets/js/site.js?v=0.12.1" defer></script>
-<script src="../assets/js/demo.js?v=0.12.1" defer></script></body>
+<script src="../assets/js/site.js?v=0.12.2" defer></script>
+<script src="../assets/js/demo.js?v=0.12.2" defer></script></body>
 </html>
