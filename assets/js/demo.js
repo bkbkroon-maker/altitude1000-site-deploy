@@ -1,0 +1,71 @@
+/* ALTITUDE1000 — demo.js — v0.12.0 — animated reservoir demo on the home page.
+   Everything is simulated here, in the visitor's browser: the public site never connects to a unit.
+   A day of 24 h runs in 60 s. The reservoir (30 000 L, 600 cm, like the RX-CONTROL demo) stays between 72 % and 95 %
+   (BKB: never show a low reservoir). Pauses off-screen; a still picture for visitors who turned off animations. */
+(function () {
+  "use strict";
+  var el = document.getElementById("demo");
+  if (!el) return;
+  var lang = el.dataset.lang || "fr";
+  var nf0 = new Intl.NumberFormat(lang, { maximumFractionDigits: 0 });
+  var nf1 = new Intl.NumberFormat(lang, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  var $ = function (id) { return document.getElementById(id); };
+  var CAP = 30000, H = 600, DAY_MS = 60000, N = 1440;          // minutes in a day
+
+  // consumption profile in L/min: quiet night, morning and evening peaks
+  function use(m) {
+    var h = m / 60, g = function (c, w, a) { return a * Math.exp(-Math.pow((h - c) / w, 2)); };
+    return 0.8 + g(7.5, 1.1, 13) + g(12.5, 1.4, 5) + g(19.5, 1.5, 11) + 0.6 * Math.sin(m / 23);
+  }
+  var U = [], sum = 0;
+  for (var m = 0; m < N; m++) { U[m] = use(m); sum += U[m]; }
+  var SRC = sum / N;                                            // the source keeps up over a day
+  function src(m) { return SRC + 0.35 * Math.sin(m / 41) + 0.2 * Math.sin(m / 7); }
+  var L = [], acc = 0, lo = 1e9, hi = -1e9;
+  for (m = 0; m < N; m++) { acc += src(m) - U[m]; L[m] = acc; lo = Math.min(lo, acc); hi = Math.max(hi, acc); }
+  for (m = 0; m < N; m++) L[m] = 0.72 + 0.23 * (L[m] - lo) / (hi - lo);   // fraction full, 72–95 %
+
+  // 24 h chart (scale 60–100 %)
+  var y = function (f) { return 62 - (f - 0.6) / 0.4 * 58; };
+  var d = "";
+  for (m = 0; m < N; m += 10) d += (m ? " L" : "M") + (m / N * 300).toFixed(1) + " " + y(L[m]).toFixed(1);
+  $("dm-line").setAttribute("d", d);
+  $("dm-area").setAttribute("d", d + " L300 62 L0 62 Z");
+
+  var water = $("dm-water"), wave = $("dm-wave"), TOP = 23.5, BOT = 172.5;
+  function draw(t) {
+    var mf = (t % DAY_MS) / DAY_MS * N, mi = Math.floor(mf) % N, f = L[mi];
+    var cm = f * H, litres = f * CAP, net = src(mi) - U[mi];
+    var wy = BOT - f * (BOT - TOP);
+    water.setAttribute("y", wy.toFixed(1)); water.setAttribute("height", (BOT - wy + 2).toFixed(1));
+    var ph = t / 400, w = "M80 " + wy.toFixed(1);
+    for (var x = 80; x <= 156; x += 4) w += " L" + x + " " + (wy + 1.6 * Math.sin(x / 6 + ph)).toFixed(1);
+    wave.setAttribute("d", w + " L156 " + (wy + 6) + " L80 " + (wy + 6) + " Z");
+    var hh = Math.floor(mi / 60), mm = mi % 60;
+    $("dm-clock").textContent = (hh < 10 ? "0" : "") + hh + ":" + (mm < 10 ? "0" : "") + mm;
+    $("dm-pct").textContent = nf0.format(f * 100) + "%";
+    $("dm-cm").textContent = nf0.format(cm) + " cm";
+    $("dm-vol").textContent = nf0.format(Math.round(litres / 50) * 50) + " L · " + nf0.format(cm) + " cm / 600 cm";
+    $("dm-src").textContent = nf1.format(src(mi)) + " L/min";
+    $("dm-use").textContent = nf1.format(U[mi]) + " L/min";
+    $("dm-net").textContent = (net >= 0 ? "+" : "−") + nf1.format(Math.abs(net)) + " L/min " + (net >= 0 ? "↗" : "↘");
+    $("dm-net").className = net >= 0 ? "up" : "down";
+    var nx = (mi / N * 300).toFixed(1);
+    $("dm-now").setAttribute("x1", nx); $("dm-now").setAttribute("x2", nx);
+  }
+
+  var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var start = performance.now() - DAY_MS * 7 / 24;               // start at 07:00
+  if (still) { draw(DAY_MS * 7 / 24); el.classList.add("still"); return; }
+  var visible = true, raf = 0, pausedAt = 0;
+  function loop(now) { draw(now - start); raf = requestAnimationFrame(loop); }
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (es) {
+      var v = es[0].isIntersecting;
+      if (v && !visible) { start += performance.now() - pausedAt; raf = requestAnimationFrame(loop); }
+      if (!v && visible) { pausedAt = performance.now(); cancelAnimationFrame(raf); }
+      visible = v;
+    }).observe(el);
+  }
+  raf = requestAnimationFrame(loop);
+})();

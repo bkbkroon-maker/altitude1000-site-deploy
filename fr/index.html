@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ALTITUDE1000 — suivi en direct des niveaux d&#39;eau pour les communes et l&#39;hydroélectricité</title>
 <meta name="description" content="Télésurveillance des réservoirs, châteaux d&#39;eau et prises d&#39;eau hydroélectriques : mesures chaque minute, détection de fuites, alarmes, cinq ans d&#39;historique et projections. Conçu et fabriqué dans les Pyrénées-Orientales.">
-<meta name="generator" content="altitude1000-site v0.11.1">
+<meta name="generator" content="altitude1000-site v0.12.0">
 <meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/fr/">
 <link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/">
 <link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/">
@@ -17,11 +17,11 @@
 <meta property="og:description" content="Télésurveillance des réservoirs, châteaux d&#39;eau et prises d&#39;eau hydroélectriques : mesures chaque minute, détection de fuites, alarmes, cinq ans d&#39;historique et projections. Conçu et fabriqué dans les Pyrénées-Orientales.">
 <meta property="og:url" content="https://altitude1000.nl/fr/">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/css/site.css?v=0.11.1">
+<link rel="stylesheet" href="../assets/css/site.css?v=0.12.0">
 </head>
 <body class="page-home">
 <a class="skip" href="#content">Aller au contenu</a>
-<div class="draft" role="note">Brouillon v0.11.1 : pas encore publié. Les textes sur fond jaune restent à compléter.</div><header class="site-header">
+<div class="draft" role="note">Brouillon v0.12.0 : pas encore publié. Les textes sur fond jaune restent à compléter.</div><header class="site-header">
 <div class="wrap">
 <a class="brand" href="/fr/" aria-label="ALTITUDE1000 — Accueil">
 <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 30 L15 10 L22 21 L27 14 L37 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 35 q4.25 -3 8.5 0 t8.5 0 t8.5 0 t8.5 0" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linecap="round"/></svg>
@@ -109,7 +109,52 @@
 <div><strong>FR · EN</strong><span>Site et logiciel en français et en anglais ; autres langues en développement et sur demande.</span></div>
 </div>
 </section>
-<figure class="photo-band"><img src="../assets/img/photos/lake-reflection-snow-1600.jpg" srcset="../assets/img/photos/lake-reflection-snow-800.jpg 800w, ../assets/img/photos/lake-reflection-snow-1600.jpg 1600w" sizes="100vw" width="1600" height="667" alt="Lac de montagne dans les Pyrénées, les sommets enneigés se reflètent dans l&#39;eau calme."></figure>
+<section class="block demo-block" aria-labelledby="demo-h">
+<div class="wrap demo-grid">
+<div class="demo-text">
+<h2 id="demo-h">Votre réservoir, minute par minute</h2>
+<p>Voici ce que montre le tableau de bord : le niveau du réservoir, l&#39;eau qui arrive de la source et celle qui part vers le village, et le débit net. Ici, une journée entière défile en une minute — le réservoir se remplit la nuit et suit les pointes du matin et du soir.</p>
+<p class="demo-note">Simulation à titre d&#39;illustration : les valeurs sont générées dans votre navigateur, pas mesurées.</p>
+</div>
+<figure class="demo-panel" id="demo" data-lang="fr" aria-label="Simulation animée du réservoir : niveau, débit entrant et consommation sur une journée">
+<div class="dp-top"><span class="dp-dot" aria-hidden="true"></span>Heure : <b id="dm-clock">07:00</b> · journée simulée</div>
+<div class="dp-card">
+<div class="dp-head">RÉSERVOIR <span class="dp-badge">DÉMO · SIM</span></div>
+<div class="dp-body">
+<svg class="dp-tank" viewBox="0 0 230 190" aria-hidden="true">
+<text x="58" y="20" class="ax">600</text><text x="70" y="176" class="ax">0</text>
+<text x="118" y="14" class="cap" text-anchor="middle">MAX 30000 L</text>
+<rect x="80" y="22" width="76" height="152" rx="7" class="shell"/>
+<clipPath id="dm-clip"><rect x="81.5" y="23.5" width="73" height="149" rx="6"/></clipPath>
+<g clip-path="url(#dm-clip)"><rect id="dm-water" x="80" y="40" width="76" height="134" class="water"/><path id="dm-wave" class="wave" d=""/></g>
+<line x1="80" y1="129" x2="156" y2="129" class="reserve"/>
+<text x="118" y="125" class="reserve-t" text-anchor="middle">réserve basse</text>
+<text id="dm-cm" x="118" y="166" class="cm" text-anchor="middle">516 cm</text>
+<text x="40" y="48" class="lbl src" text-anchor="middle">SOURCE</text>
+<line x1="4" y1="58" x2="74" y2="58" class="flow src"/><path d="M70 52 L80 58 L70 64 Z" class="head src"/>
+<text id="dm-src" x="40" y="78" class="val" text-anchor="middle">7.3 L/min</text>
+<text x="196" y="132" class="lbl use" text-anchor="middle">CONSO</text>
+<line x1="160" y1="142" x2="218" y2="142" class="flow use"/><path d="M216 136 L226 142 L216 148 Z" class="head use"/>
+<text id="dm-use" x="196" y="162" class="val" text-anchor="middle">4.1 L/min</text>
+</svg>
+<div class="dp-fig">
+<div class="dp-pct"><span id="dm-pct">86%</span> <small>plein</small></div>
+<div class="dp-sub" id="dm-vol">25 800 L · 516 cm / 600 cm</div>
+<div class="dp-net">Débit net <b id="dm-net">+1.2 L/min ↗</b></div>
+<div class="dp-ok">● Aucune restriction</div>
+</div>
+</div>
+<div class="dp-chart-h">Niveau sur la journée</div>
+<svg class="dp-chart" viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true">
+<line x1="0" y1="62" x2="300" y2="62" class="base"/>
+<path id="dm-area" class="area" d=""/><path id="dm-line" class="line" d=""/>
+<line id="dm-now" x1="0" y1="4" x2="0" y2="66" class="now"/>
+</svg>
+<div class="dp-hours" aria-hidden="true"><span>0 h</span><span>6 h</span><span>12 h</span><span>18 h</span><span>24 h</span></div>
+</div>
+</figure>
+</div>
+</section><figure class="photo-band"><img src="../assets/img/photos/lake-reflection-snow-1600.jpg" srcset="../assets/img/photos/lake-reflection-snow-800.jpg 800w, ../assets/img/photos/lake-reflection-snow-1600.jpg 1600w" sizes="100vw" width="1600" height="667" alt="Lac de montagne dans les Pyrénées, les sommets enneigés se reflètent dans l&#39;eau calme."></figure>
 <section class="block">
 <div class="wrap">
 <h2>Pour qui</h2>
@@ -205,8 +250,8 @@
 </ul>
 </div>
 </div>
-<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.11.1</span></div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.12.0</span></div>
 </footer>
-<script src="../assets/js/site.js?v=0.11.1" defer></script>
-</body>
+<script src="../assets/js/site.js?v=0.12.0" defer></script>
+<script src="../assets/js/demo.js?v=0.12.0" defer></script></body>
 </html>
