@@ -1,4 +1,4 @@
-/* ALTITUDE1000 — demo.js — v0.12.2 — animated reservoir demo on the home page.
+/* ALTITUDE1000 — demo.js — v0.12.3 — animated reservoir demo on the home page.
    Everything is simulated here, in the visitor's browser: the public site never connects to a unit.
    A day of 24 h runs in 120 s. The reservoir (30 000 L, 600 cm, like the RX-CONTROL demo) stays between 66 % (evening
    low) and 95 % (end of the night), always above the 60 % alarm line (BKB: never show a low reservoir). Pauses off-screen; a still picture for visitors who turned off animations. */
@@ -54,6 +54,30 @@
     var nx = (mi / N * 300).toFixed(1);
     $("dm-now").setAttribute("x1", nx); $("dm-now").setAttribute("x2", nx);
   }
+
+  // Click (or Enter/Space) enlarges the panel in a window over the page; the same panel is moved into the window,
+  // so it keeps running, and moved back when the window closes. Not on small screens, where it is already full width.
+  var home = el.parentNode, next = el.nextSibling, dlg = null;
+  function enlarge() {
+    if (dlg || typeof HTMLDialogElement !== "function" || window.innerWidth < 700) return;
+    dlg = document.createElement("dialog"); dlg.className = "demo-dialog";
+    var close = document.createElement("button");
+    close.type = "button"; close.className = "zoom-close"; close.textContent = "×";
+    close.setAttribute("aria-label", el.dataset.close || "Close");
+    dlg.appendChild(close); dlg.appendChild(el); document.body.appendChild(dlg);
+    el.classList.add("big"); el.removeAttribute("role"); el.tabIndex = -1;
+    close.addEventListener("click", function (e) { e.stopPropagation(); dlg.close(); });
+    dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener("close", function () {
+      el.classList.remove("big"); el.setAttribute("role", "button"); el.tabIndex = 0;
+      home.insertBefore(el, next); dlg.remove(); dlg = null; el.focus();
+    });
+    dlg.showModal();
+  }
+  el.addEventListener("click", function () { if (!el.classList.contains("big")) enlarge(); });
+  el.addEventListener("keydown", function (e) {
+    if ((e.key === "Enter" || e.key === " ") && !el.classList.contains("big")) { e.preventDefault(); enlarge(); }
+  });
 
   var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var start = performance.now() - DAY_MS * 7 / 24;               // start at 07:00
