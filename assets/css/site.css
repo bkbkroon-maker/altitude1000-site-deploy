@@ -1,4 +1,4 @@
-/* ALTITUDE1000 — site.css — v0.9.0 — palette « bleu pétrole et orange », institutional ("model B") */
+/* ALTITUDE1000 — site.css — v0.10.0 — palette « bleu pétrole et orange », institutional ("model B") */
 :root {
   --petrol: #0f4c5c; --petrol-dark: #0a3640; --petrol-soft: #e7f0f2; --petrol-line: #c9dde2;
   --orange: #e2762a; --orange-dark: #b9581a;
@@ -188,7 +188,7 @@ mark.ph { background: #fff07a; color: #4a3d00; padding: 0 .15em; }
 
 /* downloads (v0.8.0) */
 .downloads { list-style: none; padding: 0; margin: 0; }
-.downloads li { border-bottom: 1px solid #dfe7ea; padding: 22px 0; }
+.downloads li { border-bottom: 1px solid #dfe7ea; padding: 24px 0; display: grid; grid-template-columns: 140px 1fr; gap: 24px; align-items: start; }
 .downloads h2 { margin: 0 0 6px; font-size: 1.25rem; }
 .downloads p { margin: 0 0 10px; }
 .dl-links .btn { margin: 4px 8px 4px 0; }
@@ -265,3 +265,18 @@ mark.ph { background: #fff07a; color: #4a3d00; padding: 0 .15em; }
 .faq details[open] summary::after { content: "−"; }
 .faq details p { margin: 0 0 12px; }
 .faq-more { margin-top: 32px; display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-weight: 600; }
+
+/* downloads: covers, view in a window (v0.10.0) */
+.dl-cover img { display: block; width: 140px; height: auto; border: 1px solid #d5dfe3; border-radius: 4px; box-shadow: 0 4px 14px rgba(15, 76, 92, .14); transition: transform .15s; }
+.dl-cover:hover img { transform: translateY(-2px); }
+.dl-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.dl-links .btn { margin: 0; }
+.dl-lang { display: inline-block; min-width: 4.2em; font-weight: 700; color: var(--petrol); font-size: .9rem; }
+.pdf-dialog { border: 0; padding: 0; width: min(1100px, 94vw); height: 92vh; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; }
+.pdf-dialog:not([open]) { display: none; }
+.pdf-dialog::backdrop { background: rgba(8, 30, 38, .82); }
+.pdf-bar { display: flex; align-items: center; gap: 12px; padding: 8px 10px 8px 16px; background: #fff; border-bottom: 1px solid #dfe7ea; }
+.pdf-bar strong { margin-right: auto; color: var(--petrol); }
+.pdf-bar .zoom-close { position: static; float: none; margin: 0; }
+.pdf-dialog iframe { flex: 1; width: 100%; border: 0; background: #525659; }
+@media (max-width: 560px) { .downloads li { grid-template-columns: 96px 1fr; gap: 14px; } .dl-cover img { width: 96px; } }

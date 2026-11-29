@@ -1,4 +1,4 @@
-/* ALTITUDE1000 — site.js — v0.9.0 — mobile menu and contact form */
+/* ALTITUDE1000 — site.js — v0.10.0 — mobile menu and contact form */
 (function () {
   var btn = document.querySelector(".menu-toggle"), nav = document.getElementById("site-nav");
   if (btn && nav) btn.addEventListener("click", function () {
@@ -21,6 +21,31 @@
       function shut() { dlg.close(); }
       close.addEventListener("click", shut);
       dlg.addEventListener("click", function (ev) { if (ev.target === dlg) shut(); });   // click on the backdrop
+      dlg.addEventListener("close", function () { dlg.remove(); a.focus(); });
+      dlg.showModal();
+    });
+  });
+
+  // PDFs: "View" opens the document in a window over the page on large screens. Phones and tablets cannot show a PDF
+  // inside a page reliably, so there (and without JavaScript) the link simply opens the PDF in the device's own viewer.
+  var bigScreen = window.matchMedia("(min-width: 900px) and (pointer: fine)");
+  document.querySelectorAll("a.pdf-view").forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      if (!bigScreen.matches || typeof HTMLDialogElement !== "function") return;
+      e.preventDefault();
+      var dlg = document.createElement("dialog"), bar = document.createElement("div"), h = document.createElement("strong"),
+          dl = document.createElement("a"), close = document.createElement("button"), frame = document.createElement("iframe");
+      dlg.className = "pdf-dialog"; bar.className = "pdf-bar";
+      h.textContent = a.dataset.title || "";
+      dl.href = a.getAttribute("href"); dl.setAttribute("download", ""); dl.className = "btn btn-ghost-dark btn-sm";
+      dl.textContent = "↓ " + (a.dataset.dl || "Download");
+      close.type = "button"; close.className = "zoom-close"; close.textContent = "×";
+      close.setAttribute("aria-label", a.dataset.close || "Close");
+      frame.src = a.getAttribute("href"); frame.title = a.dataset.title || "PDF";
+      bar.appendChild(h); bar.appendChild(dl); bar.appendChild(close);
+      dlg.appendChild(bar); dlg.appendChild(frame); document.body.appendChild(dlg);
+      close.addEventListener("click", function () { dlg.close(); });
+      dlg.addEventListener("click", function (ev) { if (ev.target === dlg) dlg.close(); });
       dlg.addEventListener("close", function () { dlg.remove(); a.focus(); });
       dlg.showModal();
     });
