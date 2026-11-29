@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Comment fonctionne ALTITUDE1000 — capteurs, radio, alarmes et portail</title>
 <meta name="description" content="Du capteur au portail : mesures, modes de communication, alarmes, conservation des données et sécurité.">
-<meta name="generator" content="altitude1000-site v0.5.1">
+<meta name="generator" content="altitude1000-site v0.6.0">
 <meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/fr/comment-ca-marche/">
 <link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/comment-ca-marche/">
 <link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/how-it-works/">
@@ -17,11 +17,11 @@
 <meta property="og:description" content="Du capteur au portail : mesures, modes de communication, alarmes, conservation des données et sécurité.">
 <meta property="og:url" content="https://altitude1000.nl/fr/comment-ca-marche/">
 <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/css/site.css?v=0.5.1">
+<link rel="stylesheet" href="../../assets/css/site.css?v=0.6.0">
 </head>
 <body class="page-technology">
 <a class="skip" href="#content">Aller au contenu</a>
-<div class="draft" role="note">Brouillon v0.5.1 : pas encore publié. Les textes sur fond jaune restent à compléter.</div><header class="site-header">
+<div class="draft" role="note">Brouillon v0.6.0 : pas encore publié. Les textes sur fond jaune restent à compléter.</div><header class="site-header">
 <div class="wrap">
 <a class="brand" href="/fr/" aria-label="ALTITUDE1000 — Accueil">
 <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 30 L15 10 L22 21 L27 14 L37 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 35 q4.25 -3 8.5 0 t8.5 0 t8.5 0 t8.5 0" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linecap="round"/></svg>
@@ -51,11 +51,21 @@
 <article class="wrap text-page">
 <section>
 <h2>Sur le terrain : l&#39;unité de mesure</h2>
-<p>Au lac, au réservoir ou au château d&#39;eau, l&#39;unité lit les capteurs en continu et transmet chaque minute. Elle accepte les capteurs 4–20 mA et RS485 Modbus — niveau, débit, radar, pression — et fonctionne sur secteur ou sur panneaux solaires avec batteries, dans un boîtier IP65/IP67.</p>
+<p>Au réservoir ou au lac, l&#39;unité lit les capteurs en continu et transmet chaque minute. Elle accepte les capteurs <span class="nw">4–20 mA</span> et RS485 Modbus — niveau, débit, radar, pression — et fonctionne sur secteur ou sur panneaux solaires avec batteries, dans un boîtier IP65/IP67.</p>
 </section>
 <section>
+<h2>Très faible consommation</h2>
+<p>Une unité de terrain complète — contrôleur, radio LoRa et capteurs — consomme environ 1,5 W : un petit panneau solaire et une batterie suffisent pour les sites isolés. Mesures sur trois unités le 29 novembre 2026 :</p>
+<div class="table-scroll"><table class="data">
+<thead><tr><th>Unité</th><th>Tension</th><th>Courant</th><th>Puissance</th><th>Température dans le boîtier</th></tr></thead>
+<tbody><tr><th scope="row">Unité lac, site de montagne</th><td>13,15 V</td><td>111 mA</td><td>1,46 W</td><td>14,9 °C</td></tr>
+<tr><th scope="row">Unité lac, banc d&#39;essai</th><td>12,03 V</td><td>125 mA</td><td>1,50 W</td><td>29,0 °C</td></tr>
+<tr><th scope="row">Unité réservoir, banc d&#39;essai</th><td>19,63 V</td><td>75 mA</td><td>1,47 W</td><td>29,5 °C</td></tr>
+</tbody></table></div></section>
+<section>
 <h2>À la centrale ou à la mairie : l&#39;unité de réception</h2>
-<p>L&#39;unité de réception affiche les mesures sur son écran et sur un tableau de bord bilingue intégré, envoie les alarmes, répond aux commandes Telegram et transmet les données au portail. Elle peut aussi piloter des sorties : un signal 4–20 mA pour un automate existant, ou une vanne.</p>
+<p>L&#39;unité de réception affiche les mesures sur son écran et sur un tableau de bord web bilingue intégré, envoie les alarmes, répond aux commandes Telegram et transmet les données au portail. Elle peut aussi piloter des sorties : RS485, un signal <span class="nw">4–20 mA</span> pour un automate existant, ou une vanne.</p>
+<p>En plus de l&#39;unité de réception, les utilisateurs disposent, depuis n&#39;importe où et avec un simple navigateur, d&#39;un accès complet à un portail sécurisé présentant toutes les informations utiles.</p>
 </section>
 <section>
 <h2>Communication</h2>
@@ -104,14 +114,14 @@
 </section>
 </article>
 <section class="cta-band">
-<div class="wrap"><h2>Chaque site est différent</h2><p>Parlez-nous de votre réservoir, château d&#39;eau ou prise d&#39;eau. Nous étudions le terrain, les possibilités de liaison et ce que vous souhaitez suivre.</p><a class="btn btn-orange" href="/fr/contact/">Parlons de votre site</a></div>
+<div class="wrap"><h2>Chaque site est différent</h2><p>Parlez-nous de votre réservoir, château d&#39;eau ou prise d&#39;eau. Ensemble, nous étudions le terrain, les possibilités de liaison et ce qu&#39;ALTITUDE1000 peut faire pour vous.</p><a class="btn btn-orange" href="/fr/contact/">Parlons de votre site</a></div>
 </section>
 </main>
 <footer class="site-footer">
 <div class="wrap cols">
 <div>
 <p class="foot-brand">ALTITUDE<b>1000</b></p>
-<p>Site et logiciel en français et en anglais ; autres langues sur demande.</p>
+<p>Site et logiciel en français et en anglais ; autres langues en développement et sur demande.</p>
 <p class="badge-fr">Données hébergées en France</p>
 </div>
 <div>
@@ -135,8 +145,8 @@
 </ul>
 </div>
 </div>
-<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.5.1</span></div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.6.0</span></div>
 </footer>
-<script src="../../assets/js/site.js?v=0.5.1" defer></script>
+<script src="../../assets/js/site.js?v=0.6.0" defer></script>
 </body>
 </html>

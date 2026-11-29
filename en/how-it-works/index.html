@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How ALTITUDE1000 works — sensors, radio, alarms and portal</title>
 <meta name="description" content="From the sensor to the portal: measurements, communication options, alarms, data retention and security.">
-<meta name="generator" content="altitude1000-site v0.5.1">
+<meta name="generator" content="altitude1000-site v0.6.0">
 <meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/en/how-it-works/">
 <link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/comment-ca-marche/">
 <link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/how-it-works/">
@@ -17,11 +17,11 @@
 <meta property="og:description" content="From the sensor to the portal: measurements, communication options, alarms, data retention and security.">
 <meta property="og:url" content="https://altitude1000.nl/en/how-it-works/">
 <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/css/site.css?v=0.5.1">
+<link rel="stylesheet" href="../../assets/css/site.css?v=0.6.0">
 </head>
 <body class="page-technology">
 <a class="skip" href="#content">Skip to content</a>
-<div class="draft" role="note">Draft v0.5.1: not published yet. Texts on a yellow background still need to be completed.</div><header class="site-header">
+<div class="draft" role="note">Draft v0.6.0: not published yet. Texts on a yellow background still need to be completed.</div><header class="site-header">
 <div class="wrap">
 <a class="brand" href="/en/" aria-label="ALTITUDE1000 — Home">
 <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 30 L15 10 L22 21 L27 14 L37 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 35 q4.25 -3 8.5 0 t8.5 0 t8.5 0 t8.5 0" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linecap="round"/></svg>
@@ -51,11 +51,21 @@
 <article class="wrap text-page">
 <section>
 <h2>In the field: the measuring unit</h2>
-<p>At the lake, reservoir or water tower, the unit reads the sensors continuously and transmits every minute. It accepts 4–20 mA and RS485 Modbus sensors — level, flow, radar, pressure — and runs on mains power or on solar panels with batteries, in an IP65/IP67 enclosure.</p>
+<p>At the reservoir or lake, the unit reads the sensors continuously and transmits every minute. It accepts <span class="nw">4–20 mA</span> and RS485 Modbus sensors — level, flow, radar, pressure — and runs on mains power or on solar panels with batteries, in an IP65/IP67 enclosure.</p>
 </section>
 <section>
+<h2>Very low power</h2>
+<p>A complete field unit — controller, LoRa radio and sensors — uses about 1.5 W, so a small solar panel and battery are enough for remote sites. Measured on three units on 29 November 2026:</p>
+<div class="table-scroll"><table class="data">
+<thead><tr><th>Unit</th><th>Voltage</th><th>Current</th><th>Power</th><th>Temperature in enclosure</th></tr></thead>
+<tbody><tr><th scope="row">Lake unit, mountain site</th><td>13.15 V</td><td>111 mA</td><td>1.46 W</td><td>14.9 °C</td></tr>
+<tr><th scope="row">Lake unit, test bench</th><td>12.03 V</td><td>125 mA</td><td>1.50 W</td><td>29.0 °C</td></tr>
+<tr><th scope="row">Reservoir unit, test bench</th><td>19.63 V</td><td>75 mA</td><td>1.47 W</td><td>29.5 °C</td></tr>
+</tbody></table></div></section>
+<section>
 <h2>At the plant or town hall: the receiving unit</h2>
-<p>The receiving unit shows the measurements on its screen and on a built-in bilingual dashboard, sends the alarms, answers Telegram commands and passes the data to the portal. It can also drive outputs: a 4–20 mA signal for existing automation, or a valve.</p>
+<p>The receiving unit shows the measurements on its screen and on a built-in bilingual web dashboard, sends the alarms, answers Telegram commands and passes the data to the portal. It can also drive outputs: RS485, a <span class="nw">4–20 mA</span> signal for existing automation, or a valve.</p>
+<p>Besides the receiving unit, users have full access from any location, with a web browser, to a secure portal showing all the relevant information.</p>
 </section>
 <section>
 <h2>Communication</h2>
@@ -104,14 +114,14 @@
 </section>
 </article>
 <section class="cta-band">
-<div class="wrap"><h2>Every site is different</h2><p>Tell us about your reservoir, water tower or intake. We will look at the terrain, the connection options and what you want to follow.</p><a class="btn btn-orange" href="/en/contact/">Discuss your site</a></div>
+<div class="wrap"><h2>Every site is different</h2><p>Tell us about your reservoir, water tower or intake. Together with you we will look at the terrain, the connection options and what ALTITUDE1000 can do for you.</p><a class="btn btn-orange" href="/en/contact/">Discuss your site</a></div>
 </section>
 </main>
 <footer class="site-footer">
 <div class="wrap cols">
 <div>
 <p class="foot-brand">ALTITUDE<b>1000</b></p>
-<p>Website and software in French and English; other languages on request.</p>
+<p>Website and software in French and English; other languages in development and on request.</p>
 <p class="badge-fr">Data hosted in France</p>
 </div>
 <div>
@@ -135,8 +145,8 @@
 </ul>
 </div>
 </div>
-<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.5.1</span></div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.6.0</span></div>
 </footer>
-<script src="../../assets/js/site.js?v=0.5.1" defer></script>
+<script src="../../assets/js/site.js?v=0.6.0" defer></script>
 </body>
 </html>

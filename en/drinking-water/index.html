@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Water tower and reservoir monitoring for communes — ALTITUDE1000</title>
 <meta name="description" content="Water towers and reservoirs measured every minute: inflow, outflow, level and temperature, leak detection, alarms, history for the health authority and a public page for residents.">
-<meta name="generator" content="altitude1000-site v0.5.1">
+<meta name="generator" content="altitude1000-site v0.6.0">
 <meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/en/drinking-water/">
 <link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/eau-potable/">
 <link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/drinking-water/">
@@ -17,11 +17,11 @@
 <meta property="og:description" content="Water towers and reservoirs measured every minute: inflow, outflow, level and temperature, leak detection, alarms, history for the health authority and a public page for residents.">
 <meta property="og:url" content="https://altitude1000.nl/en/drinking-water/">
 <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/css/site.css?v=0.5.1">
+<link rel="stylesheet" href="../../assets/css/site.css?v=0.6.0">
 </head>
 <body class="page-water">
 <a class="skip" href="#content">Skip to content</a>
-<div class="draft" role="note">Draft v0.5.1: not published yet. Texts on a yellow background still need to be completed.</div><header class="site-header">
+<div class="draft" role="note">Draft v0.6.0: not published yet. Texts on a yellow background still need to be completed.</div><header class="site-header">
 <div class="wrap">
 <a class="brand" href="/en/" aria-label="ALTITUDE1000 — Home">
 <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 30 L15 10 L22 21 L27 14 L37 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M3 35 q4.25 -3 8.5 0 t8.5 0 t8.5 0 t8.5 0" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linecap="round"/></svg>
@@ -50,8 +50,8 @@
 </section>
 <article class="wrap text-page">
 <section>
-<h2>What is missing today is measurement</h2>
-<p>Many communes still decide from a reading taken once or twice a week during a manual round. In between, nobody knows whether the spring is drying up, whether a leak is draining the reserve night after night, or how many hours of water are really left.</p>
+<h2>What is missing today is continuous measurement</h2>
+<p>Many communes still decide from a reading taken once or twice a week during a manual round. In between, nobody knows whether the reservoir is slowly running empty, whether the spring is drying up, whether a leak is draining the reserve night after night, or how many hours of water are really left.</p>
 </section>
 <figure class="schema">
 <a href="../../assets/img/schema-en-1700.png"><img src="../../assets/img/schema-en-1000.png" srcset="../../assets/img/schema-en-1000.png 1000w, ../../assets/img/schema-en-1700.png 1700w" sizes="(max-width: 900px) 100vw, 900px" width="1000" height="576" alt="Schematic: the control unit at the water tower measures level, inflow, outflow and temperature, sends the data by LoRa radio every minute to a remote unit with internet, which feeds the dashboard, Telegram alerts and the optional public page." loading="lazy"></a>
@@ -59,11 +59,11 @@
 </figure>
 <section>
 <h2>Production, storage, consumption — measured every minute</h2>
-<p>ALTITUDE1000 measures the inflow from the catchment, the level of the tower and the outflow to the village, plus the water temperature. Comparing the three reveals a leak: a persistent gap between what comes in, what goes out and the change in level, or a constant flow at night while the village sleeps.</p>
+<p>Ultrasonic clamp-on flow meters measure the inflow from the catchment and the outflow to the village; a level sensor measures the current water level of the reservoir. Comparing the three reveals a leak: a persistent gap between what comes in, what goes out and the change in level, or a constant flow at night while the village sleeps. Optionally the water temperature is measured too — useful in hot summers.</p>
 </section>
 <section>
 <h2>The system calls you</h2>
-<p>Telegram alerts go at the same moment to the people you choose — technical staff, the elected official on call, a contractor — whenever:</p>
+<p>Telegram alerts — and SMS or e-mail, in development — go at the same moment to the people you choose (technical staff, the elected official on call, a contractor) whenever:</p>
 <ul class="ticks">
 <li>a high or low level threshold is crossed</li>
 <li>the inflow drops suddenly: the source is running dry</li>
@@ -81,31 +81,31 @@
 </ul></section>
 <section>
 <h2>Involve residents</h2>
-<p>An optional public web page, in the commune&#39;s own identity, shows the state of the resource in real time: reserve level, yesterday&#39;s consumption, the restriction level in force, and practical advice such as when to run washing machines to ease the evening peak. Everyone sees the same information as the mayor. Each commune decides what is shown.</p>
+<p>An optional public web page, in the commune&#39;s own identity, shows the state of the resource in real time: reserve level, yesterday&#39;s consumption, the restriction level in force, and practical advice — such as when to run washing machines, water the garden or wash the car — to ease the evening peak. Everyone sees the same information as the mayor. Each commune decides what is shown to the public.</p>
 </section>
 <section>
 <h2>What installation requires</h2>
 <ul class="ticks">
-<li>At the tower: the control unit on 24 V or 230 V, in an IP65/IP67 enclosure</li>
-<li>Flow meters clamped onto the existing pipes — no pipe cutting, no civil works</li>
+<li>At the reservoir: the control unit on 24 V or 230 V, in an IP65/IP67 enclosure</li>
+<li>Ultrasonic flow meters clamped onto the existing pipes — no pipe cutting, no civil works, no contact with the water</li>
 <li>Link: LoRa radio (no SIM card), Ethernet, Wi-Fi or the mobile network, depending on the site</li>
 <li>At the town hall: no server and no software to install — a browser and a phone are enough</li>
-<li>Later: pressure, radar level or a second tank on the same RS485 bus, without changing platform</li>
+<li>Later: pressure, radar level or a second reservoir on the same RS485 bus, without changing platform</li>
 </ul></section>
 <section>
-<h2>For groups of communes</h2>
+<h2>For inter-municipal and departmental authorities</h2>
 <p>Communautés de communes and départements can get a territory view: the sites they manage, plus the sites that communes choose to share. Each commune keeps its own space.</p>
 </section>
 </article>
 <section class="cta-band">
-<div class="wrap"><h2>Every site is different</h2><p>Tell us about your reservoir, water tower or intake. We will look at the terrain, the connection options and what you want to follow.</p><a class="btn btn-orange" href="/en/contact/">Discuss your site</a></div>
+<div class="wrap"><h2>Every site is different</h2><p>Tell us about your reservoir, water tower or intake. Together with you we will look at the terrain, the connection options and what ALTITUDE1000 can do for you.</p><a class="btn btn-orange" href="/en/contact/">Discuss your site</a></div>
 </section>
 </main>
 <footer class="site-footer">
 <div class="wrap cols">
 <div>
 <p class="foot-brand">ALTITUDE<b>1000</b></p>
-<p>Website and software in French and English; other languages on request.</p>
+<p>Website and software in French and English; other languages in development and on request.</p>
 <p class="badge-fr">Data hosted in France</p>
 </div>
 <div>
@@ -129,8 +129,8 @@
 </ul>
 </div>
 </div>
-<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.5.1</span></div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.6.0</span></div>
 </footer>
-<script src="../../assets/js/site.js?v=0.5.1" defer></script>
+<script src="../../assets/js/site.js?v=0.6.0" defer></script>
 </body>
 </html>
