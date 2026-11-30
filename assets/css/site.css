@@ -1,4 +1,4 @@
-/* ALTITUDE1000 — site.css — v0.15.1 — palette « bleu pétrole et orange », institutional ("model B") */
+/* ALTITUDE1000 — site.css — v0.15.2 — palette « bleu pétrole et orange », institutional ("model B") */
 :root {
   --petrol: #0f4c5c; --petrol-dark: #0a3640; --petrol-soft: #e7f0f2; --petrol-line: #c9dde2;
   --orange: #e2762a; --orange-dark: #b9581a;
@@ -104,8 +104,9 @@ mark.ph { background: #fff07a; color: #4a3d00; padding: 0 .15em; }
 .ref-cta { display: flex; align-items: center; justify-content: flex-end; }
 
 /* text pages */
-.page-head { background: linear-gradient(135deg, var(--petrol-dark), var(--petrol)); color: #fff; padding: 52px 0 40px; }
-.page-head h1 { color: #fff; } .page-head .lead { color: #d6e7eb; margin: 0; }
+.page-head { background: linear-gradient(135deg, var(--petrol-dark), var(--petrol)); color: #fff; padding: 28px 0 26px; }
+.page-head h1 { color: #fff; font-size: clamp(1.7rem, 3vw, 2.3rem); margin-bottom: .3em; }
+.page-head .lead { color: #d6e7eb; margin: 0; max-width: 64em; font-size: 1.08rem; }
 .text-page { padding: 48px 22px 56px; max-width: 900px; }
 .text-page section { margin-bottom: 36px; }
 .ticks { padding: 0; list-style: none; }
@@ -373,3 +374,4 @@ mark.ph { background: #fff07a; color: #4a3d00; padding: 0 .15em; }
 .dp-msg-from { display: block; font-size: .68rem; font-weight: 700; color: #2a7fbf; margin-bottom: 2px; }
 @keyframes dp-pop { from { transform: translateY(6px); opacity: 0; } }
 @media (max-width: 760px) { .demo-panel.big .dp-more { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .page-head { padding: 20px 0 18px; } .page-head .lead { font-size: 1rem; } }
