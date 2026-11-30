@@ -1,4 +1,4 @@
-/* ALTITUDE1000 — site.css — v0.16.5 — palette « bleu pétrole et orange », institutional ("model B") */
+/* ALTITUDE1000 — site.css — v0.17.0 — palette « bleu pétrole et orange », institutional ("model B") */
 :root {
   --petrol: #0f4c5c; --petrol-dark: #0a3640; --petrol-soft: #e7f0f2; --petrol-line: #c9dde2;
   --orange: #e2762a; --orange-dark: #b9581a;
@@ -135,6 +135,14 @@ mark.ph { background: #fff07a; color: #4a3d00; padding: 0 .15em; }
 .contact-layout { display: grid; grid-template-columns: 1fr 2fr; gap: 40px; padding: 48px 22px 64px; align-items: start; }
 .contact-card { margin: 0; background: var(--bg-alt); border-radius: var(--radius); padding: 24px; border-left: 4px solid var(--orange); }
 .contact-card div { margin-bottom: 16px; } .contact-card dt { font-weight: 700; color: var(--petrol-dark); } .contact-card dd { margin: 2px 0 0; }
+.save-contact { margin-top: 18px; }          /* "Add to contacts": vCard (BKB) */
+.save-contact .small { margin: 8px 0 0; color: var(--muted); }
+.save-qr { display: none; margin: 18px 0 0; align-items: center; gap: 14px; }
+.save-qr svg { width: 112px; height: 112px; flex-shrink: 0; background: #fff; padding: 8px; border-radius: 6px; border: 1px solid #dfe7ea; }
+.save-qr svg path { fill: var(--petrol-dark); }
+.save-qr figcaption { font-size: .88rem; color: var(--muted); }
+@media (hover: hover) and (pointer: fine) and (min-width: 700px) { .save-qr { display: flex; } }   /* QR only on computers: scan it with a phone */
+.site-footer .foot-vcard { margin-top: 6px; }
 .contact-form label { display: block; font-weight: 600; margin-bottom: 14px; font-size: .95rem; }
 .contact-form input, .contact-form select, .contact-form textarea { display: block; width: 100%; margin-top: 5px; font: inherit; padding: 10px 12px; border: 1px solid #b8ccd1; border-radius: 6px; background: #fff; }
 .contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { outline: 2px solid var(--petrol); border-color: var(--petrol); }

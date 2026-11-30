@@ -1,4 +1,4 @@
-# ALTITUDE1000 — .htaccess — v0.16.5
+# ALTITUDE1000 — .htaccess — v0.17.0
 # For OVH web hosting (multisite folder altitude1000/, deployed from the GitHub branch ovh-deploy).
 # The domain lines are filled in by build.py; do not write a domain here by hand.
 
@@ -50,4 +50,13 @@ RewriteRule ^$ /fr/ [R=302,L]
   ExpiresByType text/css "access plus 1 month"
   ExpiresByType application/javascript "access plus 1 month"
   ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/vcard "access plus 0 seconds"
+</IfModule>
+
+# "Add to contacts" card: served as a contact card, so phones open their "new contact" screen
+AddType text/vcard .vcf
+<IfModule mod_headers.c>
+<Files "ALTITUDE1000.vcf">
+  Header set Content-Disposition "inline; filename=\"ALTITUDE1000.vcf\""
+</Files>
 </IfModule>
