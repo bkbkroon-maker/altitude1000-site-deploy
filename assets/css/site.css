@@ -1,4 +1,4 @@
-/* ALTITUDE1000 — site.css — v0.16.1 — palette « bleu pétrole et orange », institutional ("model B") */
+/* ALTITUDE1000 — site.css — v0.16.3 — palette « bleu pétrole et orange », institutional ("model B") */
 :root {
   --petrol: #0f4c5c; --petrol-dark: #0a3640; --petrol-soft: #e7f0f2; --petrol-line: #c9dde2;
   --orange: #e2762a; --orange-dark: #b9581a;
@@ -39,7 +39,7 @@ mark.ph { background: #fff07a; color: #4a3d00; padding: 0 .15em; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--petrol-dark); font-weight: 700; font-size: 1.4rem; letter-spacing: .04em; }
 .brand .mark { width: 60px; height: 48px; color: var(--petrol); }   /* drop + ripples mark, 116×93 viewBox; 48 px tall (BKB: bigger logo) */
 .brand b, .foot-brand b { color: var(--orange); font-weight: 700; }
-.nav { order: 3; flex: 1 0 100%; display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 2px 28px;
+.nav { order: 3; flex: 1 0 100%; display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 2px 26px; font-size: 15px;   /* 2 px under the body text (BKB) */
        margin: 8px 0 0; padding: 4px 0 6px; border-top: 1px solid var(--petrol-line); }
 .nav a { white-space: nowrap; text-decoration: none; color: var(--ink); font-weight: 500; padding: 4px 0; border-bottom: 2px solid transparent; }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--petrol); border-bottom-color: var(--orange); }
