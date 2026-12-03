@@ -1,4 +1,4 @@
-<?php // ALTITUDE1000 — api/contact.php — v0.17.2
+<?php // ALTITUDE1000 — api/contact.php — v0.17.3
 // Contact form of the website, on the OVH web hosting (PHP 8.x).
 //
 //   POST ?a=send   a visitor sends a message (JSON) → kept in ../altitude1000-data/messages.json and e-mailed to
