@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo funciona ALTITUDE1000 — sensores, radio, alarmas y portal</title>
+<meta name="description" content="Del sensor al portal: mediciones, opciones de comunicación, alarmas, conservación de datos y seguridad.">
+<meta name="generator" content="altitude1000-site v0.18.0">
+<meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/es/como-funciona/">
+<link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/comment-ca-marche/">
+<link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/how-it-works/">
+<link rel="alternate" hreflang="ca" href="https://altitude1000.nl/ca/com-funciona/">
+<link rel="alternate" hreflang="es" href="https://altitude1000.nl/es/como-funciona/">
+<link rel="alternate" hreflang="x-default" href="https://altitude1000.nl/fr/comment-ca-marche/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="ALTITUDE1000">
+<meta property="og:title" content="Cómo funciona ALTITUDE1000 — sensores, radio, alarmas y portal">
+<meta property="og:description" content="Del sensor al portal: mediciones, opciones de comunicación, alarmas, conservación de datos y seguridad.">
+<meta property="og:url" content="https://altitude1000.nl/es/como-funciona/">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/site.css?v=0.18.0">
+</head>
+<body class="page-technology">
+<a class="skip" href="#content">Ir al contenido</a>
+<div class="draft" role="note">Borrador v0.18.0: aún no publicado. Los textos con fondo amarillo aún deben completarse.</div><header class="site-header">
+<div class="wrap">
+<a class="brand" href="/es/" aria-label="ALTITUDE1000 — Inicio">
+<svg class="mark" viewBox="2 3 116 93" aria-hidden="true"><ellipse cx="60" cy="74" rx="52" ry="17" fill="none" stroke="currentColor" stroke-width="5" opacity=".35"/><ellipse cx="60" cy="74" rx="34" ry="11" fill="none" stroke="currentColor" stroke-width="5.5" opacity=".65"/><ellipse cx="60" cy="74" rx="17" ry="5.5" fill="none" stroke="currentColor" stroke-width="6"/><path d="M60 6 C60 6 44 27 44 40 A16 16 0 0 0 76 40 C76 27 60 6 60 6 Z" style="fill: var(--orange)"/><path d="M53 33 Q50 38 51 45" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85"/></svg>
+<span>ALTITUDE<b>1000</b></span>
+</a>
+<nav class="nav" id="site-nav" aria-label="Menú principal">
+<a href="/es/">Inicio</a>
+<a href="/es/agua-potable/">Agua potable</a>
+<a href="/es/hidroelectricidad/">Hidroelectricidad</a>
+<a href="/es/como-funciona/" aria-current="page">Cómo funciona</a>
+<a href="/es/referencia/">Referencia</a>
+<a href="/es/descargas/">Descargas</a>
+<a href="/es/faq/">FAQ</a>
+<a href="/es/quienes-somos/">Quiénes somos</a>
+<a class="nav-contact" href="/es/contacto/">Contacto</a>
+</nav>
+<div class="header-tools">
+<div class="langs" role="group" aria-label="Idioma">
+<a href="/fr/comment-ca-marche/" lang="fr" hreflang="fr" title="Français">FR</a><a href="/en/how-it-works/" lang="en" hreflang="en" title="English">EN</a><a href="/ca/com-funciona/" lang="ca" hreflang="ca" title="Català">CA</a><a href="/es/como-funciona/" lang="es" hreflang="es" title="Español" aria-current="true">ES</a></div>
+<a class="btn btn-orange btn-sm" href="/es/contacto/">Contáctenos</a>
+</div>
+</div>
+</header>
+<main id="content">
+<section class="page-head">
+<div class="wrap">
+<h1>Cómo funciona</h1>
+<p class="lead">Una unidad de campo, un receptor y un portal seguro. Fácil de instalar, pensado para funcionar sin supervisión durante años.</p></div>
+</section>
+<figure class="photo-band"><img src="../../assets/img/photos/lake-frozen-platform-1600.jpg" srcset="../../assets/img/photos/lake-frozen-platform-800.jpg 800w, ../../assets/img/photos/lake-frozen-platform-1600.jpg 1600w" sizes="100vw" width="1600" height="667" alt="El lago helado en marzo, con la plataforma de medición en pie en medio del hielo."></figure><article class="wrap text-page">
+<section>
+<h2>En el terreno: la unidad de medición</h2>
+<p>En el depósito o en el lago, la unidad lee los sensores continuamente y transmite cada minuto. Admite sensores <span class="nw">4–20 mA</span> y RS485 Modbus — nivel, caudal, radar, presión — y funciona con corriente de red o con paneles solares y baterías, en una caja IP65/IP67.</p>
+</section>
+<section>
+<h2>Consumo muy bajo</h2>
+<p>Una unidad de campo completa — controlador, radio LoRa y sensores — consume unos 1,5 W, de modo que un pequeño panel solar y una batería bastan para los emplazamientos remotos. Medido en tres unidades el 29 de noviembre de 2026:</p>
+<div class="table-scroll"><table class="data">
+<thead><tr><th>Unidad</th><th>Tensión</th><th>Corriente</th><th>Potencia</th><th>Temperatura en la caja</th></tr></thead>
+<tbody><tr><th scope="row">Unidad de lago, emplazamiento de montaña</th><td>13,15 V</td><td>111 mA</td><td>1,46 W</td><td>14,9 °C</td></tr>
+<tr><th scope="row">Unidad de lago, banco de pruebas</th><td>12,03 V</td><td>125 mA</td><td>1,50 W</td><td>29,0 °C</td></tr>
+<tr><th scope="row">Unidad de depósito, banco de pruebas</th><td>19,63 V</td><td>75 mA</td><td>1,47 W</td><td>29,5 °C</td></tr>
+</tbody></table></div></section>
+<section>
+<h2>En la central o en el ayuntamiento: la unidad receptora</h2>
+<p>La unidad receptora muestra las mediciones en su pantalla y en un panel de control web bilingüe integrado, envía las alarmas, responde a las órdenes de Telegram y transmite los datos al portal. También puede gobernar salidas: RS485, una señal <span class="nw">4–20 mA</span> para una automatización existente, o una válvula.</p>
+<p>Los operadores trabajan en ambos sentidos: in situ por la red local, a distancia solo a través de una conexión VPN segura, y por Telegram — la propia unidad se conecta hacia Telegram, y las órdenes están limitadas a los usuarios registrados. La página pública opcional es de solo lectura: los datos se envían a ella, y nada vuelve al sistema.</p>
+</section>
+<section>
+<h2>Comunicación</h2>
+<p>Cuatro formas de conectarse, para que haya una solución para casi cualquier emplazamiento:</p>
+<ul class="ticks">
+<li>Radio LoRa — enlace privado, sin tarjeta SIM; comprobado sobre 4,5 km a 433 MHz, hasta 10 km según la frecuencia y el terreno</li>
+<li>Ethernet</li>
+<li>Wi-Fi</li>
+<li>Red móvil (GSM)</li>
+<li>Próximamente: LoRaWAN</li>
+</ul></section>
+<section>
+<h2>Fiable por diseño</h2>
+<ul class="ticks">
+<li>Almacenamiento y reenvío: si el enlace se cae, las lecturas se conservan in situ y se envían más tarde — sin huecos, sin datos inventados</li>
+<li>Una confirmación sobre cinco lecturas descarta el ruido antes de disparar una alarma</li>
+<li>Batería, corriente, potencia y temperatura de la caja supervisadas; incluso un fallo a distancia queda notificado</li>
+<li>La posición de la válvula solo se muestra una vez confirmada por la unidad de campo</li>
+</ul></section>
+<section>
+<h2>Datos y seguridad</h2>
+<p>Cada cliente tiene su propio acceso seguro, con los datos en directo y el historial. El portal es de solo lectura: la configuración solo puede cambiarse en las propias unidades (in situ, o a distancia a través de una conexión VPN segura) o mediante una cuenta de mensajería protegida. Las mediciones se conservan cinco años con todo detalle, o durante el periodo que solicite. Los datos se alojan en Francia.</p>
+</section>
+<section>
+<h2>Instalación y soporte</h2>
+<p>Puede instalar las unidades usted mismo, con nuestras instrucciones y nuestro soporte, o encargar la instalación a un colaborador formado. Tenemos sensores de repuesto en stock. Las unidades envían automáticamente sus copias de seguridad de configuración, de modo que una sustitución puede configurarse rápidamente.</p>
+</section>
+<section class="screens">
+<h2>Qué se ve en pantalla</h2>
+<p>Dos vistas de las mismas mediciones: el panel de control para las personas que gestionan la instalación, y la página pública opcional para los vecinos.</p>
+<div class="scr-grid">
+<figure class="scr" aria-label="Panel de control del operador">
+<div class="scr-op">
+<div class="scr-bar"><span class="scr-dot"></span>RX-Plant · panel de control<span class="scr-lan">red local</span></div>
+<div class="scr-tabs"><span class="on">Agua</span><span>Señal</span><span>Sistema</span><span>Red</span><span>Mensajes</span><span>Energía</span></div>
+<div class="scr-panel">
+<div class="scr-k">Nivel del lago — 21 días</div>
+<div class="scr-big">+1,4 <small>cm</small></div>
+<div class="scr-sub">vertido por encima del umbral</div>
+<div class="scr-meta">nivel 120,6 cm · umbral 119,2 cm · hace 2 min</div>
+<svg viewBox="0 0 400 150" class="scr-chart" role="img" aria-hidden="true">
+<g class="grid"><line x1="30" y1="20" x2="392" y2="20"/><line x1="30" y1="55" x2="392" y2="55"/><line x1="30" y1="90" x2="392" y2="90"/><line x1="30" y1="125" x2="392" y2="125"/></g>
+<path class="area" d="M30 104 L70 103 L90 101 L104 34 L118 62 L138 82 L152 70 L168 92 L190 112 L210 106 L232 76 L250 84 L270 88 L290 92 L302 30 L320 58 L346 80 L370 92 L392 96 L392 140 L30 140 Z"/>
+<path class="line" d="M30 104 L70 103 L90 101 L104 34 L118 62 L138 82 L152 70 L168 92 L190 112 L210 106 L232 76 L250 84 L270 88 L290 92 L302 30 L320 58 L346 80 L370 92 L392 96"/>
+<line class="sill" x1="30" y1="108" x2="392" y2="108"/>
+<text x="388" y="121" text-anchor="end" class="sill-t">umbral de hormigón 119,2 cm</text>
+<text x="2" y="24" class="ax">131</text><text x="2" y="59" class="ax">127</text><text x="2" y="94" class="ax">123</text><text x="2" y="129" class="ax">119</text>
+</svg>
+<div class="scr-chips"><span>Enlace LoRa OK</span><span>Batería 13,1 V</span><span>Válvula abierta · confirmada</span></div>
+</div>
+</div>
+<figcaption>El panel de control del operador: valor en directo, historial y estado del sistema. In situ por la red local, a distancia solo a través de una VPN segura.</figcaption>
+</figure>
+<figure class="scr" aria-label="Página pública">
+<div class="scr-pub">
+<div class="scr-pub-head"><strong>El agua de su pueblo</strong><span>Información en directo sobre nuestra agua potable · actualización automática</span></div>
+<div class="scr-pub-body">
+<div class="scr-ok"><span class="tick">✓</span><div><strong>Nuestra reserva de agua está bien</strong><span>El depósito se llena con normalidad. Gracias por seguir ahorrando agua.</span></div></div>
+<div class="scr-cols">
+<div class="scr-card"><div class="scr-k2">Nivel de nuestro depósito</div>
+<div class="scr-tank"><div class="tank"><div class="fill" style="height:64%"></div></div><div><div class="pct">64%</div><div class="scr-sub2">de capacidad</div><div class="scr-sub2">19 200 L / 30 000 L</div></div></div>
+<div class="scr-flows"><span>● Manantial <b>7,3 L/min</b></span><span>● Consumo <b>16,6 L/min</b></span></div>
+<div class="scr-norestr">Sin restricción</div></div>
+<div class="scr-card"><div class="scr-k2">Formas de ahorrar agua</div><ul><li>Tome duchas cortas en lugar de un baño (ahorra unos 100 L).</li><li>Repare cuanto antes un grifo que gotea (unos 100 L perdidos al día).</li><li>Riegue el jardín al anochecer para limitar la evaporación.</li></ul></div>
+</div>
+<div class="scr-card"><div class="scr-k2">Consumo del pueblo — últimos 7 días (litros)</div>
+<div class="scr-bars"><div><span style="height:100%" class="hi"></span><i>−6d</i></div><div><span style="height:90%" class="hi"></span><i>−5d</i></div><div><span style="height:75%" class="lo"></span><i>−4d</i></div><div><span style="height:71%" class="lo"></span><i>−3d</i></div><div><span style="height:93%" class="hi"></span><i>−2d</i></div><div><span style="height:67%" class="lo"></span><i>ayer</i></div><div><span style="height:65%" class="lo"></span><i>hoy</i></div></div>
+<div class="scr-avg">Consumo medio: 5686 L/día — ¡gracias a todos por su esfuerzo!</div></div>
+<div class="scr-foot">Solo datos del depósito · no se recoge ni se muestra ningún dato de los hogares · página de solo lectura</div>
+</div>
+</div>
+<figcaption>La página pública: el estado del recurso para los vecinos, con los colores del municipio. De solo lectura — los datos se envían a ella, nada vuelve.</figcaption>
+</figure>
+</div>
+<p class="scr-note">Los valores mostrados son ilustrativos. Las pantallas son una versión simplificada del panel de control y de la página pública reales.</p>
+</section><div class="photo-row">
+<figure><img src="../../assets/img/photos/yagi-antenna-1000.jpg" srcset="../../assets/img/photos/yagi-antenna-500.jpg 500w, ../../assets/img/photos/yagi-antenna-1000.jpg 1000w" sizes="(max-width: 700px) 100vw, 33vw" width="1000" height="750" alt="Antena LoRa direccional en su mástil sobre un cielo azul." loading="lazy"><figcaption>Antena direccional para el enlace LoRa de largo alcance.</figcaption></figure>
+</div><section class="compare">
+<h2>Comparativa</h2>
+<p>Una comparación orientativa por categoría de producto. Las funciones dependen de la configuración elegida.</p>
+<div class="table-scroll"><table>
+<thead><tr><th></th><th class="us">ALTITUDE1000</th><th>Equipo de telecontrol móvil clásico</th><th>Registrador de datos con suscripción</th></tr></thead>
+<tbody>
+<tr><th scope="row">Enlace de largo alcance sin cobertura móvil</th><td class="us">Sí</td><td>No</td><td>Parcial</td></tr>
+<tr><th scope="row">Control de válvulas / actuadores</th><td class="us">Sí</td><td>Sí</td><td>No</td></tr>
+<tr><th scope="row">Salida 4–20 mA hacia un autómata</th><td class="us">Sí</td><td>Sí</td><td>Parcial</td></tr>
+<tr><th scope="row">Panel de control web integrado</th><td class="us">Sí</td><td>De pago</td><td>De pago</td></tr>
+<tr><th scope="row">Alertas y órdenes por mensajería (Telegram)</th><td class="us">Sí</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">Detección de fugas por balance hídrico y caudal nocturno</th><td class="us">Sí</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">Historial plurianual del consumo y del manantial</th><td class="us">Sí</td><td>Parcial</td><td>Parcial</td></tr>
+<tr><th scope="row">Sin huecos cuando se cae el enlace (almacenamiento y reenvío)</th><td class="us">Sí</td><td>Parcial</td><td>No</td></tr>
+<tr><th scope="row">Interfaz bilingüe FR / EN</th><td class="us">Sí</td><td>Parcial</td><td>Parcial</td></tr>
+<tr><th scope="row">Más sensores en el bus existente</th><td class="us">Sí</td><td>Parcial</td><td>No</td></tr>
+</tbody>
+</table></div>
+</section>
+</article>
+<section class="cta-band">
+<div class="wrap"><h2>Cada emplazamiento es diferente</h2><p>Cuéntenos cómo es su depósito, depósito elevado o toma. Juntos estudiaremos el terreno, las opciones de conexión y lo que ALTITUDE1000 puede hacer por usted.</p><a class="btn btn-orange" href="/es/contacto/">Hablemos de su emplazamiento</a></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap cols">
+<div>
+<p class="foot-brand"><svg class="mark" viewBox="2 3 116 93" aria-hidden="true"><ellipse cx="60" cy="74" rx="52" ry="17" fill="none" stroke="currentColor" stroke-width="5" opacity=".35"/><ellipse cx="60" cy="74" rx="34" ry="11" fill="none" stroke="currentColor" stroke-width="5.5" opacity=".65"/><ellipse cx="60" cy="74" rx="17" ry="5.5" fill="none" stroke="currentColor" stroke-width="6"/><path d="M60 6 C60 6 44 27 44 40 A16 16 0 0 0 76 40 C76 27 60 6 60 6 Z" style="fill: var(--orange)"/><path d="M53 33 Q50 38 51 45" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85"/></svg><span>ALTITUDE<b>1000</b></span></p>
+<p>Web en francés, inglés, catalán y español; software en francés e inglés, más idiomas en desarrollo y bajo pedido.</p>
+<p class="badge-fr">Datos alojados en Francia</p>
+</div>
+<div>
+<h2>Contacto</h2>
+<ul>
+<li><a href="mailto:aqua@altitude1000.com">aqua@altitude1000.com</a></li>
+<li><a href="tel:+33766741474">+33 7 66 74 14 74</a></li><li>Altitude1000</li><li>3 Carrer Estret</li><li>66500 Nohèdes</li><li>France</li><li class="foot-vcard"><a href="../../assets/ALTITUDE1000.vcf" type="text/vcard">Añadir a contactos</a></li>
+</ul>
+</div>
+<div>
+<h2>Empresa</h2>
+<ul>
+<li>Altitude1000, Bin Kroon, entrepreneur individuel (EI)</li>
+<li>SIRET 910 387 166 00028</li>
+<li>BKB-Kroondomeinen BV · KvK 27267854</li>
+</ul>
+</div>
+<div>
+<h2>Información</h2>
+<ul>
+<li><a href="/es/descargas/">Descargas</a></li><li><a href="/es/aviso-legal/">Aviso legal</a></li><li><a href="/es/privacidad/">Privacidad</a></li><li><a href="/es/contacto/">Contacto</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.18.0</span></div>
+</footer>
+<script src="../../assets/js/site.js?v=0.18.0" defer></script>
+</body>
+</html>

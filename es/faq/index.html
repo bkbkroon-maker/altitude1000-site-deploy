@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preguntas frecuentes — ALTITUDE1000</title>
+<meta name="description" content="Respuestas sobre ALTITUDE1000: enlace de radio sin red móvil, sensores existentes, alimentación, instalación, alertas, seguridad, datos y coste.">
+<meta name="generator" content="altitude1000-site v0.18.0">
+<meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/es/faq/">
+<link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/faq/">
+<link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/faq/">
+<link rel="alternate" hreflang="ca" href="https://altitude1000.nl/ca/faq/">
+<link rel="alternate" hreflang="es" href="https://altitude1000.nl/es/faq/">
+<link rel="alternate" hreflang="x-default" href="https://altitude1000.nl/fr/faq/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="ALTITUDE1000">
+<meta property="og:title" content="Preguntas frecuentes — ALTITUDE1000">
+<meta property="og:description" content="Respuestas sobre ALTITUDE1000: enlace de radio sin red móvil, sensores existentes, alimentación, instalación, alertas, seguridad, datos y coste.">
+<meta property="og:url" content="https://altitude1000.nl/es/faq/">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/site.css?v=0.18.0">
+</head>
+<body class="page-faq">
+<a class="skip" href="#content">Ir al contenido</a>
+<div class="draft" role="note">Borrador v0.18.0: aún no publicado. Los textos con fondo amarillo aún deben completarse.</div><header class="site-header">
+<div class="wrap">
+<a class="brand" href="/es/" aria-label="ALTITUDE1000 — Inicio">
+<svg class="mark" viewBox="2 3 116 93" aria-hidden="true"><ellipse cx="60" cy="74" rx="52" ry="17" fill="none" stroke="currentColor" stroke-width="5" opacity=".35"/><ellipse cx="60" cy="74" rx="34" ry="11" fill="none" stroke="currentColor" stroke-width="5.5" opacity=".65"/><ellipse cx="60" cy="74" rx="17" ry="5.5" fill="none" stroke="currentColor" stroke-width="6"/><path d="M60 6 C60 6 44 27 44 40 A16 16 0 0 0 76 40 C76 27 60 6 60 6 Z" style="fill: var(--orange)"/><path d="M53 33 Q50 38 51 45" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85"/></svg>
+<span>ALTITUDE<b>1000</b></span>
+</a>
+<nav class="nav" id="site-nav" aria-label="Menú principal">
+<a href="/es/">Inicio</a>
+<a href="/es/agua-potable/">Agua potable</a>
+<a href="/es/hidroelectricidad/">Hidroelectricidad</a>
+<a href="/es/como-funciona/">Cómo funciona</a>
+<a href="/es/referencia/">Referencia</a>
+<a href="/es/descargas/">Descargas</a>
+<a href="/es/faq/" aria-current="page">FAQ</a>
+<a href="/es/quienes-somos/">Quiénes somos</a>
+<a class="nav-contact" href="/es/contacto/">Contacto</a>
+</nav>
+<div class="header-tools">
+<div class="langs" role="group" aria-label="Idioma">
+<a href="/fr/faq/" lang="fr" hreflang="fr" title="Français">FR</a><a href="/en/faq/" lang="en" hreflang="en" title="English">EN</a><a href="/ca/faq/" lang="ca" hreflang="ca" title="Català">CA</a><a href="/es/faq/" lang="es" hreflang="es" title="Español" aria-current="true">ES</a></div>
+<a class="btn btn-orange btn-sm" href="/es/contacto/">Contáctenos</a>
+</div>
+</div>
+</header>
+<main id="content">
+<section class="page-head">
+<div class="wrap">
+<h1>Preguntas frecuentes</h1>
+<p class="lead">Las preguntas que más nos hacen. ¿No encuentra la suya? Contáctenos.</p>
+</div>
+</section>
+<article class="wrap text-page faq">
+<section>
+<h2>El sistema</h2>
+<details>
+<summary>¿Qué hace ALTITUDE1000?</summary>
+<p>Mide el agua — el nivel de un lago o de un depósito y, para el agua potable, la entrada y la salida — cada minuto, envía las lecturas por un enlace de radio privado a una unidad receptora y las hace llegar a los responsables: un panel de control, alertas por Telegram y, si lo desea, una página pública para los vecinos.</p>
+</details>
+<details>
+<summary>¿Para quién es?</summary>
+<p>Municipios, mancomunidades y consorcios de agua responsables del depósito de un pueblo, pequeñas centrales hidroeléctricas con el lago o la toma lejos de la central, y entidades supramunicipales y provinciales que quieren una visión de varios emplazamientos.</p>
+</details>
+<details>
+<summary>¿Hace falta red móvil o conexión a internet en el emplazamiento?</summary>
+<p>No. La unidad de campo se comunica con la unidad receptora por un enlace de radio LoRa privado, sin tarjeta SIM. Está comprobado sobre 4,5 km de terreno de montaña a 433 MHz y funciona hasta 10 km según la frecuencia y el terreno. Si conviene más al emplazamiento, se puede usar Ethernet, Wi-Fi o la red móvil (GSM).</p>
+</details>
+<details>
+<summary>¿Qué ocurre si se cae el enlace de radio?</summary>
+<p>La unidad de campo conserva las lecturas y las envía cuando el enlace se restablece: sin huecos ni datos inventados en el historial. El sistema también avisa de su propio silencio, de modo que la pérdida de enlace dispara una alerta.</p>
+</details>
+<details>
+<summary>¿Puedo conservar mis sensores y mi automatización?</summary>
+<p>Por lo general, sí. Las unidades admiten sensores <span class="nw">4–20 mA</span> y RS485 Modbus (nivel, caudal, radar, presión). En una central hidroeléctrica, la unidad receptora puede alimentar su autómata existente con una doble salida <span class="nw">4–20 mA</span> o un enlace RS485 Modbus — cableado in situ, de modo que funciona sin internet.</p>
+</details>
+</section>
+<section>
+<h2>Alimentación e instalación</h2>
+<details>
+<summary>¿Cuánta energía consume?</summary>
+<p>Unos 1,5 W para una unidad de campo completa (controlador, radio LoRa y sensores), medidos en tres unidades en noviembre de 2026. Un pequeño panel solar y una batería bastan para un emplazamiento remoto; también funciona con corriente de red (24 V o 230 V).</p>
+</details>
+<details>
+<summary>¿Qué implica la instalación?</summary>
+<p>Para el agua potable: la unidad de control en el depósito en una caja IP65/IP67, y caudalímetros de ultrasonidos de abrazadera sobre las tuberías existentes — sin cortar tuberías, sin obra civil, sin contacto con el agua. En el ayuntamiento no hay que instalar ningún servidor ni software: basta con un navegador y un teléfono.</p>
+<p>Puede instalar las unidades usted mismo con nuestras instrucciones y nuestro soporte, o encargar la instalación a un colaborador formado.</p>
+</details>
+<details>
+<summary>¿Funciona durante el invierno en la montaña?</summary>
+<p>El sistema de referencia funciona a unos 1700 m de altitud, con paneles solares y baterías, durante el invierno de montaña, y está en servicio desde abril de 2026. Las cajas son IP65/IP67.</p>
+</details>
+</section>
+<section>
+<h2>Alertas y acceso</h2>
+<details>
+<summary>¿Cómo se nos avisa?</summary>
+<p>Por Telegram, a las personas que elija — personal técnico, el concejal de guardia, una empresa externa — cuando se supera un umbral de nivel, la entrada baja, el consumo es anómalo, un sensor falla o se pierde el enlace. Las alertas por SMS y correo electrónico están en desarrollo. Un informe diario indica los volúmenes del día anterior, el nivel y la autonomía estimada.</p>
+</details>
+<details>
+<summary>¿Quién puede cambiar la configuración o enviar órdenes?</summary>
+<p>Solo las personas autorizadas: in situ por la red local, a distancia solo a través de una conexión VPN segura, y por Telegram, donde las órdenes están limitadas a los usuarios registrados con un rol — por ejemplo, solo los usuarios con acceso completo pueden accionar una válvula. La propia unidad se conecta hacia Telegram: no entra ninguna conexión desde internet.</p>
+</details>
+<details>
+<summary>¿Es segura la página pública?</summary>
+<p>La página pública es de solo lectura: los datos se envían a ella, y nada vuelve al sistema. Solo muestra datos del depósito — no se recoge ni se muestra ningún dato de los hogares.</p>
+</details>
+</section>
+<section>
+<h2>Datos y coste</h2>
+<details>
+<summary>¿De quién son los datos y dónde se guardan?</summary>
+<p>Los datos son suyos, del cliente. Las mediciones se conservan cinco años con todo detalle, o tanto tiempo como desee, y pueden exportarse en cualquier momento. Los datos se alojan en Francia.</p>
+</details>
+<details>
+<summary>¿Cuánto cuesta?</summary>
+<p>Cada sistema se adapta al emplazamiento. Paga una sola vez el equipo y su puesta en marcha, más una suscripción anual para el soporte, las actualizaciones de funciones y el portal web. Contáctenos y le haremos una propuesta para su emplazamiento.</p>
+</details>
+<details>
+<summary>¿Y si una unidad se avería?</summary>
+<p>Tenemos sensores de repuesto en stock, y las unidades envían automáticamente sus copias de seguridad de configuración, de modo que una sustitución puede configurarse rápidamente.</p>
+</details>
+</section>
+<p class="faq-more">¿Otra pregunta? <a class="btn btn-orange" href="/es/contacto/">Contáctenos</a></p>
+</article><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "Mide el agua \u2014 el nivel de un lago o de un dep\u00f3sito y, para el agua potable, la entrada y la salida \u2014 cada minuto, env\u00eda las lecturas por un enlace de radio privado a una unidad receptora y las hace llegar a los responsables: un panel de control, alertas por Telegram y, si lo desea, una p\u00e1gina p\u00fablica para los vecinos."}, "name": "\u00bfQu\u00e9 hace ALTITUDE1000?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "Municipios, mancomunidades y consorcios de agua responsables del dep\u00f3sito de un pueblo, peque\u00f1as centrales hidroel\u00e9ctricas con el lago o la toma lejos de la central, y entidades supramunicipales y provinciales que quieren una visi\u00f3n de varios emplazamientos."}, "name": "\u00bfPara qui\u00e9n es?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "No. La unidad de campo se comunica con la unidad receptora por un enlace de radio LoRa privado, sin tarjeta SIM. Est\u00e1 comprobado sobre 4,5 km de terreno de monta\u00f1a a 433 MHz y funciona hasta 10 km seg\u00fan la frecuencia y el terreno. Si conviene m\u00e1s al emplazamiento, se puede usar Ethernet, Wi-Fi o la red m\u00f3vil (GSM)."}, "name": "\u00bfHace falta red m\u00f3vil o conexi\u00f3n a internet en el emplazamiento?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "La unidad de campo conserva las lecturas y las env\u00eda cuando el enlace se restablece: sin huecos ni datos inventados en el historial. El sistema tambi\u00e9n avisa de su propio silencio, de modo que la p\u00e9rdida de enlace dispara una alerta."}, "name": "\u00bfQu\u00e9 ocurre si se cae el enlace de radio?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "Por lo general, s\u00ed. Las unidades admiten sensores 4\u201320 mA y RS485 Modbus (nivel, caudal, radar, presi\u00f3n). En una central hidroel\u00e9ctrica, la unidad receptora puede alimentar su aut\u00f3mata existente con una doble salida 4\u201320 mA o un enlace RS485 Modbus \u2014 cableado in situ, de modo que funciona sin internet."}, "name": "\u00bfPuedo conservar mis sensores y mi automatizaci\u00f3n?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "Unos 1,5 W para una unidad de campo completa (controlador, radio LoRa y sensores), medidos en tres unidades en noviembre de 2026. Un peque\u00f1o panel solar y una bater\u00eda bastan para un emplazamiento remoto; tambi\u00e9n funciona con corriente de red (24 V o 230 V)."}, "name": "\u00bfCu\u00e1nta energ\u00eda consume?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "Para el agua potable: la unidad de control en el dep\u00f3sito en una caja IP65/IP67, y caudal\u00edmetros de ultrasonidos de abrazadera sobre las tuber\u00edas existentes \u2014 sin cortar tuber\u00edas, sin obra civil, sin contacto con el agua. En el ayuntamiento no hay que instalar ning\u00fan servidor ni software: basta con un navegador y un tel\u00e9fono. Puede instalar las unidades usted mismo con nuestras instrucciones y nuestro soporte, o encargar la instalaci\u00f3n a un colaborador formado."}, "name": "\u00bfQu\u00e9 implica la instalaci\u00f3n?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "El sistema de referencia funciona a unos 1700 m de altitud, con paneles solares y bater\u00edas, durante el invierno de monta\u00f1a, y est\u00e1 en servicio desde abril de 2026. Las cajas son IP65/IP67."}, "name": "\u00bfFunciona durante el invierno en la monta\u00f1a?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "Por Telegram, a las personas que elija \u2014 personal t\u00e9cnico, el concejal de guardia, una empresa externa \u2014 cuando se supera un umbral de nivel, la entrada baja, el consumo es an\u00f3malo, un sensor falla o se pierde el enlace. Las alertas por SMS y correo electr\u00f3nico est\u00e1n en desarrollo. Un informe diario indica los vol\u00famenes del d\u00eda anterior, el nivel y la autonom\u00eda estimada."}, "name": "\u00bfC\u00f3mo se nos avisa?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "Solo las personas autorizadas: in situ por la red local, a distancia solo a trav\u00e9s de una conexi\u00f3n VPN segura, y por Telegram, donde las \u00f3rdenes est\u00e1n limitadas a los usuarios registrados con un rol \u2014 por ejemplo, solo los usuarios con acceso completo pueden accionar una v\u00e1lvula. La propia unidad se conecta hacia Telegram: no entra ninguna conexi\u00f3n desde internet."}, "name": "\u00bfQui\u00e9n puede cambiar la configuraci\u00f3n o enviar \u00f3rdenes?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "La p\u00e1gina p\u00fablica es de solo lectura: los datos se env\u00edan a ella, y nada vuelve al sistema. Solo muestra datos del dep\u00f3sito \u2014 no se recoge ni se muestra ning\u00fan dato de los hogares."}, "name": "\u00bfEs segura la p\u00e1gina p\u00fablica?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "Los datos son suyos, del cliente. Las mediciones se conservan cinco a\u00f1os con todo detalle, o tanto tiempo como desee, y pueden exportarse en cualquier momento. Los datos se alojan en Francia."}, "name": "\u00bfDe qui\u00e9n son los datos y d\u00f3nde se guardan?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "Cada sistema se adapta al emplazamiento. Paga una sola vez el equipo y su puesta en marcha, m\u00e1s una suscripci\u00f3n anual para el soporte, las actualizaciones de funciones y el portal web. Cont\u00e1ctenos y le haremos una propuesta para su emplazamiento."}, "name": "\u00bfCu\u00e1nto cuesta?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "Tenemos sensores de repuesto en stock, y las unidades env\u00edan autom\u00e1ticamente sus copias de seguridad de configuraci\u00f3n, de modo que una sustituci\u00f3n puede configurarse r\u00e1pidamente."}, "name": "\u00bfY si una unidad se aver\u00eda?"}]}</script>
+</main>
+<footer class="site-footer">
+<div class="wrap cols">
+<div>
+<p class="foot-brand"><svg class="mark" viewBox="2 3 116 93" aria-hidden="true"><ellipse cx="60" cy="74" rx="52" ry="17" fill="none" stroke="currentColor" stroke-width="5" opacity=".35"/><ellipse cx="60" cy="74" rx="34" ry="11" fill="none" stroke="currentColor" stroke-width="5.5" opacity=".65"/><ellipse cx="60" cy="74" rx="17" ry="5.5" fill="none" stroke="currentColor" stroke-width="6"/><path d="M60 6 C60 6 44 27 44 40 A16 16 0 0 0 76 40 C76 27 60 6 60 6 Z" style="fill: var(--orange)"/><path d="M53 33 Q50 38 51 45" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85"/></svg><span>ALTITUDE<b>1000</b></span></p>
+<p>Web en francés, inglés, catalán y español; software en francés e inglés, más idiomas en desarrollo y bajo pedido.</p>
+<p class="badge-fr">Datos alojados en Francia</p>
+</div>
+<div>
+<h2>Contacto</h2>
+<ul>
+<li><a href="mailto:aqua@altitude1000.com">aqua@altitude1000.com</a></li>
+<li><a href="tel:+33766741474">+33 7 66 74 14 74</a></li><li>Altitude1000</li><li>3 Carrer Estret</li><li>66500 Nohèdes</li><li>France</li><li class="foot-vcard"><a href="../../assets/ALTITUDE1000.vcf" type="text/vcard">Añadir a contactos</a></li>
+</ul>
+</div>
+<div>
+<h2>Empresa</h2>
+<ul>
+<li>Altitude1000, Bin Kroon, entrepreneur individuel (EI)</li>
+<li>SIRET 910 387 166 00028</li>
+<li>BKB-Kroondomeinen BV · KvK 27267854</li>
+</ul>
+</div>
+<div>
+<h2>Información</h2>
+<ul>
+<li><a href="/es/descargas/">Descargas</a></li><li><a href="/es/aviso-legal/">Aviso legal</a></li><li><a href="/es/privacidad/">Privacidad</a></li><li><a href="/es/contacto/">Contacto</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.18.0</span></div>
+</footer>
+<script src="../../assets/js/site.js?v=0.18.0" defer></script>
+</body>
+</html>

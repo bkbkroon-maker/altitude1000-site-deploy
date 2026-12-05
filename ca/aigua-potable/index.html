@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supervisió de torres d&#39;aigua i dipòsits per a municipis — ALTITUDE1000</title>
+<meta name="description" content="Torres d&#39;aigua i dipòsits mesurats cada minut: entrada, sortida, nivell i temperatura, detecció de fuites, alarmes, historial per a l&#39;autoritat sanitària i una pàgina pública per als veïns.">
+<meta name="generator" content="altitude1000-site v0.18.0">
+<meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/ca/aigua-potable/">
+<link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/eau-potable/">
+<link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/drinking-water/">
+<link rel="alternate" hreflang="ca" href="https://altitude1000.nl/ca/aigua-potable/">
+<link rel="alternate" hreflang="es" href="https://altitude1000.nl/es/agua-potable/">
+<link rel="alternate" hreflang="x-default" href="https://altitude1000.nl/fr/eau-potable/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ca_ES">
+<meta property="og:site_name" content="ALTITUDE1000">
+<meta property="og:title" content="Supervisió de torres d&#39;aigua i dipòsits per a municipis — ALTITUDE1000">
+<meta property="og:description" content="Torres d&#39;aigua i dipòsits mesurats cada minut: entrada, sortida, nivell i temperatura, detecció de fuites, alarmes, historial per a l&#39;autoritat sanitària i una pàgina pública per als veïns.">
+<meta property="og:url" content="https://altitude1000.nl/ca/aigua-potable/">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/site.css?v=0.18.0">
+</head>
+<body class="page-water">
+<a class="skip" href="#content">Anar al contingut</a>
+<div class="draft" role="note">Esborrany v0.18.0: encara no publicat. Els textos amb fons groc encara s&#39;han de completar.</div><header class="site-header">
+<div class="wrap">
+<a class="brand" href="/ca/" aria-label="ALTITUDE1000 — Inici">
+<svg class="mark" viewBox="2 3 116 93" aria-hidden="true"><ellipse cx="60" cy="74" rx="52" ry="17" fill="none" stroke="currentColor" stroke-width="5" opacity=".35"/><ellipse cx="60" cy="74" rx="34" ry="11" fill="none" stroke="currentColor" stroke-width="5.5" opacity=".65"/><ellipse cx="60" cy="74" rx="17" ry="5.5" fill="none" stroke="currentColor" stroke-width="6"/><path d="M60 6 C60 6 44 27 44 40 A16 16 0 0 0 76 40 C76 27 60 6 60 6 Z" style="fill: var(--orange)"/><path d="M53 33 Q50 38 51 45" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85"/></svg>
+<span>ALTITUDE<b>1000</b></span>
+</a>
+<nav class="nav" id="site-nav" aria-label="Menú principal">
+<a href="/ca/">Inici</a>
+<a href="/ca/aigua-potable/" aria-current="page">Aigua potable</a>
+<a href="/ca/hidroelectricitat/">Hidroelectricitat</a>
+<a href="/ca/com-funciona/">Com funciona</a>
+<a href="/ca/referencia/">Referència</a>
+<a href="/ca/descarregues/">Descàrregues</a>
+<a href="/ca/faq/">FAQ</a>
+<a href="/ca/qui-som/">Qui som</a>
+<a class="nav-contact" href="/ca/contacte/">Contacte</a>
+</nav>
+<div class="header-tools">
+<div class="langs" role="group" aria-label="Idioma">
+<a href="/fr/eau-potable/" lang="fr" hreflang="fr" title="Français">FR</a><a href="/en/drinking-water/" lang="en" hreflang="en" title="English">EN</a><a href="/ca/aigua-potable/" lang="ca" hreflang="ca" title="Català" aria-current="true">CA</a><a href="/es/agua-potable/" lang="es" hreflang="es" title="Español">ES</a></div>
+<a class="btn btn-orange btn-sm" href="/ca/contacte/">Contacteu-nos</a>
+</div>
+</div>
+</header>
+<main id="content">
+<section class="page-head">
+<div class="wrap">
+<h1>Torres d&#39;aigua i dipòsits</h1>
+<p class="lead">Per a municipis, sindicats i consorcis d&#39;aigua potable i ens supramunicipals que gestionen el seu propi subministrament — sovint sense un servei tècnic dedicat.</p></div>
+</section>
+<figure class="photo-band"><img src="../../assets/img/photos/stream-cascade-1600.jpg" srcset="../../assets/img/photos/stream-cascade-800.jpg 800w, ../../assets/img/photos/stream-cascade-1600.jpg 1600w" sizes="100vw" width="1600" height="667" alt="Un torrent de muntanya que salta entre les roques sota una petita resclosa."></figure><article class="wrap text-page">
+<section>
+<h2>El que avui falta és una mesura contínua</h2>
+<p>Molts municipis encara decideixen a partir d&#39;una lectura presa una o dues vegades per setmana durant una ronda manual. Entremig, ningú no sap si el dipòsit s&#39;està buidant a poc a poc, si la font s&#39;està assecant, si una fuita buida la reserva nit rere nit, o quantes hores d&#39;aigua queden realment.</p>
+</section>
+<figure class="schema"><a class="zoom" href="../../assets/img/schema-reservoir-ca-1700.png" data-close="Tancar"><img src="../../assets/img/schema-reservoir-ca-1000.png" srcset="../../assets/img/schema-reservoir-ca-1000.png 1000w, ../../assets/img/schema-reservoir-ca-1700.png 1700w" sizes="(max-width: 900px) 100vw, 900px" width="1000" height="576" alt="Esquema: en un dipòsit semienterrat, la unitat de control mesura el nivell, l&#39;entrada, la sortida i la temperatura de l&#39;aigua i envia les dades per ràdio LoRa cada minut a una unitat remota. In situ, el tauler de control funciona per Ethernet o Wi-Fi sense internet. A distància, només s&#39;hi accedeix a través d&#39;una connexió VPN segura; les alertes i ordres de Telegram passen per una connexió sortint; la pàgina pública opcional rep les dades en un sol sentit." loading="lazy"></a>
+<figcaption>Del dipòsit al telèfon del responsable. Els valors de l&#39;esquema són il·lustratius.</figcaption>
+</figure>
+<section>
+<h2>Producció, emmagatzematge, consum — mesurats cada minut</h2>
+<p>Uns cabalímetres d&#39;ultrasons de pinça mesuren l&#39;entrada des de la captació i la sortida cap al poble; un sensor de nivell mesura el nivell actual de l&#39;aigua del dipòsit. Comparar-ne els tres revela una fuita: una diferència persistent entre el que entra, el que surt i la variació del nivell, o un cabal constant a la nit mentre el poble dorm. Opcionalment també es mesura la temperatura de l&#39;aigua — útil els estius calorosos.</p>
+</section>
+<section>
+<h2>El sistema us avisa</h2>
+<p>Les alertes per Telegram — i per SMS o correu electrònic, en desenvolupament — arriben alhora a les persones que trieu (personal tècnic, l&#39;electe de guàrdia, una empresa externa) quan:</p>
+<ul class="ticks">
+<li>se supera un llindar de nivell alt o baix</li>
+<li>l&#39;entrada baixa de cop: la font s&#39;està assecant</li>
+<li>el consum és anormal: una fuita, una canonada trencada, un buidatge no comunicat</li>
+<li>un sensor falla o es perd l&#39;enllaç — el sistema també avisa del seu propi silenci</li>
+<li>i cada matí: els volums d&#39;entrada i sortida del dia anterior, el nivell i l&#39;autonomia estimada</li>
+</ul></section>
+<section>
+<h2>Historial, estacions i proves</h2>
+<p>Fins a cinc anys d&#39;historial datat, consultable i exportable en qualsevol moment. La temporada alta es compara amb la mateixa temporada dels anys anteriors, de manera que l&#39;agost d&#39;un poble turístic continua sent llegible i les anomalies reals destaquen igualment.</p>
+<ul class="ticks">
+<li>Projectar l&#39;autonomia restant a partir de la producció i el consum reals</li>
+<li>Justificar una ordre de restricció — o la seva retirada — amb una corba</li>
+<li>Documentar el servei per a l&#39;autoritat sanitària (l&#39;ARS a França) i per a l&#39;informe anual del servei sense haver de refer res a mà</li>
+</ul></section>
+<section>
+<h2>Implicar els veïns</h2>
+<p>Una pàgina web pública opcional, amb la identitat del municipi, mostra l&#39;estat del recurs en temps real: nivell de la reserva, consum del dia anterior, nivell de restricció vigent i consells pràctics — com quan posar la rentadora, regar el jardí o rentar el cotxe — per alleujar la punta del vespre. Tothom veu la mateixa informació que l&#39;alcalde. Cada municipi decideix què es mostra al públic.</p>
+</section>
+<section>
+<h2>Què cal per a la instal·lació</h2>
+<ul class="ticks">
+<li>Al dipòsit: la unitat de control a 24 V o 230 V, en una caixa IP65/IP67</li>
+<li>Cabalímetres d&#39;ultrasons de pinça sobre les canonades existents — sense tallar canonades, sense obra civil, sense contacte amb l&#39;aigua</li>
+<li>Enllaç: ràdio LoRa (sense targeta SIM), Ethernet, Wi-Fi o xarxa mòbil, segons l&#39;emplaçament</li>
+<li>A l&#39;ajuntament: cap servidor ni cap programari per instal·lar — n&#39;hi ha prou amb un navegador i un telèfon</li>
+<li>Més endavant: pressió, nivell per radar o un segon dipòsit en el mateix bus RS485, sense canviar de plataforma</li>
+</ul></section>
+<section>
+<h2>Per als ens supramunicipals i departamentals</h2>
+<p>Els consells comarcals, les communautés de communes i els departaments poden disposar d&#39;una visió del territori: els emplaçaments que gestionen, més els que els municipis decideixen compartir. Cada municipi conserva el seu propi espai.</p>
+</section>
+<div class="photo-row">
+<figure><img src="../../assets/img/photos/stream-cascade-gorse-1000.jpg" srcset="../../assets/img/photos/stream-cascade-gorse-500.jpg 500w, ../../assets/img/photos/stream-cascade-gorse-1000.jpg 1000w" sizes="(max-width: 700px) 100vw, 33vw" width="1000" height="750" alt="Aigua que flueix sobre una resclosa entre roques i gatoses florides." loading="lazy"><figcaption>Cada gota compta: l&#39;entrada i la sortida es mesuren contínuament.</figcaption></figure>
+</div></article>
+<section class="cta-band">
+<div class="wrap"><h2>Cada emplaçament és diferent</h2><p>Expliqueu-nos com és el vostre dipòsit, torre d&#39;aigua o presa. Junts estudiarem el terreny, les opcions de connexió i el que ALTITUDE1000 pot fer per vosaltres.</p><a class="btn btn-orange" href="/ca/contacte/">Parlem del vostre emplaçament</a></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap cols">
+<div>
+<p class="foot-brand"><svg class="mark" viewBox="2 3 116 93" aria-hidden="true"><ellipse cx="60" cy="74" rx="52" ry="17" fill="none" stroke="currentColor" stroke-width="5" opacity=".35"/><ellipse cx="60" cy="74" rx="34" ry="11" fill="none" stroke="currentColor" stroke-width="5.5" opacity=".65"/><ellipse cx="60" cy="74" rx="17" ry="5.5" fill="none" stroke="currentColor" stroke-width="6"/><path d="M60 6 C60 6 44 27 44 40 A16 16 0 0 0 76 40 C76 27 60 6 60 6 Z" style="fill: var(--orange)"/><path d="M53 33 Q50 38 51 45" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85"/></svg><span>ALTITUDE<b>1000</b></span></p>
+<p>Web en francès, anglès, català i castellà; programari en francès i anglès, més idiomes en desenvolupament i a petició.</p>
+<p class="badge-fr">Dades allotjades a França</p>
+</div>
+<div>
+<h2>Contacte</h2>
+<ul>
+<li><a href="mailto:aqua@altitude1000.com">aqua@altitude1000.com</a></li>
+<li><a href="tel:+33766741474">+33 7 66 74 14 74</a></li><li>Altitude1000</li><li>3 Carrer Estret</li><li>66500 Nohèdes</li><li>France</li><li class="foot-vcard"><a href="../../assets/ALTITUDE1000.vcf" type="text/vcard">Afegir als contactes</a></li>
+</ul>
+</div>
+<div>
+<h2>Empresa</h2>
+<ul>
+<li>Altitude1000, Bin Kroon, entrepreneur individuel (EI)</li>
+<li>SIRET 910 387 166 00028</li>
+<li>BKB-Kroondomeinen BV · KvK 27267854</li>
+</ul>
+</div>
+<div>
+<h2>Informació</h2>
+<ul>
+<li><a href="/ca/descarregues/">Descàrregues</a></li><li><a href="/ca/avis-legal/">Avís legal</a></li><li><a href="/ca/privadesa/">Privadesa</a></li><li><a href="/ca/contacte/">Contacte</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.18.0</span></div>
+</footer>
+<script src="../../assets/js/site.js?v=0.18.0" defer></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supervisión de lagos y tomas para centrales hidroeléctricas — ALTITUDE1000</title>
+<meta name="description" content="Nivel del lago en directo en la central, alarmas y control de válvulas a distancia para pequeñas instalaciones hidroeléctricas, con un enlace de radio de largo alcance.">
+<meta name="generator" content="altitude1000-site v0.18.0">
+<meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/es/hidroelectricidad/">
+<link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/hydroelectricite/">
+<link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/hydroelectricity/">
+<link rel="alternate" hreflang="ca" href="https://altitude1000.nl/ca/hidroelectricitat/">
+<link rel="alternate" hreflang="es" href="https://altitude1000.nl/es/hidroelectricidad/">
+<link rel="alternate" hreflang="x-default" href="https://altitude1000.nl/fr/hydroelectricite/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="ALTITUDE1000">
+<meta property="og:title" content="Supervisión de lagos y tomas para centrales hidroeléctricas — ALTITUDE1000">
+<meta property="og:description" content="Nivel del lago en directo en la central, alarmas y control de válvulas a distancia para pequeñas instalaciones hidroeléctricas, con un enlace de radio de largo alcance.">
+<meta property="og:url" content="https://altitude1000.nl/es/hidroelectricidad/">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/site.css?v=0.18.0">
+</head>
+<body class="page-hydro">
+<a class="skip" href="#content">Ir al contenido</a>
+<div class="draft" role="note">Borrador v0.18.0: aún no publicado. Los textos con fondo amarillo aún deben completarse.</div><header class="site-header">
+<div class="wrap">
+<a class="brand" href="/es/" aria-label="ALTITUDE1000 — Inicio">
+<svg class="mark" viewBox="2 3 116 93" aria-hidden="true"><ellipse cx="60" cy="74" rx="52" ry="17" fill="none" stroke="currentColor" stroke-width="5" opacity=".35"/><ellipse cx="60" cy="74" rx="34" ry="11" fill="none" stroke="currentColor" stroke-width="5.5" opacity=".65"/><ellipse cx="60" cy="74" rx="17" ry="5.5" fill="none" stroke="currentColor" stroke-width="6"/><path d="M60 6 C60 6 44 27 44 40 A16 16 0 0 0 76 40 C76 27 60 6 60 6 Z" style="fill: var(--orange)"/><path d="M53 33 Q50 38 51 45" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85"/></svg>
+<span>ALTITUDE<b>1000</b></span>
+</a>
+<nav class="nav" id="site-nav" aria-label="Menú principal">
+<a href="/es/">Inicio</a>
+<a href="/es/agua-potable/">Agua potable</a>
+<a href="/es/hidroelectricidad/" aria-current="page">Hidroelectricidad</a>
+<a href="/es/como-funciona/">Cómo funciona</a>
+<a href="/es/referencia/">Referencia</a>
+<a href="/es/descargas/">Descargas</a>
+<a href="/es/faq/">FAQ</a>
+<a href="/es/quienes-somos/">Quiénes somos</a>
+<a class="nav-contact" href="/es/contacto/">Contacto</a>
+</nav>
+<div class="header-tools">
+<div class="langs" role="group" aria-label="Idioma">
+<a href="/fr/hydroelectricite/" lang="fr" hreflang="fr" title="Français">FR</a><a href="/en/hydroelectricity/" lang="en" hreflang="en" title="English">EN</a><a href="/ca/hidroelectricitat/" lang="ca" hreflang="ca" title="Català">CA</a><a href="/es/hidroelectricidad/" lang="es" hreflang="es" title="Español" aria-current="true">ES</a></div>
+<a class="btn btn-orange btn-sm" href="/es/contacto/">Contáctenos</a>
+</div>
+</div>
+</header>
+<main id="content">
+<section class="page-head">
+<div class="wrap">
+<h1>Centrales hidroeléctricas</h1>
+<p class="lead">Para pequeñas instalaciones hidroeléctricas en las que el lago o la toma está lejos de la central, a menudo sin cobertura de red.</p></div>
+</section>
+<figure class="photo-band"><img src="../../assets/img/photos/lake-platform-summer-1600.jpg" srcset="../../assets/img/photos/lake-platform-summer-800.jpg 800w, ../../assets/img/photos/lake-platform-summer-1600.jpg 1600w" sizes="100vw" width="1600" height="667" alt="El lago de referencia en verano, con la plataforma de medición al final de la pasarela."></figure><article class="wrap text-page">
+<section>
+<h2>El nivel del lago, en la central</h2>
+<p>Un sensor en el lago mide continuamente el nivel del agua. La unidad de campo lo envía por radio LoRa privada a la unidad de la central, cada minuto — actualmente comprobado sobre 4,5 km de terreno de montaña a 433 MHz, y hasta 10 km según la frecuencia y el terreno. No se necesita tarjeta SIM ni cobertura móvil.</p>
+</section>
+<figure class="schema"><a class="zoom" href="../../assets/img/schema-hydro-es-1700.png" data-close="Cerrar"><img src="../../assets/img/schema-hydro-es-1000.png" srcset="../../assets/img/schema-hydro-es-1000.png 1000w, ../../assets/img/schema-hydro-es-1700.png 1700w" sizes="(max-width: 900px) 100vw, 900px" width="1000" height="576" alt="Esquema: en el lago, un sensor de nivel en una pasarela y una válvula de toma controlada a distancia están conectados a la unidad del lago, alimentada por energía solar, que envía los datos por radio LoRa cada minuto a la unidad de la central. La unidad de la central alimenta la automatización de la central por RS485 Modbus o doble 4–20 mA, ofrece el panel de control in situ sin internet y a distancia solo a través de una conexión VPN segura, y envía alertas por Telegram mediante una conexión saliente." loading="lazy"></a>
+<figcaption>Del lago a la sala de control de la central. Los valores del esquema son ilustrativos.</figcaption>
+</figure>
+<section>
+<h2>Qué obtiene</h2>
+<ul class="ticks">
+<li>Nivel del lago en directo, tendencia y referencia de vertido en un panel de control en la central, por Ethernet o Wi-Fi</li>
+<li>Doble salida <span class="nw">4–20 mA</span> (nivel y un segundo valor) hacia su autómata existente, o una conexión RS485 Modbus</li>
+<li>Control de la válvula de toma desde la central, por el enlace de radio o un interruptor cableado, confirmado de extremo a extremo — incluso sin internet</li>
+<li>Alarmas y órdenes por Telegram, con acceso según el rol</li>
+<li>Supervisión de la presión de la tubería hasta 100 bar para proteger una tubería forzada (sensor opcional)</li>
+<li>Cinco años de historial con todo detalle</li>
+</ul></section>
+<section>
+<h2>Pensado para emplazamientos remotos</h2>
+<p>La unidad de campo funciona con paneles solares y baterías, en una caja IP65/IP67. Informa de su propio estado — batería, corriente, temperatura de la caja, señal, incluso un fallo a distancia — para que los problemas se vean antes de convertirse en averías. Si el enlace de radio se cae, las lecturas se guardan in situ y se envían cuando se restablece: sin huecos ni datos inventados en el historial.</p>
+<p>ALTITUDE1000 puede sustituir una telemetría envejecida o funcionar junto a ella: alimenta el mismo autómata y cubre los emplazamientos remotos a los que no llegan los equipos móviles.</p>
+</section>
+</article>
+<section class="cta-band">
+<div class="wrap"><h2>Cada emplazamiento es diferente</h2><p>Cuéntenos cómo es su depósito, depósito elevado o toma. Juntos estudiaremos el terreno, las opciones de conexión y lo que ALTITUDE1000 puede hacer por usted.</p><a class="btn btn-orange" href="/es/contacto/">Hablemos de su emplazamiento</a></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap cols">
+<div>
+<p class="foot-brand"><svg class="mark" viewBox="2 3 116 93" aria-hidden="true"><ellipse cx="60" cy="74" rx="52" ry="17" fill="none" stroke="currentColor" stroke-width="5" opacity=".35"/><ellipse cx="60" cy="74" rx="34" ry="11" fill="none" stroke="currentColor" stroke-width="5.5" opacity=".65"/><ellipse cx="60" cy="74" rx="17" ry="5.5" fill="none" stroke="currentColor" stroke-width="6"/><path d="M60 6 C60 6 44 27 44 40 A16 16 0 0 0 76 40 C76 27 60 6 60 6 Z" style="fill: var(--orange)"/><path d="M53 33 Q50 38 51 45" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85"/></svg><span>ALTITUDE<b>1000</b></span></p>
+<p>Web en francés, inglés, catalán y español; software en francés e inglés, más idiomas en desarrollo y bajo pedido.</p>
+<p class="badge-fr">Datos alojados en Francia</p>
+</div>
+<div>
+<h2>Contacto</h2>
+<ul>
+<li><a href="mailto:aqua@altitude1000.com">aqua@altitude1000.com</a></li>
+<li><a href="tel:+33766741474">+33 7 66 74 14 74</a></li><li>Altitude1000</li><li>3 Carrer Estret</li><li>66500 Nohèdes</li><li>France</li><li class="foot-vcard"><a href="../../assets/ALTITUDE1000.vcf" type="text/vcard">Añadir a contactos</a></li>
+</ul>
+</div>
+<div>
+<h2>Empresa</h2>
+<ul>
+<li>Altitude1000, Bin Kroon, entrepreneur individuel (EI)</li>
+<li>SIRET 910 387 166 00028</li>
+<li>BKB-Kroondomeinen BV · KvK 27267854</li>
+</ul>
+</div>
+<div>
+<h2>Información</h2>
+<ul>
+<li><a href="/es/descargas/">Descargas</a></li><li><a href="/es/aviso-legal/">Aviso legal</a></li><li><a href="/es/privacidad/">Privacidad</a></li><li><a href="/es/contacto/">Contacto</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.18.0</span></div>
+</footer>
+<script src="../../assets/js/site.js?v=0.18.0" defer></script>
+</body>
+</html>

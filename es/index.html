@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALTITUDE1000 — supervisión del nivel de agua en directo para municipios y centrales hidroeléctricas</title>
+<meta name="description" content="Supervisión a distancia de depósitos, depósitos elevados y tomas hidroeléctricas: mediciones cada minuto, detección de fugas, alarmas, cinco años de historial y proyecciones. Diseñado y fabricado en los Pirineos Orientales.">
+<meta name="generator" content="altitude1000-site v0.18.0">
+<meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/es/">
+<link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/">
+<link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/">
+<link rel="alternate" hreflang="ca" href="https://altitude1000.nl/ca/">
+<link rel="alternate" hreflang="es" href="https://altitude1000.nl/es/">
+<link rel="alternate" hreflang="x-default" href="https://altitude1000.nl/fr/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="ALTITUDE1000">
+<meta property="og:title" content="ALTITUDE1000 — supervisión del nivel de agua en directo para municipios y centrales hidroeléctricas">
+<meta property="og:description" content="Supervisión a distancia de depósitos, depósitos elevados y tomas hidroeléctricas: mediciones cada minuto, detección de fugas, alarmas, cinco años de historial y proyecciones. Diseñado y fabricado en los Pirineos Orientales.">
+<meta property="og:url" content="https://altitude1000.nl/es/">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css?v=0.18.0">
+</head>
+<body class="page-home">
+<a class="skip" href="#content">Ir al contenido</a>
+<div class="draft" role="note">Borrador v0.18.0: aún no publicado. Los textos con fondo amarillo aún deben completarse.</div><header class="site-header">
+<div class="wrap">
+<a class="brand" href="/es/" aria-label="ALTITUDE1000 — Inicio">
+<svg class="mark" viewBox="2 3 116 93" aria-hidden="true"><ellipse cx="60" cy="74" rx="52" ry="17" fill="none" stroke="currentColor" stroke-width="5" opacity=".35"/><ellipse cx="60" cy="74" rx="34" ry="11" fill="none" stroke="currentColor" stroke-width="5.5" opacity=".65"/><ellipse cx="60" cy="74" rx="17" ry="5.5" fill="none" stroke="currentColor" stroke-width="6"/><path d="M60 6 C60 6 44 27 44 40 A16 16 0 0 0 76 40 C76 27 60 6 60 6 Z" style="fill: var(--orange)"/><path d="M53 33 Q50 38 51 45" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85"/></svg>
+<span>ALTITUDE<b>1000</b></span>
+</a>
+<nav class="nav" id="site-nav" aria-label="Menú principal">
+<a href="/es/" aria-current="page">Inicio</a>
+<a href="/es/agua-potable/">Agua potable</a>
+<a href="/es/hidroelectricidad/">Hidroelectricidad</a>
+<a href="/es/como-funciona/">Cómo funciona</a>
+<a href="/es/referencia/">Referencia</a>
+<a href="/es/descargas/">Descargas</a>
+<a href="/es/faq/">FAQ</a>
+<a href="/es/quienes-somos/">Quiénes somos</a>
+<a class="nav-contact" href="/es/contacto/">Contacto</a>
+</nav>
+<div class="header-tools">
+<div class="langs" role="group" aria-label="Idioma">
+<a href="/fr/" lang="fr" hreflang="fr" title="Français">FR</a><a href="/en/" lang="en" hreflang="en" title="English">EN</a><a href="/ca/" lang="ca" hreflang="ca" title="Català">CA</a><a href="/es/" lang="es" hreflang="es" title="Español" aria-current="true">ES</a></div>
+<a class="btn btn-orange btn-sm" href="/es/contacto/">Contáctenos</a>
+</div>
+</div>
+</header>
+<main id="content">
+<section class="hero">
+<div class="wrap hero-grid">
+<div class="hero-text">
+<p class="kicker">Supervisión de recursos hídricos</p>
+<h1>Conozca el nivel de su recurso hídrico, en directo, esté donde esté</h1>
+<p class="lead">ALTITUDE1000 mide el nivel del agua en lagos, depósitos y depósitos elevados y lleva los datos al ayuntamiento, a la central o al teléfono, incluso en la montaña, lejos de cualquier red.</p>
+<p class="actions"><a class="btn btn-orange" href="/es/contacto/">Hablemos de su emplazamiento</a> <a class="btn btn-ghost" href="/es/como-funciona/">Cómo funciona</a></p>
+</div>
+<figure class="diagram" aria-label="Sensor → Unidad TX (control de válvula) → Radio LoRa hasta 10 km → Unidad RX → Alarmas, Portal seguro">
+<svg viewBox="0 0 520 300" role="img" aria-hidden="true">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9FC3CB"/></marker></defs>
+<!-- reservoir with level -->
+<g transform="translate(35,40)">
+<rect x="0" y="0" width="110" height="90" rx="10" class="d-box"/>
+<path d="M14 58 q11 -6 22 0 t22 0 t22 0 t20 0 v20 h-86z" class="d-water"/>
+<line x1="94" y1="16" x2="94" y2="78" class="d-gauge"/>
+<text x="55" y="112" class="d-t">Sensor</text>
+<text x="55" y="130" class="d-s">lago · depósito · torre</text>
+</g>
+<!-- TX -->
+<g transform="translate(35,210)">
+<rect x="-10" y="0" width="130" height="64" rx="10" class="d-unit"/>
+<text x="55" y="32" class="d-u">Unidad TX</text>
+<text x="55" y="50" class="d-s d-on-dark">control de válvula</text>
+</g>
+<line x1="90" y1="178" x2="90" y2="206" class="d-line" marker-end="url(#arr)"/>
+<!-- radio waves -->
+<g transform="translate(172,242)">
+<path d="M0 -14 q8 14 0 28" class="d-wave"/><path d="M12 -22 q14 22 0 44" class="d-wave"/><path d="M24 -30 q20 30 0 60" class="d-wave"/>
+<line x1="44" y1="0" x2="154" y2="0" class="d-dash" marker-end="url(#arr)"/>
+<text x="100" y="-28" class="d-s d-link">Radio LoRa</text>
+<text x="100" y="-13" class="d-s d-link">hasta 10 km</text>
+</g>
+<!-- RX -->
+<g transform="translate(330,210)">
+<rect x="0" y="0" width="170" height="64" rx="10" class="d-unit"/>
+<text x="85" y="32" class="d-u">Unidad RX</text>
+<text x="85" y="50" class="d-s d-on-dark">central · ayuntamiento</text>
+</g>
+<!-- outputs -->
+<g transform="translate(300,40)">
+<rect x="0" y="0" width="100" height="74" rx="10" class="d-box"/>
+<path d="M50 16 a14 14 0 0 1 14 14 v10 l6 8 h-40 l6 -8 v-10 a14 14 0 0 1 14 -14z" class="d-bell"/>
+<text x="50" y="96" class="d-t">Alarmas</text>
+<text x="50" y="114" class="d-s">Telegram · SMS</text>
+</g>
+<g transform="translate(410,40)">
+<rect x="0" y="0" width="100" height="74" rx="10" class="d-box"/>
+<path d="M22 54 l14 -14 l12 8 l20 -22 l10 8" class="d-chart"/>
+<rect x="18" y="14" width="64" height="46" rx="4" class="d-screen"/>
+<text x="50" y="96" class="d-t">Portal seguro</text>
+<text x="50" y="114" class="d-s">directo e historial</text>
+</g>
+<line x1="390" y1="206" x2="356" y2="164" class="d-line" marker-end="url(#arr)"/>
+<line x1="440" y1="206" x2="460" y2="164" class="d-line" marker-end="url(#arr)"/>
+</svg>
+</figure>
+</div>
+<div class="wrap points">
+<div><strong>Supervisión en directo</strong><span>Nivel, caudales y estado del sistema, actualizados cada minuto.</span></div>
+<div><strong>4,5 km comprobados</strong><span>Hasta 10 km según la frecuencia de radio LoRa y el terreno.</span></div>
+<div><strong>5 años o más</strong><span>De historial con todo detalle, exportable en cualquier momento.</span></div>
+<div><strong>FR · EN · CA · ES</strong><span>Web en francés, inglés, catalán y español; software en francés e inglés, más idiomas en desarrollo y bajo pedido.</span></div>
+</div>
+</section>
+<figure class="photo-band"><img src="../assets/img/photos/lake-reflection-snow-1600.jpg" srcset="../assets/img/photos/lake-reflection-snow-800.jpg 800w, ../assets/img/photos/lake-reflection-snow-1600.jpg 1600w" sizes="100vw" width="1600" height="667" alt="Lago de montaña en los Pirineos con las cumbres nevadas reflejadas en el agua quieta."></figure>
+<section class="block">
+<div class="wrap">
+<h2>Para quién es</h2>
+<div class="cards cards-4">
+<div class="card"><h3>Municipios y ayuntamientos</h3><p>Supervise en directo el nivel de su depósito elevado y de sus depósitos, y reciba un aviso antes de una escasez, un desbordamiento o una posible fuga.</p></div>
+<div class="card"><h3>Mancomunidades y consorcios de agua potable</h3><p>Una visión de conjunto de todos los recursos hídricos que gestiona, con un acceso propio para cada emplazamiento.</p></div>
+<div class="card"><h3>Pequeñas centrales hidroeléctricas</h3><p>Supervise el nivel de la toma o del lago desde la central y actúe a distancia sobre las válvulas.</p></div>
+<div class="card"><h3>Entidades supramunicipales y provinciales</h3><p>Comarcas, diputaciones, communautés de communes y departamentos franceses: una visión del territorio que agrupa varios municipios, con los emplazamientos que cada municipio decide compartir.</p></div>
+</div>
+<p class="more"><a href="/es/agua-potable/">Agua potable →</a> <a href="/es/hidroelectricidad/">Hidroelectricidad →</a></p>
+</div>
+</section>
+
+<section class="block alt">
+<div class="wrap">
+<h2>Qué hace ALTITUDE1000</h2>
+<div class="cards cards-3">
+<div class="feature"><span class="num">01</span><h3>Mediciones en directo</h3><p>Nivel de agua, caudal de entrada, caudal de salida, temperatura del agua, batería y señal de radio, actualizados cada minuto.</p></div>
+<div class="feature"><span class="num">02</span><h3>Detección de fugas</h3><p>La entrada, la salida y la variación del nivel se comparan continuamente, y se controla el caudal nocturno: una fuga se detecta en pocas horas, antes de que el depósito se vacíe.</p></div>
+<div class="feature"><span class="num">03</span><h3>Alarmas allí donde esté</h3><p>Nivel alto o bajo, manantial que se seca, consumo anómalo, fallo de un sensor o pérdida de enlace: alertas por Telegram, además de SMS y correo electrónico (en desarrollo), a las personas que elija — y un informe diario.</p></div>
+<div class="feature"><span class="num">04</span><h3>Historial, estaciones y proyecciones</h3><p>Cinco años de datos (o más, bajo pedido). Cada estación se compara con la misma estación de años anteriores, y la autonomía restante se proyecta a partir de las tendencias reales.</p></div>
+<div class="feature"><span class="num">05</span><h3>Control y conexiones</h3><p>4–20 mA y RS485 Modbus. Control de válvulas, sensores de nivel sumergibles, caudalímetros de abrazadera, nivel por radar, sensores de presión y de temperatura, todo en el mismo bus.</p></div>
+<div class="feature"><span class="num">06</span><h3>Informar e implicar a los vecinos</h3><p>Una página pública muestra el estado del recurso hídrico del municipio y el nivel de restricción vigente, para que los vecinos puedan ayudar a ahorrar agua.</p></div>
+</div>
+</div>
+</section>
+
+<section class="block demo-block" aria-labelledby="demo-h">
+<div class="wrap demo-grid">
+<div class="demo-text">
+<h2 id="demo-h">Su depósito, minuto a minuto</h2>
+<p>Esto es lo que muestra el panel de control: el nivel del depósito, el agua que entra desde el manantial y la que sale hacia el pueblo, y el caudal neto. Aquí un día entero pasa en dos minutos — el depósito se llena de noche y sigue los picos de la mañana y de la tarde.</p>
+<p class="demo-note">Simulación ilustrativa: los valores se generan en su navegador, no son mediciones reales.</p>
+</div>
+<div class="demo-side">
+<figure class="demo-panel" id="demo" data-lang="es" data-close="Cerrar" aria-label="Simulación animada de un depósito: nivel, entrada y consumo a lo largo de un día" tabindex="0" role="button" title="Haga clic para ampliar">
+<div class="dp-top"><span class="dp-dot" aria-hidden="true"></span>Hora: <b id="dm-clock">07:00</b> · día simulado</div>
+<div class="dp-card">
+<div class="dp-head">DEPÓSITO <span class="dp-badge">DEMO · SIM</span></div>
+<div class="dp-body">
+<svg class="dp-tank" viewBox="0 0 230 190" aria-hidden="true">
+<text x="58" y="20" class="ax">600</text><text x="70" y="176" class="ax">0</text>
+<text x="118" y="14" class="cap" text-anchor="middle">MAX 30000 L</text>
+<rect x="80" y="22" width="76" height="152" rx="7" class="shell"/>
+<clipPath id="dm-clip"><rect x="81.5" y="23.5" width="73" height="149" rx="6"/></clipPath>
+<g clip-path="url(#dm-clip)"><rect id="dm-water" x="80" y="40" width="76" height="134" class="water"/><path id="dm-wave" class="wave" d=""/></g>
+<line id="dm-l60" x1="80" y1="83.1" x2="156" y2="83.1" class="reserve"/>
+<text x="76" y="94" class="reserve-t" text-anchor="end">alarma 60 %</text>
+<line id="dm-l50" x1="80" y1="98" x2="156" y2="98" class="restr"/>
+<text x="76" y="109" class="restr-t" text-anchor="end">restricción 50 %</text>
+<text id="dm-cm" x="118" y="166" class="cm" text-anchor="middle">516 cm</text>
+<text x="40" y="48" class="lbl src" text-anchor="middle">SOURCE</text>
+<line x1="4" y1="58" x2="74" y2="58" class="flow src"/><path d="M70 52 L80 58 L70 64 Z" class="head src"/>
+<text id="dm-src" x="40" y="78" class="val" text-anchor="middle">7.3 L/min</text>
+<text x="196" y="132" class="lbl use" text-anchor="middle">CONSUMO</text>
+<line x1="160" y1="142" x2="218" y2="142" class="flow use"/><path d="M216 136 L226 142 L216 148 Z" class="head use"/>
+<text id="dm-use" x="196" y="162" class="val" text-anchor="middle">4.1 L/min</text>
+</svg>
+<div class="dp-fig">
+<div class="dp-pct"><span id="dm-pct">86%</span> <small>lleno</small></div>
+<div class="dp-sub" id="dm-vol">25 800 L · 516 cm / 600 cm</div>
+<div class="dp-net">Caudal neto <b id="dm-net">+1.2 L/min ↗</b></div>
+<div class="dp-ok" id="dm-status">● Sin restricción</div>
+</div>
+</div>
+<div class="dp-chart-h">Nivel a lo largo del día</div>
+<svg class="dp-chart" viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true">
+<line x1="0" y1="62" x2="300" y2="62" class="base"/>
+<path id="dm-area" class="area" d=""/><line id="dm-alarm" x1="0" x2="300" y1="0" y2="0" class="alarm"/><line id="dm-restr" x1="0" x2="300" y1="0" y2="0" class="restr"/><path id="dm-line" class="line" d=""/>
+<line id="dm-now" x1="0" y1="4" x2="0" y2="66" class="now"/>
+</svg>
+<div class="dp-hours" aria-hidden="true"><span>0 h</span><span>6 h</span><span>12 h</span><span>18 h</span><span>24 h</span></div>
+</div>
+<div class="dp-more">
+<div class="dp-what">
+<h3>Qué ocurre cuando…</h3>
+<ul><li><b>El nivel baja del 60 % —</b> se envía una alerta por Telegram a las personas que haya elegido (personal técnico, concejal de guardia, empresa externa), con el nivel, la tendencia y la autonomía estimada.</li><li><b>Baja del 50 % —</b> la página pública pasa a mostrar un mensaje de restricción, para que los vecinos sepan que deben ahorrar agua.</li><li><b>Un sensor o el enlace deja de responder —</b> también salta una alerta: el sistema avisa de su propio silencio.</li></ul>
+</div>
+<div class="dp-side">
+<button type="button" class="btn btn-orange btn-sm" id="dm-alarm-btn">▶ Simular una alarma</button>
+<div class="dp-phone" aria-live="polite">
+<div class="dp-msg" id="dm-msg1" hidden><span class="dp-msg-from">ALTITUDE1000 · Telegram</span><span id="dm-msg1-t"></span></div>
+<div class="dp-msg" id="dm-msg2" hidden><span class="dp-msg-from">ALTITUDE1000 · Telegram</span><span id="dm-msg2-t"></span></div>
+</div>
+<dl class="dp-figs">
+<div><dt>Entrada desde medianoche</dt><dd id="dm-in">–</dd></div>
+<div><dt>Salida desde medianoche</dt><dd id="dm-out">–</dd></div>
+<div><dt>Autonomía estimada</dt><dd id="dm-aut">–</dd></div>
+<div><dt>Mín. / máx. de hoy</dt><dd id="dm-mm">–</dd></div>
+</dl>
+</div>
+</div>
+<script type="application/json" id="dm-i18n">{"days": "d\u00edas", "msg1": "\u26a0 Dep\u00f3sito \u2014 nivel bajo: {pct} ({litres}). Baja {net}. Autonom\u00eda estimada {aut}.", "msg2": "\ud83d\udeb1 Por debajo del 50 %: la p\u00e1gina p\u00fablica muestra ahora \u00ab Restricci\u00f3n \u2014 por favor, ahorre agua \u00bb.", "msg3": "\u2705 Vuelta a la normalidad: {pct}. Restricci\u00f3n retirada en la p\u00e1gina p\u00fablica.", "ok": "Sin restricci\u00f3n", "restr": "Restricci\u00f3n vigente", "warn": "Alerta enviada: nivel bajo"}</script>
+</figure>
+<button type="button" class="demo-enlarge" id="dm-enlarge"><span aria-hidden="true">⤢</span> Haga clic para ampliar</button>
+</div>
+</div>
+</section><section class="block">
+<div class="wrap">
+<h2>Una conexión para cada emplazamiento</h2>
+<p class="lead">Los emplazamientos remotos rara vez tienen red. Con cuatro formas de conectarse, ALTITUDE1000 tiene una solución de comunicación para casi cualquier lugar.</p>
+<div class="cards cards-4">
+<div class="card"><span class="status now">Disponible ya</span><h3>Radio LoRa</h3><p>Enlace privado de largo alcance, sin tarjeta SIM ni contrato móvil. Comprobado sobre 4,5 km a 433 MHz; hasta 10 km según la frecuencia y el terreno.</p></div>
+<div class="card"><span class="status now">Disponible ya</span><h3>Ethernet</h3><p>Conexión por cable del receptor a internet, al portal y a las alarmas.</p></div>
+<div class="card"><span class="status now">Disponible ya</span><h3>Wi-Fi</h3><p>Donde haya una red inalámbrica en la central o en el ayuntamiento.</p></div>
+<div class="card"><span class="status now">Disponible ya</span><h3>Red móvil (GSM)</h3><p>Donde haya cobertura, como enlace principal o de respaldo.</p></div>
+</div>
+<p class="next-line"><span class="status next">En desarrollo</span> Próximamente: LoRaWAN, para conectarse a redes LoRaWAN públicas o privadas.</p>
+</div>
+</section>
+
+<section class="block petrol">
+<div class="wrap">
+<h2>La escasez de agua ya está aquí</h2>
+<p class="lead">Con el cambio climático, los periodos secos son cada vez más largos y frecuentes. En los Pirineos Orientales ya no son una excepción:</p>
+<ol class="timeline">
+<li><strong>Desde 2022</strong><span>Los Pirineos Orientales viven con restricciones de agua sin interrupción desde la primavera de 2022 — durante mucho tiempo, el único departamento francés en esa situación.</span></li>
+<li><strong>2024</strong><span>El Estado francés lanzó un plan de resiliencia hídrica para el departamento. De los 50 municipios en situación de tensión, el 58 % eran municipios aislados o sindicatos de agua potable muy pequeños.</span></li>
+<li><strong>2025</strong><span>En marzo, el este del departamento seguía en nivel de crisis, con restricciones sobre el agua potable en todo el departamento.</span></li>
+<li><strong>2026</strong><span>En julio, las restricciones se extendieron a más de 70 municipios del departamento. En agosto, 66 departamentos franceses tenían sectores en nivel de crisis.</span></li>
+</ol>
+<p class="close">Saber exactamente cuánta agua queda, y a qué velocidad baja, permite actuar a tiempo — y explicar las decisiones a los vecinos con una curva en lugar de una impresión.</p>
+<p class="sources">Fuentes: <a href="https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QG1669" target="_blank" rel="noopener">Assemblée nationale, pregunta n.º 1669</a> · <a href="https://www.banquedesterritoires.fr/eau-un-plan-de-resilience-pour-des-pyrenees-orientales-en-proie-laridification" target="_blank" rel="noopener">Banque des Territoires, mayo de 2024</a> · <a href="https://www.occitanie.developpement-durable.gouv.fr/IMG/pdf/nsho_mars2025.pdf" target="_blank" rel="noopener">DREAL Occitanie, marzo de 2025</a> · <a href="https://info.fr/secheresse-prefecture-pyrenees-orientales-durcit-restrictions/" target="_blank" rel="noopener">info.fr, julio de 2026</a> · <a href="https://www.reussir.fr/bovins-viande/secheresse-2026-quels-departements-affichent-deja-des-restrictions-deau-pour-les-activites" target="_blank" rel="noopener">Réussir, agosto de 2026</a> · <a href="https://vigieau.gouv.fr" target="_blank" rel="noopener">Vigi&#39;eau — restricciones vigentes</a></p>
+</div>
+</section>
+
+<section class="block alt">
+<div class="wrap split">
+<div><h2>Comprobado en la montaña</h2><p>ALTITUDE1000 funciona actualmente sin interrupción en una instalación hidroeléctrica a unos 1700 m de altitud en los Pirineos Orientales, con su enlace inalámbrico LoRa integrado sobre 4,5 km entre el lago y la central — con la nieve del invierno y el calor del verano.</p></div>
+<div class="ref-cta"><a class="btn btn-petrol" href="/es/referencia/">Ver el emplazamiento de referencia</a></div>
+</div>
+</section>
+
+<section class="cta-band">
+<div class="wrap"><h2>Cada emplazamiento es diferente</h2><p>Cuéntenos cómo es su depósito, depósito elevado o toma. Juntos estudiaremos el terreno, las opciones de conexión y lo que ALTITUDE1000 puede hacer por usted.</p><a class="btn btn-orange" href="/es/contacto/">Hablemos de su emplazamiento</a></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap cols">
+<div>
+<p class="foot-brand"><svg class="mark" viewBox="2 3 116 93" aria-hidden="true"><ellipse cx="60" cy="74" rx="52" ry="17" fill="none" stroke="currentColor" stroke-width="5" opacity=".35"/><ellipse cx="60" cy="74" rx="34" ry="11" fill="none" stroke="currentColor" stroke-width="5.5" opacity=".65"/><ellipse cx="60" cy="74" rx="17" ry="5.5" fill="none" stroke="currentColor" stroke-width="6"/><path d="M60 6 C60 6 44 27 44 40 A16 16 0 0 0 76 40 C76 27 60 6 60 6 Z" style="fill: var(--orange)"/><path d="M53 33 Q50 38 51 45" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85"/></svg><span>ALTITUDE<b>1000</b></span></p>
+<p>Web en francés, inglés, catalán y español; software en francés e inglés, más idiomas en desarrollo y bajo pedido.</p>
+<p class="badge-fr">Datos alojados en Francia</p>
+</div>
+<div>
+<h2>Contacto</h2>
+<ul>
+<li><a href="mailto:aqua@altitude1000.com">aqua@altitude1000.com</a></li>
+<li><a href="tel:+33766741474">+33 7 66 74 14 74</a></li><li>Altitude1000</li><li>3 Carrer Estret</li><li>66500 Nohèdes</li><li>France</li><li class="foot-vcard"><a href="../assets/ALTITUDE1000.vcf" type="text/vcard">Añadir a contactos</a></li>
+</ul>
+</div>
+<div>
+<h2>Empresa</h2>
+<ul>
+<li>Altitude1000, Bin Kroon, entrepreneur individuel (EI)</li>
+<li>SIRET 910 387 166 00028</li>
+<li>BKB-Kroondomeinen BV · KvK 27267854</li>
+</ul>
+</div>
+<div>
+<h2>Información</h2>
+<ul>
+<li><a href="/es/descargas/">Descargas</a></li><li><a href="/es/aviso-legal/">Aviso legal</a></li><li><a href="/es/privacidad/">Privacidad</a></li><li><a href="/es/contacto/">Contacto</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.18.0</span></div>
+</footer>
+<script src="../assets/js/site.js?v=0.18.0" defer></script>
+<script src="../assets/js/demo.js?v=0.18.0" defer></script></body>
+</html>

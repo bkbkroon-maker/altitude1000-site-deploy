@@ -1,4 +1,4 @@
-/* ALTITUDE1000 — site.css — v0.17.3 — palette « bleu pétrole et orange », institutional ("model B") */
+/* ALTITUDE1000 — site.css — v0.18.0 — palette « bleu pétrole et orange », institutional ("model B") */
 :root {
   --petrol: #0f4c5c; --petrol-dark: #0a3640; --petrol-soft: #e7f0f2; --petrol-line: #c9dde2;
   --orange: #e2762a; --orange-dark: #b9581a;
@@ -180,6 +180,11 @@ mark.ph { background: #fff07a; color: #4a3d00; padding: 0 .15em; }
 }
 @media (max-width: 560px) {
   .header-tools .btn { display: none; }
+}
+@media (max-width: 400px) {   /* v0.18.0: four languages (FR EN CA ES) stay on the logo's row on small phones */
+  .langs { gap: 1px; }
+  .langs a { padding: 3px 4px; font-size: .8rem; }
+  .btn { white-space: normal; max-width: 100%; }   /* long CA/ES labels wrap instead of running off a 320 px screen */
 }
 @media (max-width: 860px) {
   .cards-3, .split, .contact-layout, .row2 { grid-template-columns: 1fr; }

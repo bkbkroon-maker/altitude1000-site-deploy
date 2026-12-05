@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALTITUDE1000 — supervisió del nivell d&#39;aigua en directe per a municipis i centrals hidroelèctriques</title>
+<meta name="description" content="Supervisió a distància de dipòsits, torres d&#39;aigua i preses hidroelèctriques: mesures cada minut, detecció de fuites, alarmes, cinc anys d&#39;historial i projeccions. Dissenyat i fabricat als Pirineus Orientals.">
+<meta name="generator" content="altitude1000-site v0.18.0">
+<meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/ca/">
+<link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/">
+<link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/">
+<link rel="alternate" hreflang="ca" href="https://altitude1000.nl/ca/">
+<link rel="alternate" hreflang="es" href="https://altitude1000.nl/es/">
+<link rel="alternate" hreflang="x-default" href="https://altitude1000.nl/fr/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ca_ES">
+<meta property="og:site_name" content="ALTITUDE1000">
+<meta property="og:title" content="ALTITUDE1000 — supervisió del nivell d&#39;aigua en directe per a municipis i centrals hidroelèctriques">
+<meta property="og:description" content="Supervisió a distància de dipòsits, torres d&#39;aigua i preses hidroelèctriques: mesures cada minut, detecció de fuites, alarmes, cinc anys d&#39;historial i projeccions. Dissenyat i fabricat als Pirineus Orientals.">
+<meta property="og:url" content="https://altitude1000.nl/ca/">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css?v=0.18.0">
+</head>
+<body class="page-home">
+<a class="skip" href="#content">Anar al contingut</a>
+<div class="draft" role="note">Esborrany v0.18.0: encara no publicat. Els textos amb fons groc encara s&#39;han de completar.</div><header class="site-header">
+<div class="wrap">
+<a class="brand" href="/ca/" aria-label="ALTITUDE1000 — Inici">
+<svg class="mark" viewBox="2 3 116 93" aria-hidden="true"><ellipse cx="60" cy="74" rx="52" ry="17" fill="none" stroke="currentColor" stroke-width="5" opacity=".35"/><ellipse cx="60" cy="74" rx="34" ry="11" fill="none" stroke="currentColor" stroke-width="5.5" opacity=".65"/><ellipse cx="60" cy="74" rx="17" ry="5.5" fill="none" stroke="currentColor" stroke-width="6"/><path d="M60 6 C60 6 44 27 44 40 A16 16 0 0 0 76 40 C76 27 60 6 60 6 Z" style="fill: var(--orange)"/><path d="M53 33 Q50 38 51 45" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85"/></svg>
+<span>ALTITUDE<b>1000</b></span>
+</a>
+<nav class="nav" id="site-nav" aria-label="Menú principal">
+<a href="/ca/" aria-current="page">Inici</a>
+<a href="/ca/aigua-potable/">Aigua potable</a>
+<a href="/ca/hidroelectricitat/">Hidroelectricitat</a>
+<a href="/ca/com-funciona/">Com funciona</a>
+<a href="/ca/referencia/">Referència</a>
+<a href="/ca/descarregues/">Descàrregues</a>
+<a href="/ca/faq/">FAQ</a>
+<a href="/ca/qui-som/">Qui som</a>
+<a class="nav-contact" href="/ca/contacte/">Contacte</a>
+</nav>
+<div class="header-tools">
+<div class="langs" role="group" aria-label="Idioma">
+<a href="/fr/" lang="fr" hreflang="fr" title="Français">FR</a><a href="/en/" lang="en" hreflang="en" title="English">EN</a><a href="/ca/" lang="ca" hreflang="ca" title="Català" aria-current="true">CA</a><a href="/es/" lang="es" hreflang="es" title="Español">ES</a></div>
+<a class="btn btn-orange btn-sm" href="/ca/contacte/">Contacteu-nos</a>
+</div>
+</div>
+</header>
+<main id="content">
+<section class="hero">
+<div class="wrap hero-grid">
+<div class="hero-text">
+<p class="kicker">Supervisió dels recursos hídrics</p>
+<h1>Conegueu el nivell del vostre recurs hídric, en directe, sigui on sigui</h1>
+<p class="lead">ALTITUDE1000 mesura el nivell de l&#39;aigua en llacs, dipòsits i torres d&#39;aigua i porta les dades a l&#39;ajuntament, a la central o al telèfon, fins i tot a la muntanya, lluny de qualsevol xarxa.</p>
+<p class="actions"><a class="btn btn-orange" href="/ca/contacte/">Parlem del vostre emplaçament</a> <a class="btn btn-ghost" href="/ca/com-funciona/">Com funciona</a></p>
+</div>
+<figure class="diagram" aria-label="Sensor → Unitat TX (control de vàlvula) → Ràdio LoRa fins a 10 km → Unitat RX → Alarmes, Portal segur">
+<svg viewBox="0 0 520 300" role="img" aria-hidden="true">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9FC3CB"/></marker></defs>
+<!-- reservoir with level -->
+<g transform="translate(35,40)">
+<rect x="0" y="0" width="110" height="90" rx="10" class="d-box"/>
+<path d="M14 58 q11 -6 22 0 t22 0 t22 0 t20 0 v20 h-86z" class="d-water"/>
+<line x1="94" y1="16" x2="94" y2="78" class="d-gauge"/>
+<text x="55" y="112" class="d-t">Sensor</text>
+<text x="55" y="130" class="d-s">llac · dipòsit · torre</text>
+</g>
+<!-- TX -->
+<g transform="translate(35,210)">
+<rect x="-10" y="0" width="130" height="64" rx="10" class="d-unit"/>
+<text x="55" y="32" class="d-u">Unitat TX</text>
+<text x="55" y="50" class="d-s d-on-dark">control de vàlvula</text>
+</g>
+<line x1="90" y1="178" x2="90" y2="206" class="d-line" marker-end="url(#arr)"/>
+<!-- radio waves -->
+<g transform="translate(172,242)">
+<path d="M0 -14 q8 14 0 28" class="d-wave"/><path d="M12 -22 q14 22 0 44" class="d-wave"/><path d="M24 -30 q20 30 0 60" class="d-wave"/>
+<line x1="44" y1="0" x2="154" y2="0" class="d-dash" marker-end="url(#arr)"/>
+<text x="100" y="-28" class="d-s d-link">Ràdio LoRa</text>
+<text x="100" y="-13" class="d-s d-link">fins a 10 km</text>
+</g>
+<!-- RX -->
+<g transform="translate(330,210)">
+<rect x="0" y="0" width="170" height="64" rx="10" class="d-unit"/>
+<text x="85" y="32" class="d-u">Unitat RX</text>
+<text x="85" y="50" class="d-s d-on-dark">central · ajuntament</text>
+</g>
+<!-- outputs -->
+<g transform="translate(300,40)">
+<rect x="0" y="0" width="100" height="74" rx="10" class="d-box"/>
+<path d="M50 16 a14 14 0 0 1 14 14 v10 l6 8 h-40 l6 -8 v-10 a14 14 0 0 1 14 -14z" class="d-bell"/>
+<text x="50" y="96" class="d-t">Alarmes</text>
+<text x="50" y="114" class="d-s">Telegram · SMS</text>
+</g>
+<g transform="translate(410,40)">
+<rect x="0" y="0" width="100" height="74" rx="10" class="d-box"/>
+<path d="M22 54 l14 -14 l12 8 l20 -22 l10 8" class="d-chart"/>
+<rect x="18" y="14" width="64" height="46" rx="4" class="d-screen"/>
+<text x="50" y="96" class="d-t">Portal segur</text>
+<text x="50" y="114" class="d-s">directe i historial</text>
+</g>
+<line x1="390" y1="206" x2="356" y2="164" class="d-line" marker-end="url(#arr)"/>
+<line x1="440" y1="206" x2="460" y2="164" class="d-line" marker-end="url(#arr)"/>
+</svg>
+</figure>
+</div>
+<div class="wrap points">
+<div><strong>Supervisió en directe</strong><span>Nivell, cabals i estat del sistema, actualitzats cada minut.</span></div>
+<div><strong>4,5 km comprovats</strong><span>Fins a 10 km segons la freqüència de ràdio LoRa i el terreny.</span></div>
+<div><strong>5 anys o més</strong><span>D&#39;historial amb tot el detall, exportable en qualsevol moment.</span></div>
+<div><strong>FR · EN · CA · ES</strong><span>Web en francès, anglès, català i castellà; programari en francès i anglès, més idiomes en desenvolupament i a petició.</span></div>
+</div>
+</section>
+<figure class="photo-band"><img src="../assets/img/photos/lake-reflection-snow-1600.jpg" srcset="../assets/img/photos/lake-reflection-snow-800.jpg 800w, ../assets/img/photos/lake-reflection-snow-1600.jpg 1600w" sizes="100vw" width="1600" height="667" alt="Llac de muntanya als Pirineus amb els cims nevats reflectits a l&#39;aigua quieta."></figure>
+<section class="block">
+<div class="wrap">
+<h2>Per a qui és</h2>
+<div class="cards cards-4">
+<div class="card"><h3>Municipis i ajuntaments</h3><p>Superviseu en directe el nivell de la vostra torre d&#39;aigua i dels dipòsits, i rebeu un avís abans d&#39;una escassetat, un desbordament o una possible fuita.</p></div>
+<div class="card"><h3>Sindicats i consorcis d&#39;aigua potable</h3><p>Una visió de conjunt de tots els recursos hídrics que gestioneu, amb un accés propi per a cada emplaçament.</p></div>
+<div class="card"><h3>Petites centrals hidroelèctriques</h3><p>Superviseu el nivell de la presa o del llac des de la central i actueu a distància sobre les vàlvules.</p></div>
+<div class="card"><h3>Ens supramunicipals i departamentals</h3><p>Consells comarcals, communautés de communes i departaments: una visió del territori que agrupa diversos municipis, amb els emplaçaments que cada municipi decideix compartir.</p></div>
+</div>
+<p class="more"><a href="/ca/aigua-potable/">Aigua potable →</a> <a href="/ca/hidroelectricitat/">Hidroelectricitat →</a></p>
+</div>
+</section>
+
+<section class="block alt">
+<div class="wrap">
+<h2>Què fa ALTITUDE1000</h2>
+<div class="cards cards-3">
+<div class="feature"><span class="num">01</span><h3>Mesures en directe</h3><p>Nivell d&#39;aigua, cabal d&#39;entrada, cabal de sortida, temperatura de l&#39;aigua, bateria i senyal de ràdio, actualitzats cada minut.</p></div>
+<div class="feature"><span class="num">02</span><h3>Detecció de fuites</h3><p>L&#39;entrada, la sortida i la variació del nivell es comparen contínuament, i es controla el cabal nocturn: una fuita es detecta en poques hores, abans que el dipòsit es buidi.</p></div>
+<div class="feature"><span class="num">03</span><h3>Alarmes allà on sigueu</h3><p>Nivell alt o baix, font que s&#39;asseca, consum anormal, avaria d&#39;un sensor o pèrdua d&#39;enllaç: alertes per Telegram, més SMS i correu electrònic (en desenvolupament), a les persones que trieu — i un informe diari.</p></div>
+<div class="feature"><span class="num">04</span><h3>Historial, estacions i projeccions</h3><p>Cinc anys de dades (o més, a petició). Cada estació es compara amb la mateixa estació dels anys anteriors, i l&#39;autonomia restant es projecta a partir de les tendències reals.</p></div>
+<div class="feature"><span class="num">05</span><h3>Control i connexions</h3><p>4–20 mA i RS485 Modbus. Control de vàlvules, sensors de nivell submergibles, cabalímetres de pinça, nivell per radar, sensors de pressió i de temperatura, tot en el mateix bus.</p></div>
+<div class="feature"><span class="num">06</span><h3>Informar i implicar els veïns</h3><p>Una pàgina pública mostra l&#39;estat del recurs hídric del municipi i el nivell de restricció vigent, perquè els veïns puguin ajudar a estalviar aigua.</p></div>
+</div>
+</div>
+</section>
+
+<section class="block demo-block" aria-labelledby="demo-h">
+<div class="wrap demo-grid">
+<div class="demo-text">
+<h2 id="demo-h">El vostre dipòsit, minut a minut</h2>
+<p>Això és el que mostra el tauler de control: el nivell del dipòsit, l&#39;aigua que entra de la font i la que surt cap al poble, i el cabal net. Aquí un dia sencer passa en dos minuts — el dipòsit s&#39;omple de nit i segueix les puntes del matí i del vespre.</p>
+<p class="demo-note">Simulació il·lustrativa: els valors es generen al vostre navegador, no són mesures reals.</p>
+</div>
+<div class="demo-side">
+<figure class="demo-panel" id="demo" data-lang="ca" data-close="Tancar" aria-label="Simulació animada d&#39;un dipòsit: nivell, entrada i consum al llarg d&#39;un dia" tabindex="0" role="button" title="Feu clic per ampliar">
+<div class="dp-top"><span class="dp-dot" aria-hidden="true"></span>Hora: <b id="dm-clock">07:00</b> · dia simulat</div>
+<div class="dp-card">
+<div class="dp-head">DIPÒSIT <span class="dp-badge">DEMO · SIM</span></div>
+<div class="dp-body">
+<svg class="dp-tank" viewBox="0 0 230 190" aria-hidden="true">
+<text x="58" y="20" class="ax">600</text><text x="70" y="176" class="ax">0</text>
+<text x="118" y="14" class="cap" text-anchor="middle">MAX 30000 L</text>
+<rect x="80" y="22" width="76" height="152" rx="7" class="shell"/>
+<clipPath id="dm-clip"><rect x="81.5" y="23.5" width="73" height="149" rx="6"/></clipPath>
+<g clip-path="url(#dm-clip)"><rect id="dm-water" x="80" y="40" width="76" height="134" class="water"/><path id="dm-wave" class="wave" d=""/></g>
+<line id="dm-l60" x1="80" y1="83.1" x2="156" y2="83.1" class="reserve"/>
+<text x="76" y="94" class="reserve-t" text-anchor="end">alarma 60 %</text>
+<line id="dm-l50" x1="80" y1="98" x2="156" y2="98" class="restr"/>
+<text x="76" y="109" class="restr-t" text-anchor="end">restricció 50 %</text>
+<text id="dm-cm" x="118" y="166" class="cm" text-anchor="middle">516 cm</text>
+<text x="40" y="48" class="lbl src" text-anchor="middle">SOURCE</text>
+<line x1="4" y1="58" x2="74" y2="58" class="flow src"/><path d="M70 52 L80 58 L70 64 Z" class="head src"/>
+<text id="dm-src" x="40" y="78" class="val" text-anchor="middle">7.3 L/min</text>
+<text x="196" y="132" class="lbl use" text-anchor="middle">CONSUM</text>
+<line x1="160" y1="142" x2="218" y2="142" class="flow use"/><path d="M216 136 L226 142 L216 148 Z" class="head use"/>
+<text id="dm-use" x="196" y="162" class="val" text-anchor="middle">4.1 L/min</text>
+</svg>
+<div class="dp-fig">
+<div class="dp-pct"><span id="dm-pct">86%</span> <small>ple</small></div>
+<div class="dp-sub" id="dm-vol">25 800 L · 516 cm / 600 cm</div>
+<div class="dp-net">Cabal net <b id="dm-net">+1.2 L/min ↗</b></div>
+<div class="dp-ok" id="dm-status">● Sense restricció</div>
+</div>
+</div>
+<div class="dp-chart-h">Nivell al llarg del dia</div>
+<svg class="dp-chart" viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true">
+<line x1="0" y1="62" x2="300" y2="62" class="base"/>
+<path id="dm-area" class="area" d=""/><line id="dm-alarm" x1="0" x2="300" y1="0" y2="0" class="alarm"/><line id="dm-restr" x1="0" x2="300" y1="0" y2="0" class="restr"/><path id="dm-line" class="line" d=""/>
+<line id="dm-now" x1="0" y1="4" x2="0" y2="66" class="now"/>
+</svg>
+<div class="dp-hours" aria-hidden="true"><span>0 h</span><span>6 h</span><span>12 h</span><span>18 h</span><span>24 h</span></div>
+</div>
+<div class="dp-more">
+<div class="dp-what">
+<h3>Què passa quan…</h3>
+<ul><li><b>El nivell baixa del 60 % —</b> s&#39;envia una alerta per Telegram a les persones que hàgiu triat (personal tècnic, electe de guàrdia, empresa externa), amb el nivell, la tendència i l&#39;autonomia estimada.</li><li><b>Baixa del 50 % —</b> la pàgina pública passa a mostrar un missatge de restricció, perquè els veïns sàpiguen que cal estalviar aigua.</li><li><b>Un sensor o l&#39;enllaç deixa de respondre —</b> també salta una alerta: el sistema avisa del seu propi silenci.</li></ul>
+</div>
+<div class="dp-side">
+<button type="button" class="btn btn-orange btn-sm" id="dm-alarm-btn">▶ Simular una alarma</button>
+<div class="dp-phone" aria-live="polite">
+<div class="dp-msg" id="dm-msg1" hidden><span class="dp-msg-from">ALTITUDE1000 · Telegram</span><span id="dm-msg1-t"></span></div>
+<div class="dp-msg" id="dm-msg2" hidden><span class="dp-msg-from">ALTITUDE1000 · Telegram</span><span id="dm-msg2-t"></span></div>
+</div>
+<dl class="dp-figs">
+<div><dt>Entrada des de mitjanit</dt><dd id="dm-in">–</dd></div>
+<div><dt>Sortida des de mitjanit</dt><dd id="dm-out">–</dd></div>
+<div><dt>Autonomia estimada</dt><dd id="dm-aut">–</dd></div>
+<div><dt>Mín. / màx. d&#39;avui</dt><dd id="dm-mm">–</dd></div>
+</dl>
+</div>
+</div>
+<script type="application/json" id="dm-i18n">{"days": "dies", "msg1": "\u26a0 Dip\u00f2sit \u2014 nivell baix: {pct} ({litres}). Baixa {net}. Autonomia estimada {aut}.", "msg2": "\ud83d\udeb1 Per sota del 50 %: la p\u00e0gina p\u00fablica mostra ara \u00ab Restricci\u00f3 \u2014 si us plau, estalvieu aigua \u00bb.", "msg3": "\u2705 Tornada a la normalitat: {pct}. Restricci\u00f3 retirada a la p\u00e0gina p\u00fablica.", "ok": "Sense restricci\u00f3", "restr": "Restricci\u00f3 vigent", "warn": "Alerta enviada: nivell baix"}</script>
+</figure>
+<button type="button" class="demo-enlarge" id="dm-enlarge"><span aria-hidden="true">⤢</span> Feu clic per ampliar</button>
+</div>
+</div>
+</section><section class="block">
+<div class="wrap">
+<h2>Una connexió per a cada emplaçament</h2>
+<p class="lead">Els emplaçaments remots poques vegades tenen xarxa. Amb quatre maneres de connectar-se, ALTITUDE1000 té una solució de comunicació per a gairebé qualsevol lloc.</p>
+<div class="cards cards-4">
+<div class="card"><span class="status now">Disponible ara</span><h3>Ràdio LoRa</h3><p>Enllaç privat de llarg abast, sense targeta SIM ni abonament mòbil. Comprovat sobre 4,5 km a 433 MHz; fins a 10 km segons la freqüència i el terreny.</p></div>
+<div class="card"><span class="status now">Disponible ara</span><h3>Ethernet</h3><p>Connexió per cable del receptor a internet, al portal i a les alarmes.</p></div>
+<div class="card"><span class="status now">Disponible ara</span><h3>Wi-Fi</h3><p>Allà on hi hagi una xarxa sense fil a la central o a l&#39;ajuntament.</p></div>
+<div class="card"><span class="status now">Disponible ara</span><h3>Xarxa mòbil (GSM)</h3><p>Allà on hi hagi cobertura, com a enllaç principal o de reserva.</p></div>
+</div>
+<p class="next-line"><span class="status next">En desenvolupament</span> Properament: LoRaWAN, per connectar-se a xarxes LoRaWAN públiques o privades.</p>
+</div>
+</section>
+
+<section class="block petrol">
+<div class="wrap">
+<h2>L&#39;escassetat d&#39;aigua ja és aquí</h2>
+<p class="lead">Amb el canvi climàtic, els períodes secs són cada vegada més llargs i freqüents. Als Pirineus Orientals ja no són una excepció:</p>
+<ol class="timeline">
+<li><strong>Des del 2022</strong><span>Els Pirineus Orientals viuen amb restriccions d&#39;aigua sense interrupció des de la primavera del 2022 — durant molt de temps, l&#39;únic departament francès en aquesta situació.</span></li>
+<li><strong>2024</strong><span>L&#39;Estat francès va llançar un pla de resiliència hídrica per al departament. Dels 50 municipis en situació de tensió, el 58 % eren municipis aïllats o sindicats d&#39;aigua potable molt petits.</span></li>
+<li><strong>2025</strong><span>Al març, l&#39;est del departament continuava en nivell de crisi, amb restriccions sobre l&#39;aigua potable a tot el departament.</span></li>
+<li><strong>2026</strong><span>Al juliol, les restriccions es van estendre a més de 70 municipis del departament. A l&#39;agost, 66 departaments francesos tenien sectors en nivell de crisi.</span></li>
+</ol>
+<p class="close">Saber exactament quanta aigua queda, i a quina velocitat baixa, permet actuar a temps — i explicar les decisions als veïns amb una corba en lloc d&#39;una impressió.</p>
+<p class="sources">Fonts: <a href="https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QG1669" target="_blank" rel="noopener">Assemblée nationale, pregunta núm. 1669</a> · <a href="https://www.banquedesterritoires.fr/eau-un-plan-de-resilience-pour-des-pyrenees-orientales-en-proie-laridification" target="_blank" rel="noopener">Banque des Territoires, maig 2024</a> · <a href="https://www.occitanie.developpement-durable.gouv.fr/IMG/pdf/nsho_mars2025.pdf" target="_blank" rel="noopener">DREAL Occitanie, març 2025</a> · <a href="https://info.fr/secheresse-prefecture-pyrenees-orientales-durcit-restrictions/" target="_blank" rel="noopener">info.fr, juliol 2026</a> · <a href="https://www.reussir.fr/bovins-viande/secheresse-2026-quels-departements-affichent-deja-des-restrictions-deau-pour-les-activites" target="_blank" rel="noopener">Réussir, agost 2026</a> · <a href="https://vigieau.gouv.fr" target="_blank" rel="noopener">Vigi&#39;eau — restriccions vigents</a></p>
+</div>
+</section>
+
+<section class="block alt">
+<div class="wrap split">
+<div><h2>Comprovat a la muntanya</h2><p>ALTITUDE1000 funciona actualment sense interrupció en una instal·lació hidroelèctrica a uns 1.700 m d&#39;altitud als Pirineus Orientals, amb el seu enllaç sense fil LoRa integrat sobre 4,5 km entre el llac i la central — amb la neu de l&#39;hivern i la calor de l&#39;estiu.</p></div>
+<div class="ref-cta"><a class="btn btn-petrol" href="/ca/referencia/">Vegeu l&#39;emplaçament de referència</a></div>
+</div>
+</section>
+
+<section class="cta-band">
+<div class="wrap"><h2>Cada emplaçament és diferent</h2><p>Expliqueu-nos com és el vostre dipòsit, torre d&#39;aigua o presa. Junts estudiarem el terreny, les opcions de connexió i el que ALTITUDE1000 pot fer per vosaltres.</p><a class="btn btn-orange" href="/ca/contacte/">Parlem del vostre emplaçament</a></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap cols">
+<div>
+<p class="foot-brand"><svg class="mark" viewBox="2 3 116 93" aria-hidden="true"><ellipse cx="60" cy="74" rx="52" ry="17" fill="none" stroke="currentColor" stroke-width="5" opacity=".35"/><ellipse cx="60" cy="74" rx="34" ry="11" fill="none" stroke="currentColor" stroke-width="5.5" opacity=".65"/><ellipse cx="60" cy="74" rx="17" ry="5.5" fill="none" stroke="currentColor" stroke-width="6"/><path d="M60 6 C60 6 44 27 44 40 A16 16 0 0 0 76 40 C76 27 60 6 60 6 Z" style="fill: var(--orange)"/><path d="M53 33 Q50 38 51 45" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85"/></svg><span>ALTITUDE<b>1000</b></span></p>
+<p>Web en francès, anglès, català i castellà; programari en francès i anglès, més idiomes en desenvolupament i a petició.</p>
+<p class="badge-fr">Dades allotjades a França</p>
+</div>
+<div>
+<h2>Contacte</h2>
+<ul>
+<li><a href="mailto:aqua@altitude1000.com">aqua@altitude1000.com</a></li>
+<li><a href="tel:+33766741474">+33 7 66 74 14 74</a></li><li>Altitude1000</li><li>3 Carrer Estret</li><li>66500 Nohèdes</li><li>France</li><li class="foot-vcard"><a href="../assets/ALTITUDE1000.vcf" type="text/vcard">Afegir als contactes</a></li>
+</ul>
+</div>
+<div>
+<h2>Empresa</h2>
+<ul>
+<li>Altitude1000, Bin Kroon, entrepreneur individuel (EI)</li>
+<li>SIRET 910 387 166 00028</li>
+<li>BKB-Kroondomeinen BV · KvK 27267854</li>
+</ul>
+</div>
+<div>
+<h2>Informació</h2>
+<ul>
+<li><a href="/ca/descarregues/">Descàrregues</a></li><li><a href="/ca/avis-legal/">Avís legal</a></li><li><a href="/ca/privadesa/">Privadesa</a></li><li><a href="/ca/contacte/">Contacte</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.18.0</span></div>
+</footer>
+<script src="../assets/js/site.js?v=0.18.0" defer></script>
+<script src="../assets/js/demo.js?v=0.18.0" defer></script></body>
+</html>

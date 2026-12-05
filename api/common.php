@@ -1,4 +1,4 @@
-<?php // ALTITUDE1000 — api/common.php — v0.17.3
+<?php // ALTITUDE1000 — api/common.php — v0.18.0
 // Shared helpers for api/contact.php: settings, data folder, rate limit, mail. Does nothing when opened on its own.
 //
 // Data lives OUTSIDE the website folder, in ../altitude1000-data/ next to altitude1000/, so a deploy never touches it.
@@ -17,7 +17,7 @@ $CFG = ['contact_to' => 'aqua@altitude1000.com', 'from' => 'noreply@altitude1000
 if (is_file(__DIR__ . '/site.php')) { $CFG = array_merge($CFG, (array) include __DIR__ . '/site.php'); }   // this build's address (build.py)
 if (is_file("$DATA/config.php")) { $CFG = array_merge($CFG, (array) include "$DATA/config.php"); }
 
-const LANGS = ['fr', 'en'];   // keep in step with src/data/shared.json → langs
+const LANGS = ['fr', 'en', 'ca', 'es'];   // keep in step with src/data/shared.json → langs
 
 function secret(string $dir): string {
     $f = "$dir/secret.txt";

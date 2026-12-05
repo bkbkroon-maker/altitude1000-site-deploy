@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Com funciona ALTITUDE1000 — sensors, ràdio, alarmes i portal</title>
+<meta name="description" content="Del sensor al portal: mesures, opcions de comunicació, alarmes, conservació de dades i seguretat.">
+<meta name="generator" content="altitude1000-site v0.18.0">
+<meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://altitude1000.nl/ca/com-funciona/">
+<link rel="alternate" hreflang="fr" href="https://altitude1000.nl/fr/comment-ca-marche/">
+<link rel="alternate" hreflang="en" href="https://altitude1000.nl/en/how-it-works/">
+<link rel="alternate" hreflang="ca" href="https://altitude1000.nl/ca/com-funciona/">
+<link rel="alternate" hreflang="es" href="https://altitude1000.nl/es/como-funciona/">
+<link rel="alternate" hreflang="x-default" href="https://altitude1000.nl/fr/comment-ca-marche/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ca_ES">
+<meta property="og:site_name" content="ALTITUDE1000">
+<meta property="og:title" content="Com funciona ALTITUDE1000 — sensors, ràdio, alarmes i portal">
+<meta property="og:description" content="Del sensor al portal: mesures, opcions de comunicació, alarmes, conservació de dades i seguretat.">
+<meta property="og:url" content="https://altitude1000.nl/ca/com-funciona/">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/site.css?v=0.18.0">
+</head>
+<body class="page-technology">
+<a class="skip" href="#content">Anar al contingut</a>
+<div class="draft" role="note">Esborrany v0.18.0: encara no publicat. Els textos amb fons groc encara s&#39;han de completar.</div><header class="site-header">
+<div class="wrap">
+<a class="brand" href="/ca/" aria-label="ALTITUDE1000 — Inici">
+<svg class="mark" viewBox="2 3 116 93" aria-hidden="true"><ellipse cx="60" cy="74" rx="52" ry="17" fill="none" stroke="currentColor" stroke-width="5" opacity=".35"/><ellipse cx="60" cy="74" rx="34" ry="11" fill="none" stroke="currentColor" stroke-width="5.5" opacity=".65"/><ellipse cx="60" cy="74" rx="17" ry="5.5" fill="none" stroke="currentColor" stroke-width="6"/><path d="M60 6 C60 6 44 27 44 40 A16 16 0 0 0 76 40 C76 27 60 6 60 6 Z" style="fill: var(--orange)"/><path d="M53 33 Q50 38 51 45" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85"/></svg>
+<span>ALTITUDE<b>1000</b></span>
+</a>
+<nav class="nav" id="site-nav" aria-label="Menú principal">
+<a href="/ca/">Inici</a>
+<a href="/ca/aigua-potable/">Aigua potable</a>
+<a href="/ca/hidroelectricitat/">Hidroelectricitat</a>
+<a href="/ca/com-funciona/" aria-current="page">Com funciona</a>
+<a href="/ca/referencia/">Referència</a>
+<a href="/ca/descarregues/">Descàrregues</a>
+<a href="/ca/faq/">FAQ</a>
+<a href="/ca/qui-som/">Qui som</a>
+<a class="nav-contact" href="/ca/contacte/">Contacte</a>
+</nav>
+<div class="header-tools">
+<div class="langs" role="group" aria-label="Idioma">
+<a href="/fr/comment-ca-marche/" lang="fr" hreflang="fr" title="Français">FR</a><a href="/en/how-it-works/" lang="en" hreflang="en" title="English">EN</a><a href="/ca/com-funciona/" lang="ca" hreflang="ca" title="Català" aria-current="true">CA</a><a href="/es/como-funciona/" lang="es" hreflang="es" title="Español">ES</a></div>
+<a class="btn btn-orange btn-sm" href="/ca/contacte/">Contacteu-nos</a>
+</div>
+</div>
+</header>
+<main id="content">
+<section class="page-head">
+<div class="wrap">
+<h1>Com funciona</h1>
+<p class="lead">Una unitat de camp, un receptor i un portal segur. Senzill d&#39;instal·lar, pensat per funcionar sense supervisió durant anys.</p></div>
+</section>
+<figure class="photo-band"><img src="../../assets/img/photos/lake-frozen-platform-1600.jpg" srcset="../../assets/img/photos/lake-frozen-platform-800.jpg 800w, ../../assets/img/photos/lake-frozen-platform-1600.jpg 1600w" sizes="100vw" width="1600" height="667" alt="El llac glaçat al març, amb la plataforma de mesura dreta enmig del gel."></figure><article class="wrap text-page">
+<section>
+<h2>Al terreny: la unitat de mesura</h2>
+<p>Al dipòsit o al llac, la unitat llegeix els sensors contínuament i transmet cada minut. Accepta sensors <span class="nw">4–20 mA</span> i RS485 Modbus — nivell, cabal, radar, pressió — i funciona amb corrent de xarxa o amb plaques solars i bateries, en una caixa IP65/IP67.</p>
+</section>
+<section>
+<h2>Consum molt baix</h2>
+<p>Una unitat de camp completa — controlador, ràdio LoRa i sensors — consumeix uns 1,5 W, de manera que una petita placa solar i una bateria són suficients per als emplaçaments remots. Mesurat en tres unitats el 29 de novembre de 2026:</p>
+<div class="table-scroll"><table class="data">
+<thead><tr><th>Unitat</th><th>Tensió</th><th>Corrent</th><th>Potència</th><th>Temperatura a la caixa</th></tr></thead>
+<tbody><tr><th scope="row">Unitat de llac, emplaçament de muntanya</th><td>13,15 V</td><td>111 mA</td><td>1,46 W</td><td>14,9 °C</td></tr>
+<tr><th scope="row">Unitat de llac, banc de proves</th><td>12,03 V</td><td>125 mA</td><td>1,50 W</td><td>29,0 °C</td></tr>
+<tr><th scope="row">Unitat de dipòsit, banc de proves</th><td>19,63 V</td><td>75 mA</td><td>1,47 W</td><td>29,5 °C</td></tr>
+</tbody></table></div></section>
+<section>
+<h2>A la central o a l&#39;ajuntament: la unitat receptora</h2>
+<p>La unitat receptora mostra les mesures a la seva pantalla i en un tauler de control web bilingüe integrat, envia les alarmes, respon a les ordres de Telegram i transmet les dades al portal. També pot governar sortides: RS485, un senyal <span class="nw">4–20 mA</span> per a una automatització existent, o una vàlvula.</p>
+<p>Els operadors treballen en els dos sentits: in situ per la xarxa local, a distància només a través d&#39;una connexió VPN segura, i per Telegram — la mateixa unitat es connecta cap a Telegram, i les ordres estan limitades als usuaris registrats. La pàgina pública opcional és de només lectura: les dades s&#39;hi envien, i res no torna cap al sistema.</p>
+</section>
+<section>
+<h2>Comunicació</h2>
+<p>Quatre maneres de connectar-se, perquè hi hagi una solució per a gairebé cada emplaçament:</p>
+<ul class="ticks">
+<li>Ràdio LoRa — enllaç privat, sense targeta SIM; comprovat sobre 4,5 km a 433 MHz, fins a 10 km segons la freqüència i el terreny</li>
+<li>Ethernet</li>
+<li>Wi-Fi</li>
+<li>Xarxa mòbil (GSM)</li>
+<li>Properament: LoRaWAN</li>
+</ul></section>
+<section>
+<h2>Fiable per disseny</h2>
+<ul class="ticks">
+<li>Emmagatzematge i reenviament: si l&#39;enllaç cau, les lectures es conserven in situ i s&#39;envien més tard — cap buit, cap dada inventada</li>
+<li>Una confirmació sobre cinc lectures descarta el soroll abans de fer saltar una alarma</li>
+<li>Bateria, corrent, potència i temperatura de la caixa supervisades; fins i tot una fallada a distància queda notificada</li>
+<li>La posició de la vàlvula només es mostra un cop confirmada per la unitat de camp</li>
+</ul></section>
+<section>
+<h2>Dades i seguretat</h2>
+<p>Cada client té el seu propi accés segur, amb les dades en directe i l&#39;historial. El portal és de només lectura: la configuració només es pot canviar a les mateixes unitats (in situ, o a distància a través d&#39;una connexió VPN segura) o mitjançant un compte de missatgeria protegit. Les mesures es conserven cinc anys amb tot el detall, o durant el període que demaneu. Les dades s&#39;allotgen a França.</p>
+</section>
+<section>
+<h2>Instal·lació i suport</h2>
+<p>Podeu instal·lar les unitats vosaltres mateixos, amb les nostres instruccions i el nostre suport, o fer-les instal·lar per un col·laborador format. Tenim sensors de recanvi en estoc. Les unitats envien automàticament les seves còpies de seguretat de configuració, de manera que una substitució es pot configurar ràpidament.</p>
+</section>
+<section class="screens">
+<h2>Què es veu a la pantalla</h2>
+<p>Dues vistes de les mateixes mesures: el tauler de control per a les persones que gestionen la instal·lació, i la pàgina pública opcional per als veïns.</p>
+<div class="scr-grid">
+<figure class="scr" aria-label="Tauler de control de l&#39;operador">
+<div class="scr-op">
+<div class="scr-bar"><span class="scr-dot"></span>RX-Plant · tauler de control<span class="scr-lan">xarxa local</span></div>
+<div class="scr-tabs"><span class="on">Aigua</span><span>Senyal</span><span>Sistema</span><span>Xarxa</span><span>Missatges</span><span>Energia</span></div>
+<div class="scr-panel">
+<div class="scr-k">Nivell del llac — 21 dies</div>
+<div class="scr-big">+1,4 <small>cm</small></div>
+<div class="scr-sub">vessament per sobre del llindar</div>
+<div class="scr-meta">nivell 120,6 cm · llindar 119,2 cm · fa 2 min</div>
+<svg viewBox="0 0 400 150" class="scr-chart" role="img" aria-hidden="true">
+<g class="grid"><line x1="30" y1="20" x2="392" y2="20"/><line x1="30" y1="55" x2="392" y2="55"/><line x1="30" y1="90" x2="392" y2="90"/><line x1="30" y1="125" x2="392" y2="125"/></g>
+<path class="area" d="M30 104 L70 103 L90 101 L104 34 L118 62 L138 82 L152 70 L168 92 L190 112 L210 106 L232 76 L250 84 L270 88 L290 92 L302 30 L320 58 L346 80 L370 92 L392 96 L392 140 L30 140 Z"/>
+<path class="line" d="M30 104 L70 103 L90 101 L104 34 L118 62 L138 82 L152 70 L168 92 L190 112 L210 106 L232 76 L250 84 L270 88 L290 92 L302 30 L320 58 L346 80 L370 92 L392 96"/>
+<line class="sill" x1="30" y1="108" x2="392" y2="108"/>
+<text x="388" y="121" text-anchor="end" class="sill-t">llindar de formigó 119,2 cm</text>
+<text x="2" y="24" class="ax">131</text><text x="2" y="59" class="ax">127</text><text x="2" y="94" class="ax">123</text><text x="2" y="129" class="ax">119</text>
+</svg>
+<div class="scr-chips"><span>Enllaç LoRa OK</span><span>Bateria 13,1 V</span><span>Vàlvula oberta · confirmada</span></div>
+</div>
+</div>
+<figcaption>El tauler de control de l&#39;operador: valor en directe, historial i estat del sistema. In situ per la xarxa local, a distància només a través d&#39;una VPN segura.</figcaption>
+</figure>
+<figure class="scr" aria-label="Pàgina pública">
+<div class="scr-pub">
+<div class="scr-pub-head"><strong>L&#39;aigua del vostre poble</strong><span>Informació en directe sobre la nostra aigua potable · actualització automàtica</span></div>
+<div class="scr-pub-body">
+<div class="scr-ok"><span class="tick">✓</span><div><strong>La nostra reserva d&#39;aigua està bé</strong><span>El dipòsit s&#39;omple amb normalitat. Gràcies per continuar estalviant aigua.</span></div></div>
+<div class="scr-cols">
+<div class="scr-card"><div class="scr-k2">Nivell del nostre dipòsit</div>
+<div class="scr-tank"><div class="tank"><div class="fill" style="height:64%"></div></div><div><div class="pct">64%</div><div class="scr-sub2">de capacitat</div><div class="scr-sub2">19.200 L / 30.000 L</div></div></div>
+<div class="scr-flows"><span>● Font <b>7,3 L/min</b></span><span>● Consum <b>16,6 L/min</b></span></div>
+<div class="scr-norestr">Sense restricció</div></div>
+<div class="scr-card"><div class="scr-k2">Maneres d&#39;estalviar aigua</div><ul><li>Feu dutxes curtes en lloc d&#39;un bany (estalvia uns 100 L).</li><li>Repareu ràpidament una aixeta que degota (uns 100 L perduts al dia).</li><li>Regueu el jardí al vespre per limitar l&#39;evaporació.</li></ul></div>
+</div>
+<div class="scr-card"><div class="scr-k2">Consum del poble — últims 7 dies (litres)</div>
+<div class="scr-bars"><div><span style="height:100%" class="hi"></span><i>−6d</i></div><div><span style="height:90%" class="hi"></span><i>−5d</i></div><div><span style="height:75%" class="lo"></span><i>−4d</i></div><div><span style="height:71%" class="lo"></span><i>−3d</i></div><div><span style="height:93%" class="hi"></span><i>−2d</i></div><div><span style="height:67%" class="lo"></span><i>ahir</i></div><div><span style="height:65%" class="lo"></span><i>avui</i></div></div>
+<div class="scr-avg">Consum mitjà: 5.686 L/dia — gràcies a tothom pels vostres esforços!</div></div>
+<div class="scr-foot">Només dades del dipòsit · no es recull ni es mostra cap dada de les llars · pàgina de només lectura</div>
+</div>
+</div>
+<figcaption>La pàgina pública: l&#39;estat del recurs per als veïns, amb els colors del municipi. De només lectura — les dades s&#39;hi envien, res no torna.</figcaption>
+</figure>
+</div>
+<p class="scr-note">Els valors mostrats són il·lustratius. Les pantalles són una versió simplificada del tauler de control i de la pàgina pública reals.</p>
+</section><div class="photo-row">
+<figure><img src="../../assets/img/photos/yagi-antenna-1000.jpg" srcset="../../assets/img/photos/yagi-antenna-500.jpg 500w, ../../assets/img/photos/yagi-antenna-1000.jpg 1000w" sizes="(max-width: 700px) 100vw, 33vw" width="1000" height="750" alt="Antena LoRa directiva al seu pal sobre un cel blau." loading="lazy"><figcaption>Antena directiva per a l&#39;enllaç LoRa de llarg abast.</figcaption></figure>
+</div><section class="compare">
+<h2>Comparativa</h2>
+<p>Una comparació orientativa per categoria de producte. Les funcions depenen de la configuració escollida.</p>
+<div class="table-scroll"><table>
+<thead><tr><th></th><th class="us">ALTITUDE1000</th><th>Teletransmissor mòbil clàssic</th><th>Registrador de dades amb abonament</th></tr></thead>
+<tbody>
+<tr><th scope="row">Enllaç de llarg abast sense cobertura mòbil</th><td class="us">Sí</td><td>No</td><td>Parcial</td></tr>
+<tr><th scope="row">Control de vàlvules / actuadors</th><td class="us">Sí</td><td>Sí</td><td>No</td></tr>
+<tr><th scope="row">Sortida 4–20 mA cap a un autòmat</th><td class="us">Sí</td><td>Sí</td><td>Parcial</td></tr>
+<tr><th scope="row">Tauler de control web integrat</th><td class="us">Sí</td><td>De pagament</td><td>De pagament</td></tr>
+<tr><th scope="row">Alertes i ordres per missatgeria (Telegram)</th><td class="us">Sí</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">Detecció de fuites per balanç hídric i cabal nocturn</th><td class="us">Sí</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">Historial plurianual del consum i de la font</th><td class="us">Sí</td><td>Parcial</td><td>Parcial</td></tr>
+<tr><th scope="row">Sense buits quan cau l&#39;enllaç (emmagatzematge i reenviament)</th><td class="us">Sí</td><td>Parcial</td><td>No</td></tr>
+<tr><th scope="row">Interfície bilingüe FR / EN</th><td class="us">Sí</td><td>Parcial</td><td>Parcial</td></tr>
+<tr><th scope="row">Més sensors en el bus existent</th><td class="us">Sí</td><td>Parcial</td><td>No</td></tr>
+</tbody>
+</table></div>
+</section>
+</article>
+<section class="cta-band">
+<div class="wrap"><h2>Cada emplaçament és diferent</h2><p>Expliqueu-nos com és el vostre dipòsit, torre d&#39;aigua o presa. Junts estudiarem el terreny, les opcions de connexió i el que ALTITUDE1000 pot fer per vosaltres.</p><a class="btn btn-orange" href="/ca/contacte/">Parlem del vostre emplaçament</a></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap cols">
+<div>
+<p class="foot-brand"><svg class="mark" viewBox="2 3 116 93" aria-hidden="true"><ellipse cx="60" cy="74" rx="52" ry="17" fill="none" stroke="currentColor" stroke-width="5" opacity=".35"/><ellipse cx="60" cy="74" rx="34" ry="11" fill="none" stroke="currentColor" stroke-width="5.5" opacity=".65"/><ellipse cx="60" cy="74" rx="17" ry="5.5" fill="none" stroke="currentColor" stroke-width="6"/><path d="M60 6 C60 6 44 27 44 40 A16 16 0 0 0 76 40 C76 27 60 6 60 6 Z" style="fill: var(--orange)"/><path d="M53 33 Q50 38 51 45" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85"/></svg><span>ALTITUDE<b>1000</b></span></p>
+<p>Web en francès, anglès, català i castellà; programari en francès i anglès, més idiomes en desenvolupament i a petició.</p>
+<p class="badge-fr">Dades allotjades a França</p>
+</div>
+<div>
+<h2>Contacte</h2>
+<ul>
+<li><a href="mailto:aqua@altitude1000.com">aqua@altitude1000.com</a></li>
+<li><a href="tel:+33766741474">+33 7 66 74 14 74</a></li><li>Altitude1000</li><li>3 Carrer Estret</li><li>66500 Nohèdes</li><li>France</li><li class="foot-vcard"><a href="../../assets/ALTITUDE1000.vcf" type="text/vcard">Afegir als contactes</a></li>
+</ul>
+</div>
+<div>
+<h2>Empresa</h2>
+<ul>
+<li>Altitude1000, Bin Kroon, entrepreneur individuel (EI)</li>
+<li>SIRET 910 387 166 00028</li>
+<li>BKB-Kroondomeinen BV · KvK 27267854</li>
+</ul>
+</div>
+<div>
+<h2>Informació</h2>
+<ul>
+<li><a href="/ca/descarregues/">Descàrregues</a></li><li><a href="/ca/avis-legal/">Avís legal</a></li><li><a href="/ca/privadesa/">Privadesa</a></li><li><a href="/ca/contacte/">Contacte</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap base"><span>© 2026 Altitude1000.com</span><span>v0.18.0</span></div>
+</footer>
+<script src="../../assets/js/site.js?v=0.18.0" defer></script>
+</body>
+</html>
