@@ -1,2 +1,2 @@
-<?php // ALTITUDE1000 — api/site.php — written by build.py v0.18.1 for altitude1000.nl
-return ['site' => 'https://altitude1000.nl', 'from' => 'noreply@altitude1000.nl', 'contact_to' => 'aqua@altitude1000.com'];
+<?php // ALTITUDE1000 — api/site.php — written by build.py v0.19.0 for altitude1000.com
+return ['site' => 'https://altitude1000.com', 'from' => 'noreply@altitude1000.com', 'contact_to' => 'aqua@altitude1000.com'];
